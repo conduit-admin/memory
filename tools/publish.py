@@ -351,23 +351,55 @@ def git_dates():
     и сотня вызовов git заметно тормозила бы выкладку. По дате вкладка
     «Проекты» ставит свежие темы репетиторства наверх и собирает «Актуальное».
     Проход один на всю сборку: даты нужны и документам, и файлам.
+
+    Дату даёт правка содержимого, а не переезд. Коммиты из
+    `.git-blame-ignore-revs` хранилища — массовые переименования и замены
+    имён — дат не дают: иначе после такого коммита все задетые им файлы
+    разом становятся «свежими» и забивают «Актуальное» (29.11.2026).
+    Переименование ведёт к прежнему имени файла, и дата берётся из его
+    настоящих правок; чистое переименование (R100) даты не даёт и вне списка.
     """
     global _DATES
     if _DATES is not None:
         return _DATES
+    ignore = set()
+    try:
+        for line in (KNOWLEDGE / ".git-blame-ignore-revs").read_text(encoding="utf-8").splitlines():
+            line = line.split("#", 1)[0].strip()
+            if line:
+                ignore.add(line)
+    except OSError:
+        pass
     try:
         log = subprocess.run(
-            ["git", "-C", str(KNOWLEDGE), "log", "--format=%x00%cs", "--name-only"],
+            ["git", "-C", str(KNOWLEDGE), "log", "-M", "--format=%x00%H %cs", "--name-status"],
             capture_output=True, text=True, encoding="utf-8", errors="replace",
             timeout=60).stdout
     except (OSError, subprocess.SubprocessError):
         log = ""
-    out, day = {}, ""
+    # история идёт от новых к старым; alias: имя в старых коммитах → нынешнее
+    out, alias, day, skip = {}, {}, "", False
     for line in (log or "").splitlines():
         if line.startswith("\0"):
-            day = line[1:]
-        elif line and line not in out:
-            out[line] = day          # история идёт от новых к старым
+            sha, _, day = line[1:].partition(" ")
+            skip = sha in ignore
+            continue
+        parts = line.split("\t")
+        if len(parts) < 2:
+            continue
+        status = parts[0]
+        if status.startswith(("R", "C")) and len(parts) == 3:
+            now = alias.get(parts[2], parts[2])
+            if status.startswith("R"):
+                alias[parts[1]] = now
+            if not skip and status != "R100" and now not in out:
+                out[now] = day
+            continue
+        if skip or status.startswith("D"):
+            continue
+        now = alias.get(parts[1], parts[1])
+        if now not in out:
+            out[now] = day
     _DATES = out
     return out
 

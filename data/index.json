@@ -84,13 +84,6 @@
    "links": []
   },
   {
-   "path": "ml/kontest/mun/usloviya.md",
-   "folder": "ml/kontest/mun",
-   "title": "Задачник «Варианты МЭ»",
-   "fm": {},
-   "links": []
-  },
-  {
    "path": "ml/kontest/prog/usloviya.md",
    "folder": "ml/kontest/prog",
    "title": "Задачник «Программы»",
@@ -1091,7 +1084,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 138373,
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "thumb": "data/thumbs/physics/sheets/experiment/experiment-01.png"
   },
   {
@@ -1101,7 +1094,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 169470,
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-01.png"
   },
   {
@@ -1111,7 +1104,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 191955,
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-02.png"
   },
   {
@@ -1121,7 +1114,7 @@
    "kind": "pdf",
    "pages": 6,
    "size": 183860,
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-03.png"
   },
   {
@@ -1131,7 +1124,7 @@
    "kind": "pdf",
    "pages": 5,
    "size": 174104,
-   "date": "2026-11-29",
+   "date": "2026-10-17",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-04.png"
   },
   {
@@ -1141,7 +1134,7 @@
    "kind": "pdf",
    "pages": 5,
    "size": 191277,
-   "date": "2026-11-29",
+   "date": "2026-10-22",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-05.png"
   },
   {
@@ -1151,7 +1144,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 203288,
-   "date": "2026-11-29",
+   "date": "2026-10-29",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-06.png"
   },
   {
@@ -1161,7 +1154,7 @@
    "kind": "pdf",
    "pages": 6,
    "size": 182711,
-   "date": "2026-11-29",
+   "date": "2026-11-10",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-07.png"
   },
   {
@@ -1171,7 +1164,7 @@
    "kind": "pdf",
    "pages": 8,
    "size": 281539,
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "thumb": "data/thumbs/physics/sheets/solutions/set-01-solution.png"
   },
   {
@@ -1181,7 +1174,7 @@
    "kind": "pdf",
    "pages": 7,
    "size": 267977,
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "thumb": "data/thumbs/physics/sheets/solutions/set-02-solution.png"
   },
   {
@@ -1191,7 +1184,7 @@
    "kind": "pdf",
    "pages": 9,
    "size": 260211,
-   "date": "2026-11-29",
+   "date": "2026-10-22",
    "thumb": "data/thumbs/physics/sheets/solutions/set-04-solution.png"
   },
   {
@@ -1201,7 +1194,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 157448,
-   "date": "2026-11-29",
+   "date": "2026-10-17",
    "thumb": "data/thumbs/physics/sheets/theory/conservation-laws-theory.png"
   },
   {
@@ -1211,7 +1204,7 @@
    "kind": "pdf",
    "pages": 8,
    "size": 196010,
-   "date": "2026-11-29",
+   "date": "2026-10-29",
    "thumb": "data/thumbs/physics/sheets/theory/electrostatics-theory.png"
   },
   {
@@ -1221,7 +1214,7 @@
    "kind": "pdf",
    "pages": 3,
    "size": 132681,
-   "date": "2026-11-29",
+   "date": "2026-11-10",
    "thumb": "data/thumbs/physics/sheets/theory/magnetism-theory.png"
   },
   {
@@ -1231,7 +1224,7 @@
    "kind": "pdf",
    "pages": 3,
    "size": 137455,
-   "date": "2026-11-29",
+   "date": "2026-11-10",
    "thumb": "data/thumbs/physics/sheets/theory/oscillations-theory.png"
   },
   {
@@ -1241,7 +1234,7 @@
    "kind": "pdf",
    "pages": 3,
    "size": 141354,
-   "date": "2026-11-29",
+   "date": "2026-10-22",
    "thumb": "data/thumbs/physics/sheets/theory/thermodynamics-theory.png"
   },
   {
@@ -1251,7 +1244,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 491772,
-   "date": "2026-11-29"
+   "date": "2026-09-13"
   },
   {
    "path": "math/problem-books/lager-10.pdf",
@@ -1260,7 +1253,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 325713,
-   "date": "2026-11-29"
+   "date": "2026-09-13"
   },
   {
    "path": "math/problem-sets/grobariy.pdf",
@@ -1269,7 +1262,7 @@
    "kind": "pdf",
    "pages": 2,
    "size": 169423,
-   "date": "2026-11-29"
+   "date": "2026-11-18"
   },
   {
    "path": "math/problem-sets/seriya-01.pdf",
@@ -1278,7 +1271,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 122449,
-   "date": "2026-11-29"
+   "date": "2026-09-07"
   },
   {
    "path": "math/problem-sets/seriya-02.pdf",
@@ -1287,7 +1280,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 106348,
-   "date": "2026-11-29"
+   "date": "2026-09-09"
   },
   {
    "path": "math/problem-sets/seriya-03.pdf",
@@ -1296,7 +1289,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 101490,
-   "date": "2026-11-29"
+   "date": "2026-09-10"
   },
   {
    "path": "math/problem-sets/seriya-04.pdf",
@@ -1305,7 +1298,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 112177,
-   "date": "2026-11-29"
+   "date": "2026-09-13"
   },
   {
    "path": "math/problem-sets/seriya-05.pdf",
@@ -1314,7 +1307,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 114928,
-   "date": "2026-11-29"
+   "date": "2026-09-27"
   },
   {
    "path": "math/problem-sets/seriya-06.pdf",
@@ -1323,7 +1316,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 105199,
-   "date": "2026-11-29"
+   "date": "2026-09-28"
   },
   {
    "path": "math/problem-sets/seriya-07.pdf",
@@ -1332,7 +1325,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 134342,
-   "date": "2026-11-29"
+   "date": "2026-10-02"
   },
   {
    "path": "math/problem-sets/seriya-08.pdf",
@@ -1341,7 +1334,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 100298,
-   "date": "2026-11-29"
+   "date": "2026-10-04"
   },
   {
    "path": "math/problem-sets/seriya-09.pdf",
@@ -1350,7 +1343,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 159611,
-   "date": "2026-11-29"
+   "date": "2026-10-08"
   },
   {
    "path": "math/problem-sets/seriya-10.pdf",
@@ -1359,7 +1352,7 @@
    "kind": "pdf",
    "pages": 1,
    "size": 110922,
-   "date": "2026-11-29"
+   "date": "2026-10-15"
   },
   {
    "path": "math/problem-sets/seriya-11.pdf",
@@ -1368,7 +1361,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 137258,
-   "date": "2026-11-29"
+   "date": "2026-10-15"
   },
   {
    "path": "math/problem-sets/seriya-12.pdf",
@@ -1377,7 +1370,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 137442,
-   "date": "2026-11-29"
+   "date": "2026-10-18"
   },
   {
    "path": "math/problem-sets/seriya-13.pdf",
@@ -1386,7 +1379,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 121752,
-   "date": "2026-11-29"
+   "date": "2026-10-22"
   },
   {
    "path": "math/problem-sets/seriya-14.pdf",
@@ -1395,7 +1388,7 @@
    "kind": "pdf",
    "pages": 1,
    "size": 129670,
-   "date": "2026-11-29"
+   "date": "2026-10-25"
   },
   {
    "path": "math/problem-sets/seriya-15.pdf",
@@ -1404,7 +1397,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 132477,
-   "date": "2026-11-29"
+   "date": "2026-10-29"
   },
   {
    "path": "math/problem-sets/seriya-16.pdf",
@@ -1413,7 +1406,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 120258,
-   "date": "2026-11-29"
+   "date": "2026-11-08"
   },
   {
    "path": "math/problem-sets/seriya-17.pdf",
@@ -1422,7 +1415,7 @@
    "kind": "pdf",
    "pages": 0,
    "size": 119496,
-   "date": "2026-11-29"
+   "date": "2026-11-08"
   },
   {
    "path": "ml/listki/teoriya/massivy-shpargalka.pdf",
@@ -1611,7 +1604,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 192469,
-   "date": "2026-11-29",
+   "date": "2026-10-16",
    "thumb": "data/thumbs/tex/documents/channel/broken-stick.png"
   },
   {
@@ -1621,7 +1614,7 @@
    "kind": "pdf",
    "pages": 5,
    "size": 228765,
-   "date": "2026-11-29",
+   "date": "2026-11-05",
    "thumb": "data/thumbs/tex/documents/channel/compass-center.png"
   },
   {
@@ -1631,7 +1624,7 @@
    "kind": "pdf",
    "pages": 5,
    "size": 216032,
-   "date": "2026-11-29",
+   "date": "2026-10-21",
    "thumb": "data/thumbs/tex/documents/channel/orthocentric.png"
   },
   {
@@ -1641,7 +1634,7 @@
    "kind": "pdf",
    "pages": 5,
    "size": 254889,
-   "date": "2026-11-29",
+   "date": "2026-10-27",
    "thumb": "data/thumbs/tex/documents/channel/planar.png"
   },
   {
@@ -1651,7 +1644,7 @@
    "kind": "pdf",
    "pages": 6,
    "size": 236372,
-   "date": "2026-11-29",
+   "date": "2026-10-08",
    "thumb": "data/thumbs/tex/documents/channel/rotating-liquid.png"
   },
   {
@@ -1661,7 +1654,7 @@
    "kind": "pdf",
    "pages": 4,
    "size": 226498,
-   "date": "2026-11-29",
+   "date": "2026-10-29",
    "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
   },
   {
@@ -1958,7 +1951,7 @@
    "title": "municipal-mix-dz-02-razbor",
    "kind": "pdf",
    "pages": 6,
-   "size": 189396,
+   "size": 177958,
    "date": "2026-11-29",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02-razbor.png"
   },
@@ -1968,7 +1961,7 @@
    "title": "municipal-mix-dz-02",
    "kind": "pdf",
    "pages": 3,
-   "size": 138164,
+   "size": 125941,
    "date": "2026-11-29",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02.png"
   },
@@ -2590,7 +2583,7 @@
    "group": "channel",
    "pdf": "tex/documents/channel/broken-stick.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-16",
    "thumb": "data/thumbs/tex/documents/channel/broken-stick.png"
   },
   {
@@ -2599,7 +2592,7 @@
    "group": "channel",
    "pdf": "tex/documents/channel/compass-center.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-11-05",
    "thumb": "data/thumbs/tex/documents/channel/compass-center.png"
   },
   {
@@ -2608,7 +2601,7 @@
    "group": "channel",
    "pdf": "tex/documents/channel/orthocentric.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-21",
    "thumb": "data/thumbs/tex/documents/channel/orthocentric.png"
   },
   {
@@ -2617,7 +2610,7 @@
    "group": "channel",
    "pdf": "tex/documents/channel/planar.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-27",
    "thumb": "data/thumbs/tex/documents/channel/planar.png"
   },
   {
@@ -2626,7 +2619,7 @@
    "group": "channel",
    "pdf": "tex/documents/channel/rotating-liquid.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-08",
    "thumb": "data/thumbs/tex/documents/channel/rotating-liquid.png"
   },
   {
@@ -2635,7 +2628,7 @@
    "group": "channel",
    "pdf": "tex/documents/channel/squared-rectangle.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-29",
    "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
   },
   {
@@ -2837,7 +2830,7 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
-   "title": "Разнобой к муниципальному этапу, серия 2",
+   "title": "Разнобой",
    "tex": "municipal-mix-dz-02.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/municipal-mix-dz-02.pdf",
@@ -2846,7 +2839,7 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02.png"
   },
   {
-   "title": "Разнобой к муниципальному этапу, серия 2",
+   "title": "Разнобой",
    "tex": "municipal-mix-dz-02-razbor.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
@@ -3337,7 +3330,7 @@
    "group": "physics/experiment",
    "pdf": "physics/sheets/experiment/experiment-01.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "vid": "Эксперимент 1",
    "thumb": "data/thumbs/physics/sheets/experiment/experiment-01.png"
   },
@@ -3347,7 +3340,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-01.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "vid": "Серия 1",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-01.png"
   },
@@ -3357,7 +3350,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-02.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "vid": "Серия 2",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-02.png"
   },
@@ -3367,7 +3360,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-03.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "vid": "Серия 3",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-03.png"
   },
@@ -3377,7 +3370,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-04.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-17",
    "vid": "Серия 4",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-04.png"
   },
@@ -3387,7 +3380,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-05.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-22",
    "vid": "Серия 5",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-05.png"
   },
@@ -3397,7 +3390,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-06.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-29",
    "vid": "Серия 6",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-06.png"
   },
@@ -3407,7 +3400,7 @@
    "group": "physics/problem-sets",
    "pdf": "physics/sheets/problem-sets/set-07.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-11-10",
    "vid": "Серия 7",
    "thumb": "data/thumbs/physics/sheets/problem-sets/set-07.png"
   },
@@ -3417,7 +3410,7 @@
    "group": "physics/solutions",
    "pdf": "physics/sheets/solutions/set-01-solution.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "vid": "Разбор серии 1",
    "thumb": "data/thumbs/physics/sheets/solutions/set-01-solution.png"
   },
@@ -3427,7 +3420,7 @@
    "group": "physics/solutions",
    "pdf": "physics/sheets/solutions/set-02-solution.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-13",
    "vid": "Разбор серии 2",
    "thumb": "data/thumbs/physics/sheets/solutions/set-02-solution.png"
   },
@@ -3437,7 +3430,7 @@
    "group": "physics/solutions",
    "pdf": "physics/sheets/solutions/set-04-solution.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-22",
    "vid": "Разбор серии 4",
    "thumb": "data/thumbs/physics/sheets/solutions/set-04-solution.png"
   },
@@ -3447,7 +3440,7 @@
    "group": "physics/theory",
    "pdf": "physics/sheets/theory/conservation-laws-theory.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-17",
    "thumb": "data/thumbs/physics/sheets/theory/conservation-laws-theory.png"
   },
   {
@@ -3456,7 +3449,7 @@
    "group": "physics/theory",
    "pdf": "physics/sheets/theory/electrostatics-theory.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-29",
    "thumb": "data/thumbs/physics/sheets/theory/electrostatics-theory.png"
   },
   {
@@ -3465,7 +3458,7 @@
    "group": "physics/theory",
    "pdf": "physics/sheets/theory/magnetism-theory.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-11-10",
    "thumb": "data/thumbs/physics/sheets/theory/magnetism-theory.png"
   },
   {
@@ -3474,7 +3467,7 @@
    "group": "physics/theory",
    "pdf": "physics/sheets/theory/oscillations-theory.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-11-10",
    "thumb": "data/thumbs/physics/sheets/theory/oscillations-theory.png"
   },
   {
@@ -3483,7 +3476,7 @@
    "group": "physics/theory",
    "pdf": "physics/sheets/theory/thermodynamics-theory.pdf",
    "num": "",
-   "date": "2026-11-29",
+   "date": "2026-10-22",
    "thumb": "data/thumbs/physics/sheets/theory/thermodynamics-theory.png"
   },
   {
@@ -3672,15 +3665,11 @@
    "id": "mat",
    "title": "Математика",
    "path": "ml/kontest/mat/usloviya.md",
-   "date": "2026-11-25",
-   "n": 34,
+   "date": "2026-11-29",
+   "n": 14,
    "metki": [
     "матрицы",
-    "пример",
-    "вероятность",
-    "метрики",
-    "модели",
-    "комбинаторика"
+    "пример"
    ],
    "thumb": "data/thumbs/treyly/mat.svg"
   },
@@ -3709,26 +3698,12 @@
    "id": "prog",
    "title": "Программы",
    "path": "ml/kontest/prog/usloviya.md",
-   "date": "2026-11-25",
-   "n": 15,
+   "date": "2026-11-29",
+   "n": 12,
    "metki": [
-    "ряд",
-    "строки",
-    "сетка"
+    "ряд"
    ],
    "thumb": "data/thumbs/treyly/prog.svg"
-  },
-  {
-   "id": "mun",
-   "title": "Варианты МЭ",
-   "path": "ml/kontest/mun/usloviya.md",
-   "date": "2026-11-29",
-   "n": 18,
-   "metki": [
-    "Сириус I",
-    "Сириус II",
-    "Сириус III"
-   ]
   }
  ]
 }
