@@ -12,7 +12,10 @@
   var BY_FILE = {};     /* имя файла без расширения → приложенный файл */
   var DOC_BY_PDF = {};  /* путь PDF → документ TeX, у которого есть название */
   var BACK = {};        /* путь → кто на него ссылается */
-  var VIEW = "proekty";
+  /* С 29.11.2026 сайт открывается вкладкой «Интенсив»: владелец перед
+     МЭ по ИИ — «сейчас фокус чисто на интенсиве». Закончится — вернуть
+     "proekty" и снять кнопку в index.html. */
+  var VIEW = "intensiv";
   var V = "";           /* метка сборки в адресах данных */
 
   /* Стадии производства ролика по порядку: класс берётся по месту в списке,
@@ -1290,6 +1293,34 @@
     });
   }
 
+  /* ── вкладка «Интенсив» ──────────────────────────────── */
+
+  /* Интенсив к МЭ по ИИ (29.11–8.12.2026) — та же заметка, что раздел
+     «Интенсив к МЭ» на сайте курса: ml/listki/intensive/README.md.
+     Вступление — план, разделы «## день» — карточки дней со ссылками
+     на условия, задачи и шпаргалки. Показывается как заметка, целиком. */
+  var INTENSIV = "ml/listki/intensive/README.md";
+
+  function fillIntensiv(host, src) {
+    var box = el("article", "note");
+    var body = el("div");
+    renderMarkdown(stripFrontmatter(src), body);
+    var h1 = body.querySelector("h1");
+    box.appendChild(h1 || el("h1", null, "Интенсив к МЭ"));
+    groupSections(body);
+    box.appendChild(body);
+    host.appendChild(box);
+  }
+
+  function viewIntensiv(main) {
+    if (SRC[INTENSIV] != null) return fillIntensiv(main, SRC[INTENSIV]);
+    var host = el("div");
+    main.appendChild(host);
+    loadNote(INTENSIV).then(function (src) { fillIntensiv(host, src); }).catch(function () {
+      empty(block(host, "Интенсив к МЭ", "ans"), "План интенсива не загрузился.");
+    });
+  }
+
   /* ── вкладка «ИИ» ────────────────────────────────────── */
 
   /* Курс подготовки к ВсОШ по ИИ — тот же вид, что на его сайте
@@ -2072,6 +2103,7 @@
     var hash = decodeURI(location.hash.replace(/^#/, ""));
     if (hash.indexOf("/n/") === 0) return hash.slice(3);
     if (isDetail(location.hash)) return "";
+    if (VIEW === "intensiv") return INTENSIV;
     return VIEW === "math" ? SERII : (VIEW === "physics" ? PHYS_PLAN : "");
   }
 
@@ -2131,6 +2163,7 @@
     if (hash.indexOf("/f/") === 0) return viewFile(main, hash.slice(3));
     if (hash.indexOf("/t/") === 0) return viewTrail(main, hash.slice(3));
 
+    if (VIEW === "intensiv") return viewIntensiv(main);
     if (VIEW === "physics") return viewPhysics(main);
     if (VIEW === "math") return viewMath(main);
     if (VIEW === "ml") return viewMl(main);
