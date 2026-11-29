@@ -12,10 +12,7 @@
   var BY_FILE = {};     /* имя файла без расширения → приложенный файл */
   var DOC_BY_PDF = {};  /* путь PDF → документ TeX, у которого есть название */
   var BACK = {};        /* путь → кто на него ссылается */
-  /* С 29.11.2026 сайт открывается вкладкой «Интенсив»: владелец перед
-     МЭ по ИИ — «сейчас фокус чисто на интенсиве». Закончится — вернуть
-     "proekty" и снять кнопку в index.html. */
-  var VIEW = "intensiv";
+  var VIEW = "proekty";
   var V = "";           /* метка сборки в адресах данных */
 
   /* Стадии производства ролика по порядку: класс берётся по месту в списке,
@@ -1293,12 +1290,13 @@
     });
   }
 
-  /* ── вкладка «Интенсив» ──────────────────────────────── */
+  /* ── интенсив — в начале вкладки «ИИ» ────────────────── */
 
   /* Интенсив к МЭ по ИИ (29.11–8.12.2026) — та же заметка, что раздел
      «Интенсив к МЭ» на сайте курса: ml/listki/intensive/README.md.
-     Вступление — план, разделы «## день» — карточки дней со ссылками
-     на условия, задачи и шпаргалки. Показывается как заметка, целиком. */
+     Вступление — план, разделы «## день» — дни со ссылками на урок,
+     задачи и файлы. Стоит первым во вкладке «ИИ», целиком, как заметка;
+     с 29.11 отдельной вкладкой не был — владелец попросил во «ИИ». */
   var INTENSIV = "ml/listki/intensive/README.md";
 
   function fillIntensiv(host, src) {
@@ -1410,6 +1408,7 @@
   }
 
   function viewMl(main) {
+    viewIntensiv(main);
     mlTrails(main);
     var docs = (DATA.tex || []).filter(isMl);
     var known = ML_GROUPS.map(function (g) { return g[0]; });
@@ -2103,7 +2102,7 @@
     var hash = decodeURI(location.hash.replace(/^#/, ""));
     if (hash.indexOf("/n/") === 0) return hash.slice(3);
     if (isDetail(location.hash)) return "";
-    if (VIEW === "intensiv") return INTENSIV;
+    if (VIEW === "ml") return INTENSIV;
     return VIEW === "math" ? SERII : (VIEW === "physics" ? PHYS_PLAN : "");
   }
 
@@ -2163,7 +2162,6 @@
     if (hash.indexOf("/f/") === 0) return viewFile(main, hash.slice(3));
     if (hash.indexOf("/t/") === 0) return viewTrail(main, hash.slice(3));
 
-    if (VIEW === "intensiv") return viewIntensiv(main);
     if (VIEW === "physics") return viewPhysics(main);
     if (VIEW === "math") return viewMath(main);
     if (VIEW === "ml") return viewMl(main);
