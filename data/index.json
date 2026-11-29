@@ -1016,6 +1016,8 @@
     "graphs",
     "graphs-razbor",
     "municipal-mix-dz",
+    "municipal-mix-dz-02",
+    "municipal-mix-dz-02-razbor",
     "municipal-mix-dz-razbor",
     "neravenstva-zanyatie-01",
     "ocenka-i-primer-zanyatie-01",
@@ -1951,6 +1953,26 @@
    "thumb": "data/thumbs/tutoring/listki/matozhidanie.png"
   },
   {
+   "path": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "municipal-mix-dz-02-razbor",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 189396,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/municipal-mix-dz-02.pdf",
+   "folder": "tutoring/listki",
+   "title": "municipal-mix-dz-02",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 138164,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02.png"
+  },
+  {
    "path": "tutoring/listki/municipal-mix-dz-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "municipal-mix-dz-razbor",
@@ -2813,6 +2835,24 @@
    "num": "",
    "date": "2026-11-25",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
+  },
+  {
+   "title": "Разнобой к муниципальному этапу, серия 2",
+   "tex": "municipal-mix-dz-02.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/municipal-mix-dz-02.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02.png"
+  },
+  {
+   "title": "Разнобой к муниципальному этапу, серия 2",
+   "tex": "municipal-mix-dz-02-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02-razbor.png"
   },
   {
    "title": "Разнобой к муниципальному этапу",
