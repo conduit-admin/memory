@@ -1013,6 +1013,8 @@
    "links": [
     "graficheskiy-metod",
     "graficheskiy-metod-razbor",
+    "graphs",
+    "graphs-razbor",
     "municipal-mix-dz",
     "municipal-mix-dz-razbor",
     "neravenstva-zanyatie-01",
@@ -1057,6 +1059,7 @@
     "tyulenev-stepan-14",
     "tyulenev-stepan-15",
     "tyulenev-stepan-16",
+    "tyulenev-stepan-17",
     "uravneniya-v-celyh",
     "uravneniya-v-celyh-razbor",
     "vpisannost",
@@ -1886,6 +1889,26 @@
    "size": 153298,
    "date": "2026-11-10",
    "thumb": "data/thumbs/tutoring/listki/graficheskiy-metod.png"
+  },
+  {
+   "path": "tutoring/listki/graphs-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "graphs-razbor",
+   "kind": "pdf",
+   "pages": 10,
+   "size": 207367,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/graphs-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/graphs.pdf",
+   "folder": "tutoring/listki",
+   "title": "graphs",
+   "kind": "pdf",
+   "pages": 5,
+   "size": 122338,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/graphs.png"
   },
   {
    "path": "tutoring/listki/kinematika-razbor.pdf",
@@ -2727,6 +2750,24 @@
    "num": "",
    "date": "2026-11-10",
    "thumb": "data/thumbs/tutoring/listki/graficheskiy-metod-razbor.png"
+  },
+  {
+   "title": "Графы",
+   "tex": "graphs.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/graphs.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/graphs.png"
+  },
+  {
+   "title": "Графы",
+   "tex": "graphs-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/graphs-razbor.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/graphs-razbor.png"
   },
   {
    "title": "Бросок и окружность",
