@@ -20,6 +20,8 @@
 
 - [Условие варианта, PDF без решений](https://vos.olimpiada.ru/upload/files/Arhive_tasks/2025-26/mun/ai/tasks-ai-9-11-mun-msk-25-26.pdf)
 - [Сдача: задачи mun1–mun6](https://conduit-admin.github.io/vsosh-ii/treyl.html#mun/%D0%A1%D0%B8%D1%80%D0%B8%D1%83%D1%81%20III)
+- [Повторить накануне: шпаргалка «Таблицы в pandas»](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy-shpargalka.pdf)
+- [Повторить накануне: шпаргалка «Матрицы»](https://conduit-admin.github.io/vsosh-ii/data/files/matricy-shpargalka.pdf)
 
 ## Пн 30.11 — Разбор тура 1
 
@@ -48,6 +50,8 @@
 
 - [Условие варианта — PDF разбора: решение сразу под условием, листать аккуратно](https://uts.sirius.online/smt-portal/content/_image/94185d4b2978409423b05fd1d88eef7950cb9c79)
 - [Сдача: задачи mun7–mun12](https://conduit-admin.github.io/vsosh-ii/treyl.html#mun/%D0%A1%D0%B8%D1%80%D0%B8%D1%83%D1%81%20I)
+- [Повторить накануне: шпаргалка «Таблицы в pandas»](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy-shpargalka.pdf)
+- [Повторить накануне: шпаргалка «Матрицы»](https://conduit-admin.github.io/vsosh-ii/data/files/matricy-shpargalka.pdf)
 
 ## Вс 6.12 — Разбор тура 2
 
