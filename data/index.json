@@ -98,6 +98,13 @@
    "links": []
   },
   {
+   "path": "ml/kontest/tour/usloviya.md",
+   "folder": "ml/kontest/tour",
+   "title": "Задачник «Туры»",
+   "fm": {},
+   "links": []
+  },
+  {
    "path": "ml/kruzhok.md",
    "folder": "ml",
    "title": "Кружок по ML",
@@ -3704,6 +3711,16 @@
     "ряд"
    ],
    "thumb": "data/thumbs/treyly/prog.svg"
+  },
+  {
+   "id": "tour",
+   "title": "Туры",
+   "path": "ml/kontest/tour/usloviya.md",
+   "date": "2026-11-30",
+   "n": 6,
+   "metki": [
+    "тур 1"
+   ]
   }
  ]
 }
