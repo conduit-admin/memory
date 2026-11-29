@@ -146,19 +146,19 @@ type: plan
   разделами по частям ролика под платиновыми плашками; выбранный вариант —
   золотом на чёрном, как выбранная вкладка сайта.
 - `stranica.py` — пишет страницу микшера по шаблону: партитура зовёт его
-  в конце, а он кладёт рядом `oformlenie/` — шрифт Golos из `golos/fonts`
-  и муар фона из `oformlenie/muar.svg` (копия плитки сайта, её собирает
+  в конце, а он кладёт рядом `oformlenie/` — шрифт Golos из `voice/fonts`
+  и муар фона из `design/muar.svg` (копия плитки сайта, её собирает
   `tools/muar.py` в репозитории витрины). Без партитуры пересобирает
   одну страницу по готовому `mix.json` — так правится оформление, не
-  пересчитывая звук: `.venv/Scripts/python.exe kanal/zvuk/stranica.py rotating_liquid`.
+  пересчитывая звук: `.venv/Scripts/python.exe channel/sound/stranica.py rotating_liquid`.
 
 ## Запуск
 
 Из папки `manim`, интерпретатором её venv:
 
 ```
-.venv/Scripts/python.exe kanal/zvuk/isogonal_squares.py
-.venv/Scripts/python.exe kanal/studiya/studiya.py
+.venv/Scripts/python.exe channel/sound/isogonal_squares.py
+.venv/Scripts/python.exe channel/studio/studiya.py
 ```
 
 Первое собирает дорожки и страницу, второе — студия: микшер ролика —

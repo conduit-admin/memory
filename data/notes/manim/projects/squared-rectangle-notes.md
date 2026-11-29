@@ -9,8 +9,8 @@ data: 2026-09-18
 
 Хендофф для будущих агентов: математика, устройство файла, раскадровка,
 приёмы и грабли. Карточка — `squared-rectangle.md`, стиль серии —
-`../styles/vertikal.md`, конвенции ролика — `../kanal/konvencii.md`,
-озвучка — будет в `../kanal/ozvuchka/squared_rectangle.md`, текст владельца.
+`../styles/vertikal.md`, конвенции ролика — `../channel/konvencii.md`,
+озвучка — будет в `../channel/narration/squared_rectangle.md`, текст владельца.
 
 ## Математика
 
@@ -193,7 +193,7 @@ $R$ (линия растёт ровно там, где фронт), `cut_tips` �
   -0.05 ... -frames:v 1` и `-frames:v 1`, разность по пикселям; шум кодека —
   среднее $< 0.5$, доля пикселей с разницей $> 24$ — тысячные процента.
   Так же петля: первый кадр `PlatePromise` против последнего `LoopClose`.
-- `python manim/kanal/statika.py <mp4> --min 2` — стоячих участков нет.
+- `python manim/channel/statika.py <mp4> --min 2` — стоячих участков нет.
 - Кадр из середины: `ffmpeg -ss <t> -i <mp4> -frames:v 1 out.png`, кроп
   `-vf crop=w:h:x:y,scale=...:flags=neighbor` для пикселей. ffmpeg —
   `%LOCALAPPDATA%\ffmpegio\ffmpeg-downloader\ffmpeg\bin`.

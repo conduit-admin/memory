@@ -253,22 +253,8 @@
    ]
   },
   {
-   "path": "manim/kanal/golos/README.md",
-   "folder": "manim/kanal/golos",
-   "title": "Запись голоса",
-   "fm": {
-    "type": "plan"
-   },
-   "links": [
-    "bumaga",
-    "konvencii",
-    "montazh",
-    "steklo"
-   ]
-  },
-  {
-   "path": "manim/kanal/idei.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/idei.md",
+   "folder": "manim/channel",
    "title": "Банк тем",
    "fm": {
     "type": "plan"
@@ -278,8 +264,8 @@
    ]
   },
   {
-   "path": "manim/kanal/konvencii.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/konvencii.md",
+   "folder": "manim/channel",
    "title": "Конвенции канала",
    "fm": {
     "type": "plan"
@@ -291,8 +277,8 @@
    ]
   },
   {
-   "path": "manim/kanal/montazh.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/montazh.md",
+   "folder": "manim/channel",
    "title": "Монтаж",
    "fm": {
     "type": "style",
@@ -304,8 +290,113 @@
    ]
   },
   {
-   "path": "manim/kanal/ochered.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/narration/broken_stick.md",
+   "folder": "manim/channel/narration",
+   "title": "Палочка на n кусков",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "montazh",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/compass_center.md",
+   "folder": "manim/channel/narration",
+   "title": "Центр одним циркулем",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "compass-center",
+    "ochered",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/cursor.md",
+   "folder": "manim/channel/narration",
+   "title": "Задача о курсоре",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "konvencii",
+    "ochered",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/orthocentric.md",
+   "folder": "manim/channel/narration",
+   "title": "Ортоцентрические тетраэдры",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "montazh",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/planar.md",
+   "folder": "manim/channel/narration",
+   "title": "Раскраска в 5 цветов",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "montazh",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/rotating_liquid.md",
+   "folder": "manim/channel/narration",
+   "title": "Параболоид жидкости",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "montazh",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/squared_rectangle.md",
+   "folder": "manim/channel/narration",
+   "title": "Разрезание на квадраты",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "montazh",
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/narration/strategy_stealing.md",
+   "folder": "manim/channel/narration",
+   "title": "Заимствование стратегии",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": [
+    "telegram",
+    "youtube"
+   ]
+  },
+  {
+   "path": "manim/channel/ochered.md",
+   "folder": "manim/channel",
    "title": "Очередь выпуска",
    "fm": {
     "type": "plan"
@@ -319,113 +410,8 @@
    ]
   },
   {
-   "path": "manim/kanal/ozvuchka/broken_stick.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Палочка на n кусков",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "montazh",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/compass_center.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Центр одним циркулем",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "compass-center",
-    "ochered",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/cursor.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Задача о курсоре",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "konvencii",
-    "ochered",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/orthocentric.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Ортоцентрические тетраэдры",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "montazh",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/planar.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Раскраска в 5 цветов",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "montazh",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/rotating_liquid.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Параболоид жидкости",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "montazh",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/squared_rectangle.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Разрезание на квадраты",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "montazh",
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/ozvuchka/strategy_stealing.md",
-   "folder": "manim/kanal/ozvuchka",
-   "title": "Заимствование стратегии",
-   "fm": {
-    "type": "ozvuchka"
-   },
-   "links": [
-    "telegram",
-    "youtube"
-   ]
-  },
-  {
-   "path": "manim/kanal/README.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/README.md",
+   "folder": "manim/channel",
    "title": "Канал",
    "fm": {
     "type": "plan",
@@ -442,8 +428,20 @@
    ]
   },
   {
-   "path": "manim/kanal/studiya/README.md",
-   "folder": "manim/kanal/studiya",
+   "path": "manim/channel/sound/README.md",
+   "folder": "manim/channel/sound",
+   "title": "Звук кодом",
+   "fm": {
+    "type": "plan"
+   },
+   "links": [
+    "bumaga",
+    "montazh"
+   ]
+  },
+  {
+   "path": "manim/channel/studio/README.md",
+   "folder": "manim/channel/studio",
    "title": "Студия",
    "fm": {
     "type": "plan"
@@ -453,8 +451,8 @@
    ]
   },
   {
-   "path": "manim/kanal/telegram.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/telegram.md",
+   "folder": "manim/channel",
    "title": "Telegram: канал и посты",
    "fm": {
     "type": "plan",
@@ -465,8 +463,22 @@
    ]
   },
   {
-   "path": "manim/kanal/youtube.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/voice/README.md",
+   "folder": "manim/channel/voice",
+   "title": "Запись голоса",
+   "fm": {
+    "type": "plan"
+   },
+   "links": [
+    "bumaga",
+    "konvencii",
+    "montazh",
+    "steklo"
+   ]
+  },
+  {
+   "path": "manim/channel/youtube.md",
+   "folder": "manim/channel",
    "title": "YouTube: канал и настройки",
    "fm": {
     "type": "plan",
@@ -479,8 +491,8 @@
    ]
   },
   {
-   "path": "manim/kanal/zadachi-kruzhka.md",
-   "folder": "manim/kanal",
+   "path": "manim/channel/zadachi-kruzhka.md",
+   "folder": "manim/channel",
    "title": "Задачи кружка для роликов",
    "fm": {
     "type": "plan"
@@ -490,38 +502,12 @@
    ]
   },
   {
-   "path": "manim/kanal/zvuk/README.md",
-   "folder": "manim/kanal/zvuk",
-   "title": "Звук кодом",
-   "fm": {
-    "type": "plan"
-   },
-   "links": [
-    "bumaga",
-    "montazh"
-   ]
-  },
-  {
    "path": "manim/media/golos/proba/isogonal_squares.md",
    "folder": "manim/media/golos/proba",
    "title": "Проба",
    "fm": {
     "type": "proba"
    },
-   "links": []
-  },
-  {
-   "path": "manim/nabroski/README.md",
-   "folder": "manim/nabroski",
-   "title": "Наброски",
-   "fm": {},
-   "links": []
-  },
-  {
-   "path": "manim/nabroski/strategy-stealing.md",
-   "folder": "manim/nabroski",
-   "title": "Заимствование стратегии",
-   "fm": {},
    "links": []
   },
   {
@@ -802,6 +788,20 @@
    "links": []
   },
   {
+   "path": "manim/sketches/README.md",
+   "folder": "manim/sketches",
+   "title": "Наброски",
+   "fm": {},
+   "links": []
+  },
+  {
+   "path": "manim/sketches/strategy-stealing.md",
+   "folder": "manim/sketches",
+   "title": "Заимствование стратегии",
+   "fm": {},
+   "links": []
+  },
+  {
    "path": "manim/styles/vertikal.md",
    "folder": "manim/styles",
    "title": "Вертикаль",
@@ -928,8 +928,8 @@
    "links": []
   },
   {
-   "path": "tex/documents/kanal/README.md",
-   "folder": "tex/documents/kanal",
+   "path": "tex/documents/channel/README.md",
+   "folder": "tex/documents/channel",
    "title": "Разборы к роликам",
    "fm": {},
    "links": []
@@ -959,8 +959,8 @@
    "links": []
   },
   {
-   "path": "tutoring/ucheniki/dmitriy-hft.md",
-   "folder": "tutoring/ucheniki",
+   "path": "tutoring/students/dmitriy-hft.md",
+   "folder": "tutoring/students",
    "title": "Дмитрий",
    "fm": {
     "type": "uchenik",
@@ -995,8 +995,8 @@
    ]
   },
   {
-   "path": "tutoring/ucheniki/tyulenev-stepan.md",
-   "folder": "tutoring/ucheniki",
+   "path": "tutoring/students/tyulenev-stepan.md",
+   "folder": "tutoring/students",
    "title": "Степан Тюленев",
    "fm": {
     "type": "uchenik",
@@ -1068,8 +1068,8 @@
    ]
   },
   {
-   "path": "roli/core.md",
-   "folder": "roli",
+   "path": "start/core.md",
+   "folder": "start",
    "title": "Ядро",
    "fm": {
     "type": "rol",
@@ -1083,344 +1083,344 @@
  ],
  "files": [
   {
-   "path": "physics/listki/eksperiment/eksperiment-01.pdf",
-   "folder": "physics/listki/eksperiment",
+   "path": "physics/sheets/experiment/eksperiment-01.pdf",
+   "folder": "physics/sheets/experiment",
    "title": "eksperiment-01",
    "kind": "pdf",
    "pages": 4,
    "size": 138373,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/physics/listki/eksperiment/eksperiment-01.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/experiment/eksperiment-01.png"
   },
   {
-   "path": "physics/listki/razbory/seriya-01-razbor.pdf",
-   "folder": "physics/listki/razbory",
-   "title": "seriya-01-razbor",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 281539,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/physics/listki/razbory/seriya-01-razbor.png"
-  },
-  {
-   "path": "physics/listki/razbory/seriya-02-razbor.pdf",
-   "folder": "physics/listki/razbory",
-   "title": "seriya-02-razbor",
-   "kind": "pdf",
-   "pages": 7,
-   "size": 267977,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/physics/listki/razbory/seriya-02-razbor.png"
-  },
-  {
-   "path": "physics/listki/razbory/seriya-04-razbor.pdf",
-   "folder": "physics/listki/razbory",
-   "title": "seriya-04-razbor",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 260211,
-   "date": "2026-10-22",
-   "thumb": "data/thumbs/physics/listki/razbory/seriya-04-razbor.png"
-  },
-  {
-   "path": "physics/listki/serii/seriya-01.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-01.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-01",
    "kind": "pdf",
    "pages": 4,
    "size": 169470,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-01.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-01.png"
   },
   {
-   "path": "physics/listki/serii/seriya-02.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-02.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-02",
    "kind": "pdf",
    "pages": 4,
    "size": 191955,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-02.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-02.png"
   },
   {
-   "path": "physics/listki/serii/seriya-03.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-03.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-03",
    "kind": "pdf",
    "pages": 6,
    "size": 183860,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-03.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-03.png"
   },
   {
-   "path": "physics/listki/serii/seriya-04.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-04.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-04",
    "kind": "pdf",
    "pages": 5,
    "size": 174104,
-   "date": "2026-10-17",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-04.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-04.png"
   },
   {
-   "path": "physics/listki/serii/seriya-05.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-05.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-05",
    "kind": "pdf",
    "pages": 5,
    "size": 191277,
-   "date": "2026-10-22",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-05.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-05.png"
   },
   {
-   "path": "physics/listki/serii/seriya-06.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-06.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-06",
    "kind": "pdf",
    "pages": 4,
    "size": 203288,
-   "date": "2026-10-29",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-06.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-06.png"
   },
   {
-   "path": "physics/listki/serii/seriya-07.pdf",
-   "folder": "physics/listki/serii",
+   "path": "physics/sheets/problem-sets/seriya-07.pdf",
+   "folder": "physics/sheets/problem-sets",
    "title": "seriya-07",
    "kind": "pdf",
    "pages": 6,
    "size": 182711,
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-07.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-07.png"
   },
   {
-   "path": "physics/listki/teoriya/elektrostatika-teoriya.pdf",
-   "folder": "physics/listki/teoriya",
+   "path": "physics/sheets/solutions/seriya-01-razbor.pdf",
+   "folder": "physics/sheets/solutions",
+   "title": "seriya-01-razbor",
+   "kind": "pdf",
+   "pages": 8,
+   "size": 281539,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/solutions/seriya-01-razbor.png"
+  },
+  {
+   "path": "physics/sheets/solutions/seriya-02-razbor.pdf",
+   "folder": "physics/sheets/solutions",
+   "title": "seriya-02-razbor",
+   "kind": "pdf",
+   "pages": 7,
+   "size": 267977,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/solutions/seriya-02-razbor.png"
+  },
+  {
+   "path": "physics/sheets/solutions/seriya-04-razbor.pdf",
+   "folder": "physics/sheets/solutions",
+   "title": "seriya-04-razbor",
+   "kind": "pdf",
+   "pages": 9,
+   "size": 260211,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/solutions/seriya-04-razbor.png"
+  },
+  {
+   "path": "physics/sheets/theory/elektrostatika-teoriya.pdf",
+   "folder": "physics/sheets/theory",
    "title": "elektrostatika-teoriya",
    "kind": "pdf",
    "pages": 8,
    "size": 196010,
-   "date": "2026-10-29",
-   "thumb": "data/thumbs/physics/listki/teoriya/elektrostatika-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/elektrostatika-teoriya.png"
   },
   {
-   "path": "physics/listki/teoriya/kolebaniya-teoriya.pdf",
-   "folder": "physics/listki/teoriya",
+   "path": "physics/sheets/theory/kolebaniya-teoriya.pdf",
+   "folder": "physics/sheets/theory",
    "title": "kolebaniya-teoriya",
    "kind": "pdf",
    "pages": 3,
    "size": 137455,
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/physics/listki/teoriya/kolebaniya-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/kolebaniya-teoriya.png"
   },
   {
-   "path": "physics/listki/teoriya/magnetizm-teoriya.pdf",
-   "folder": "physics/listki/teoriya",
+   "path": "physics/sheets/theory/magnetizm-teoriya.pdf",
+   "folder": "physics/sheets/theory",
    "title": "magnetizm-teoriya",
    "kind": "pdf",
    "pages": 3,
    "size": 132681,
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/physics/listki/teoriya/magnetizm-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/magnetizm-teoriya.png"
   },
   {
-   "path": "physics/listki/teoriya/termodinamika-teoriya.pdf",
-   "folder": "physics/listki/teoriya",
+   "path": "physics/sheets/theory/termodinamika-teoriya.pdf",
+   "folder": "physics/sheets/theory",
    "title": "termodinamika-teoriya",
    "kind": "pdf",
    "pages": 3,
    "size": 141354,
-   "date": "2026-10-22",
-   "thumb": "data/thumbs/physics/listki/teoriya/termodinamika-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/termodinamika-teoriya.png"
   },
   {
-   "path": "physics/listki/teoriya/zakony-sohraneniya-teoriya.pdf",
-   "folder": "physics/listki/teoriya",
+   "path": "physics/sheets/theory/zakony-sohraneniya-teoriya.pdf",
+   "folder": "physics/sheets/theory",
    "title": "zakony-sohraneniya-teoriya",
    "kind": "pdf",
    "pages": 4,
    "size": 157448,
-   "date": "2026-10-17",
-   "thumb": "data/thumbs/physics/listki/teoriya/zakony-sohraneniya-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/zakony-sohraneniya-teoriya.png"
   },
   {
-   "path": "math/serii/grobariy.pdf",
-   "folder": "math/serii",
-   "title": "grobariy",
-   "kind": "pdf",
-   "pages": 2,
-   "size": 169423,
-   "date": "2026-11-18"
-  },
-  {
-   "path": "math/serii/seriya-01.pdf",
-   "folder": "math/serii",
-   "title": "seriya-01",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 122449,
-   "date": "2026-09-07"
-  },
-  {
-   "path": "math/serii/seriya-02.pdf",
-   "folder": "math/serii",
-   "title": "seriya-02",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 106348,
-   "date": "2026-09-09"
-  },
-  {
-   "path": "math/serii/seriya-03.pdf",
-   "folder": "math/serii",
-   "title": "seriya-03",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 101490,
-   "date": "2026-09-10"
-  },
-  {
-   "path": "math/serii/seriya-04.pdf",
-   "folder": "math/serii",
-   "title": "seriya-04",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 112177,
-   "date": "2026-09-13"
-  },
-  {
-   "path": "math/serii/seriya-05.pdf",
-   "folder": "math/serii",
-   "title": "seriya-05",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 114928,
-   "date": "2026-09-27"
-  },
-  {
-   "path": "math/serii/seriya-06.pdf",
-   "folder": "math/serii",
-   "title": "seriya-06",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 105199,
-   "date": "2026-09-28"
-  },
-  {
-   "path": "math/serii/seriya-07.pdf",
-   "folder": "math/serii",
-   "title": "seriya-07",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 134342,
-   "date": "2026-10-02"
-  },
-  {
-   "path": "math/serii/seriya-08.pdf",
-   "folder": "math/serii",
-   "title": "seriya-08",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 100298,
-   "date": "2026-10-04"
-  },
-  {
-   "path": "math/serii/seriya-09.pdf",
-   "folder": "math/serii",
-   "title": "seriya-09",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 159611,
-   "date": "2026-10-08"
-  },
-  {
-   "path": "math/serii/seriya-10.pdf",
-   "folder": "math/serii",
-   "title": "seriya-10",
-   "kind": "pdf",
-   "pages": 1,
-   "size": 110922,
-   "date": "2026-10-15"
-  },
-  {
-   "path": "math/serii/seriya-11.pdf",
-   "folder": "math/serii",
-   "title": "seriya-11",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 137258,
-   "date": "2026-10-15"
-  },
-  {
-   "path": "math/serii/seriya-12.pdf",
-   "folder": "math/serii",
-   "title": "seriya-12",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 137442,
-   "date": "2026-10-18"
-  },
-  {
-   "path": "math/serii/seriya-13.pdf",
-   "folder": "math/serii",
-   "title": "seriya-13",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 121752,
-   "date": "2026-10-22"
-  },
-  {
-   "path": "math/serii/seriya-14.pdf",
-   "folder": "math/serii",
-   "title": "seriya-14",
-   "kind": "pdf",
-   "pages": 1,
-   "size": 129670,
-   "date": "2026-10-25"
-  },
-  {
-   "path": "math/serii/seriya-15.pdf",
-   "folder": "math/serii",
-   "title": "seriya-15",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 132477,
-   "date": "2026-10-29"
-  },
-  {
-   "path": "math/serii/seriya-16.pdf",
-   "folder": "math/serii",
-   "title": "seriya-16",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 120258,
-   "date": "2026-11-08"
-  },
-  {
-   "path": "math/serii/seriya-17.pdf",
-   "folder": "math/serii",
-   "title": "seriya-17",
-   "kind": "pdf",
-   "pages": 0,
-   "size": 119496,
-   "date": "2026-11-08"
-  },
-  {
-   "path": "math/zadachniki/gorod-10.pdf",
-   "folder": "math/zadachniki",
+   "path": "math/problem-books/gorod-10.pdf",
+   "folder": "math/problem-books",
    "title": "gorod-10",
    "kind": "pdf",
    "pages": 0,
    "size": 491772,
-   "date": "2026-09-13"
+   "date": "2026-11-29"
   },
   {
-   "path": "math/zadachniki/lager-10.pdf",
-   "folder": "math/zadachniki",
+   "path": "math/problem-books/lager-10.pdf",
+   "folder": "math/problem-books",
    "title": "lager-10",
    "kind": "pdf",
    "pages": 0,
    "size": 325713,
-   "date": "2026-09-13"
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/grobariy.pdf",
+   "folder": "math/problem-sets",
+   "title": "grobariy",
+   "kind": "pdf",
+   "pages": 2,
+   "size": 169423,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-01.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-01",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 122449,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-02.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-02",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 106348,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-03.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-03",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 101490,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-04.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-04",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 112177,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-05.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-05",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 114928,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-06.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-06",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 105199,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-07.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-07",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 134342,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-08.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-08",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 100298,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-09.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-09",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 159611,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-10.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-10",
+   "kind": "pdf",
+   "pages": 1,
+   "size": 110922,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-11.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-11",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 137258,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-12.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-12",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 137442,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-13.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-13",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 121752,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-14.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-14",
+   "kind": "pdf",
+   "pages": 1,
+   "size": 129670,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-15.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-15",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 132477,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-16.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-16",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 120258,
+   "date": "2026-11-29"
+  },
+  {
+   "path": "math/problem-sets/seriya-17.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-17",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 119496,
+   "date": "2026-11-29"
   },
   {
    "path": "ml/listki/teoriya/massivy-shpargalka.pdf",
@@ -1603,6 +1603,66 @@
    "thumb": "data/thumbs/ml/listki/teoriya/tablicy.png"
   },
   {
+   "path": "tex/documents/channel/broken-stick.pdf",
+   "folder": "tex/documents/channel",
+   "title": "broken-stick",
+   "kind": "pdf",
+   "pages": 4,
+   "size": 192469,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/broken-stick.png"
+  },
+  {
+   "path": "tex/documents/channel/compass-center.pdf",
+   "folder": "tex/documents/channel",
+   "title": "compass-center",
+   "kind": "pdf",
+   "pages": 5,
+   "size": 228765,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/compass-center.png"
+  },
+  {
+   "path": "tex/documents/channel/orthocentric.pdf",
+   "folder": "tex/documents/channel",
+   "title": "orthocentric",
+   "kind": "pdf",
+   "pages": 5,
+   "size": 216032,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/orthocentric.png"
+  },
+  {
+   "path": "tex/documents/channel/planar.pdf",
+   "folder": "tex/documents/channel",
+   "title": "planar",
+   "kind": "pdf",
+   "pages": 5,
+   "size": 254889,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/planar.png"
+  },
+  {
+   "path": "tex/documents/channel/rotating-liquid.pdf",
+   "folder": "tex/documents/channel",
+   "title": "rotating-liquid",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 236372,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/rotating-liquid.png"
+  },
+  {
+   "path": "tex/documents/channel/squared-rectangle.pdf",
+   "folder": "tex/documents/channel",
+   "title": "squared-rectangle",
+   "kind": "pdf",
+   "pages": 4,
+   "size": 226498,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
+  },
+  {
    "path": "tex/documents/chastnye-proizvodnye.pdf",
    "folder": "tex/documents",
    "title": "chastnye-proizvodnye",
@@ -1650,66 +1710,6 @@
    "size": 128211,
    "date": "2026-10-10",
    "thumb": "data/thumbs/tex/documents/integraly-kr.png"
-  },
-  {
-   "path": "tex/documents/kanal/broken-stick.pdf",
-   "folder": "tex/documents/kanal",
-   "title": "broken-stick",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 192469,
-   "date": "2026-10-16",
-   "thumb": "data/thumbs/tex/documents/kanal/broken-stick.png"
-  },
-  {
-   "path": "tex/documents/kanal/compass-center.pdf",
-   "folder": "tex/documents/kanal",
-   "title": "compass-center",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 228765,
-   "date": "2026-11-05",
-   "thumb": "data/thumbs/tex/documents/kanal/compass-center.png"
-  },
-  {
-   "path": "tex/documents/kanal/orthocentric.pdf",
-   "folder": "tex/documents/kanal",
-   "title": "orthocentric",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 216032,
-   "date": "2026-10-21",
-   "thumb": "data/thumbs/tex/documents/kanal/orthocentric.png"
-  },
-  {
-   "path": "tex/documents/kanal/planar.pdf",
-   "folder": "tex/documents/kanal",
-   "title": "planar",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 254889,
-   "date": "2026-10-27",
-   "thumb": "data/thumbs/tex/documents/kanal/planar.png"
-  },
-  {
-   "path": "tex/documents/kanal/rotating-liquid.pdf",
-   "folder": "tex/documents/kanal",
-   "title": "rotating-liquid",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 236372,
-   "date": "2026-10-08",
-   "thumb": "data/thumbs/tex/documents/kanal/rotating-liquid.png"
-  },
-  {
-   "path": "tex/documents/kanal/squared-rectangle.pdf",
-   "folder": "tex/documents/kanal",
-   "title": "squared-rectangle",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 226498,
-   "date": "2026-10-29",
-   "thumb": "data/thumbs/tex/documents/kanal/squared-rectangle.png"
   },
   {
    "path": "tex/documents/kolebaniya-zachet.pdf",
@@ -2565,56 +2565,56 @@
   {
    "title": "Сломанная палочка",
    "tex": "broken-stick.tex",
-   "group": "kanal",
-   "pdf": "tex/documents/kanal/broken-stick.pdf",
+   "group": "channel",
+   "pdf": "tex/documents/channel/broken-stick.pdf",
    "num": "",
-   "date": "2026-10-16",
-   "thumb": "data/thumbs/tex/documents/kanal/broken-stick.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/broken-stick.png"
   },
   {
    "title": "Можно ли найти центр без линейки?",
    "tex": "compass-center.tex",
-   "group": "kanal",
-   "pdf": "tex/documents/kanal/compass-center.pdf",
+   "group": "channel",
+   "pdf": "tex/documents/channel/compass-center.pdf",
    "num": "",
-   "date": "2026-11-05",
-   "thumb": "data/thumbs/tex/documents/kanal/compass-center.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/compass-center.png"
   },
   {
    "title": "Сфера двадцати четырёх точек",
    "tex": "orthocentric.tex",
-   "group": "kanal",
-   "pdf": "tex/documents/kanal/orthocentric.pdf",
+   "group": "channel",
+   "pdf": "tex/documents/channel/orthocentric.pdf",
    "num": "",
-   "date": "2026-10-21",
-   "thumb": "data/thumbs/tex/documents/kanal/orthocentric.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/orthocentric.png"
   },
   {
    "title": "Пять красок",
    "tex": "planar.tex",
-   "group": "kanal",
-   "pdf": "tex/documents/kanal/planar.pdf",
+   "group": "channel",
+   "pdf": "tex/documents/channel/planar.pdf",
    "num": "",
-   "date": "2026-10-27",
-   "thumb": "data/thumbs/tex/documents/kanal/planar.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/planar.png"
   },
   {
    "title": "Вращение жидкости",
    "tex": "rotating-liquid.tex",
-   "group": "kanal",
-   "pdf": "tex/documents/kanal/rotating-liquid.pdf",
+   "group": "channel",
+   "pdf": "tex/documents/channel/rotating-liquid.pdf",
    "num": "",
-   "date": "2026-10-08",
-   "thumb": "data/thumbs/tex/documents/kanal/rotating-liquid.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/rotating-liquid.png"
   },
   {
    "title": "Разрезание на квадраты",
    "tex": "squared-rectangle.tex",
-   "group": "kanal",
-   "pdf": "tex/documents/kanal/squared-rectangle.pdf",
+   "group": "channel",
+   "pdf": "tex/documents/channel/squared-rectangle.pdf",
    "num": "",
-   "date": "2026-10-29",
-   "thumb": "data/thumbs/tex/documents/kanal/squared-rectangle.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
   },
   {
    "title": "Линейные модели",
@@ -3294,157 +3294,157 @@
   {
    "title": "Вязкость и упругость",
    "tex": "eksperiment-01.tex",
-   "group": "physics/eksperiment",
-   "pdf": "physics/listki/eksperiment/eksperiment-01.pdf",
+   "group": "physics/experiment",
+   "pdf": "physics/sheets/experiment/eksperiment-01.pdf",
    "num": "",
-   "date": "2026-10-13",
+   "date": "2026-11-29",
    "vid": "Эксперимент 1",
-   "thumb": "data/thumbs/physics/listki/eksperiment/eksperiment-01.png"
-  },
-  {
-   "title": "Точечные заряды",
-   "tex": "seriya-01-razbor.tex",
-   "group": "physics/razbory",
-   "pdf": "physics/listki/razbory/seriya-01-razbor.pdf",
-   "num": "",
-   "date": "2026-10-13",
-   "vid": "Разбор серии 1",
-   "thumb": "data/thumbs/physics/listki/razbory/seriya-01-razbor.png"
-  },
-  {
-   "title": "Малые колебания",
-   "tex": "seriya-02-razbor.tex",
-   "group": "physics/razbory",
-   "pdf": "physics/listki/razbory/seriya-02-razbor.pdf",
-   "num": "",
-   "date": "2026-10-13",
-   "vid": "Разбор серии 2",
-   "thumb": "data/thumbs/physics/listki/razbory/seriya-02-razbor.png"
-  },
-  {
-   "title": "Импульс и энергия",
-   "tex": "seriya-04-razbor.tex",
-   "group": "physics/razbory",
-   "pdf": "physics/listki/razbory/seriya-04-razbor.pdf",
-   "num": "",
-   "date": "2026-10-22",
-   "vid": "Разбор серии 4",
-   "thumb": "data/thumbs/physics/listki/razbory/seriya-04-razbor.png"
+   "thumb": "data/thumbs/physics/sheets/experiment/eksperiment-01.png"
   },
   {
    "title": "Точечные заряды",
    "tex": "seriya-01.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-01.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-01.pdf",
    "num": "",
-   "date": "2026-10-13",
+   "date": "2026-11-29",
    "vid": "Серия 1",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-01.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-01.png"
   },
   {
    "title": "Малые колебания",
    "tex": "seriya-02.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-02.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-02.pdf",
    "num": "",
-   "date": "2026-10-13",
+   "date": "2026-11-29",
    "vid": "Серия 2",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-02.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-02.png"
   },
   {
    "title": "Проводники и изображения",
    "tex": "seriya-03.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-03.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-03.pdf",
    "num": "",
-   "date": "2026-10-13",
+   "date": "2026-11-29",
    "vid": "Серия 3",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-03.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-03.png"
   },
   {
    "title": "Импульс и энергия",
    "tex": "seriya-04.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-04.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-04.pdf",
    "num": "",
-   "date": "2026-10-17",
+   "date": "2026-11-29",
    "vid": "Серия 4",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-04.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-04.png"
   },
   {
    "title": "Первое начало",
    "tex": "seriya-05.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-05.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-05.pdf",
    "num": "",
-   "date": "2026-10-22",
+   "date": "2026-11-29",
    "vid": "Серия 5",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-05.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-05.png"
   },
   {
    "title": "Гаусс и суперпозиция",
    "tex": "seriya-06.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-06.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-06.pdf",
    "num": "",
-   "date": "2026-10-29",
+   "date": "2026-11-29",
    "vid": "Серия 6",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-06.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-06.png"
   },
   {
    "title": "Сила Лоренца",
    "tex": "seriya-07.tex",
-   "group": "physics/serii",
-   "pdf": "physics/listki/serii/seriya-07.pdf",
+   "group": "physics/problem-sets",
+   "pdf": "physics/sheets/problem-sets/seriya-07.pdf",
    "num": "",
-   "date": "2026-11-10",
+   "date": "2026-11-29",
    "vid": "Серия 7",
-   "thumb": "data/thumbs/physics/listki/serii/seriya-07.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-07.png"
+  },
+  {
+   "title": "Точечные заряды",
+   "tex": "seriya-01-razbor.tex",
+   "group": "physics/solutions",
+   "pdf": "physics/sheets/solutions/seriya-01-razbor.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "vid": "Разбор серии 1",
+   "thumb": "data/thumbs/physics/sheets/solutions/seriya-01-razbor.png"
+  },
+  {
+   "title": "Малые колебания",
+   "tex": "seriya-02-razbor.tex",
+   "group": "physics/solutions",
+   "pdf": "physics/sheets/solutions/seriya-02-razbor.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "vid": "Разбор серии 2",
+   "thumb": "data/thumbs/physics/sheets/solutions/seriya-02-razbor.png"
+  },
+  {
+   "title": "Импульс и энергия",
+   "tex": "seriya-04-razbor.tex",
+   "group": "physics/solutions",
+   "pdf": "physics/sheets/solutions/seriya-04-razbor.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "vid": "Разбор серии 4",
+   "thumb": "data/thumbs/physics/sheets/solutions/seriya-04-razbor.png"
   },
   {
    "title": "Электростатика",
    "tex": "elektrostatika-teoriya.tex",
-   "group": "physics/teoriya",
-   "pdf": "physics/listki/teoriya/elektrostatika-teoriya.pdf",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/elektrostatika-teoriya.pdf",
    "num": "",
-   "date": "2026-10-29",
-   "thumb": "data/thumbs/physics/listki/teoriya/elektrostatika-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/elektrostatika-teoriya.png"
   },
   {
    "title": "Колебания",
    "tex": "kolebaniya-teoriya.tex",
-   "group": "physics/teoriya",
-   "pdf": "physics/listki/teoriya/kolebaniya-teoriya.pdf",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/kolebaniya-teoriya.pdf",
    "num": "",
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/physics/listki/teoriya/kolebaniya-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/kolebaniya-teoriya.png"
   },
   {
    "title": "Магнетизм",
    "tex": "magnetizm-teoriya.tex",
-   "group": "physics/teoriya",
-   "pdf": "physics/listki/teoriya/magnetizm-teoriya.pdf",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/magnetizm-teoriya.pdf",
    "num": "",
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/physics/listki/teoriya/magnetizm-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/magnetizm-teoriya.png"
   },
   {
    "title": "Термодинамика",
    "tex": "termodinamika-teoriya.tex",
-   "group": "physics/teoriya",
-   "pdf": "physics/listki/teoriya/termodinamika-teoriya.pdf",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/termodinamika-teoriya.pdf",
    "num": "",
-   "date": "2026-10-22",
-   "thumb": "data/thumbs/physics/listki/teoriya/termodinamika-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/termodinamika-teoriya.png"
   },
   {
    "title": "Законы сохранения",
    "tex": "zakony-sohraneniya-teoriya.tex",
-   "group": "physics/teoriya",
-   "pdf": "physics/listki/teoriya/zakony-sohraneniya-teoriya.pdf",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/zakony-sohraneniya-teoriya.pdf",
    "num": "",
-   "date": "2026-10-17",
-   "thumb": "data/thumbs/physics/listki/teoriya/zakony-sohraneniya-teoriya.png"
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/zakony-sohraneniya-teoriya.png"
   },
   {
    "title": "Массивы в numpy",

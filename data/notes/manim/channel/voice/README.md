@@ -69,7 +69,7 @@ type: plan
 
 ## Файл озвучки
 
-`manim/kanal/ozvuchka/<слаг>.md`, пишет автор. Программа читает и правит
+`manim/channel/narration/<слаг>.md`, пишет автор. Программа читает и правит
 **только блок под заголовком `## Текст`**; остальное в файле — партитура
 звука, «чего нельзя потерять», «Выкладка» — не трогается.
 
@@ -98,7 +98,7 @@ type: plan
 - Фраза без тайм-кода (`— текст`) ещё не размечена.
 
 При порядке «голос сначала» программа, собрав голос, дописывает тайм-коды
-в этот блок и кладёт рядом **`ozvuchka/<слаг>.json`** — длительности для
+в этот блок и кладёт рядом **`narration/<слаг>.json`** — длительности для
 кода. Этот файл лежит в git: по нему рендерят обе машины.
 
 ```json
@@ -181,10 +181,10 @@ g.scene("SquaresPromise")     # длительность сцены по гол�
 ## Техника
 
 - Локальная страница в браузере и маленький сервер на Python из
-  manim-venv, как у микшера в `zvuk/`. Запуск из папки `manim`:
-  `.venv/Scripts/python.exe kanal/golos/server.py <слаг>`. localhost —
+  manim-venv, как у микшера в `sound/`. Запуск из папки `manim`:
+  `.venv/Scripts/python.exe channel/voice/server.py <слаг>`. localhost —
   безопасный контекст, браузер даёт микрофон.
-- Страница — в стиле [[bumaga]], общем для студии (`studiya/oformlenie/`);
+- Страница — в стиле [[bumaga]], общем для студии (`studio/design/`);
   до 12.10.2026 была в [[steklo]]. Шрифт Golos Text лежит рядом, в `fonts/`.
   Сцены различаются восемью красками: цвет ничего не значит, только
   отличает сцену от сцены. Адреса на странице относительные — она не знает,
@@ -197,16 +197,16 @@ g.scene("SquaresPromise")     # длительность сцены по гол�
 - Задержка микрофона калибруется один раз на машину: вспышка в кадре,
   хлопок, программа меряет сдвиг и дальше вычитает. Число хранится
   локально, не в git: на ПК и ноутбуке оно разное.
-- Громкость, пик, срез, щелчки — готовыми функциями из `zvuk/dsp.py`.
+- Громкость, пик, срез, щелчки — готовыми функциями из `sound/dsp.py`.
   ffmpeg ищется так же, как в `statika.py`.
 
 ## Запуск
 
-С 12.10.2026 — через студию (`kanal/studiya/`): там каталог роликов,
+С 12.10.2026 — через студию (`channel/studio/`): там каталог роликов,
 и у каждого вкладки «Голос», «Обработка», «Звук». Из папки `manim`:
 
 ```
-.venv/Scripts/python.exe kanal/studiya/studiya.py
+.venv/Scripts/python.exe channel/studio/studiya.py
 ```
 
 Страница записи ролика — `http://localhost:8014/<слаг>/golos/`. Без файла
@@ -215,7 +215,7 @@ g.scene("SquaresPromise")     # длительность сцены по гол�
 Сервер записи запускается и сам, на один ролик, — так работает проба ниже:
 
 ```
-.venv/Scripts/python.exe kanal/golos/server.py <слаг>
+.venv/Scripts/python.exe channel/voice/server.py <слаг>
 ```
 
 Страница — `http://localhost:8010`. Если файла озвучки нет, сервер
@@ -228,7 +228,7 @@ g.scene("SquaresPromise")     # длительность сцены по гол�
 поднимает тот же сервер с этим WAV на входе:
 
 ```
-.venv/Scripts/python.exe kanal/golos/proba.py --serve
+.venv/Scripts/python.exe channel/voice/proba.py --serve
 ```
 
 В отладке WAV идёт по времени видео — как голос, записанный поверх
@@ -242,7 +242,7 @@ g.scene("SquaresPromise")     # длительность сцены по гол�
 о нём, а сверка показывает, где сказанное разошлось с текстом файла озвучки.
 
 ```
-kanal/golos/.venv/Scripts/python.exe kanal/golos/slova.py <слаг> [--srt]
+channel/voice/.venv/Scripts/python.exe channel/voice/slova.py <слаг> [--srt]
 ```
 
 - Результат — `media/golos/<слаг>/slova.json`: по фразе — дорожка и слова,
@@ -259,12 +259,12 @@ kanal/golos/.venv/Scripts/python.exe kanal/golos/slova.py <слаг> [--srt]
   место печатается); строка, налезающая на предыдущую, начинается после неё.
 
 Модель — faster-whisper `large-v3-turbo`, на процессоре. Окружение
-отдельное, `kanal/golos/.venv`, не manim-venv: faster-whisper тянет свежий
+отдельное, `channel/voice/.venv`, не manim-venv: faster-whisper тянет свежий
 PyAV, а рендер держится на своём. Ставится так, из папки `manim`:
 
 ```
-<python 3.12> -m venv kanal/golos/.venv
-kanal/golos/.venv/Scripts/python.exe -m pip install faster-whisper
+<python 3.12> -m venv channel/voice/.venv
+channel/voice/.venv/Scripts/python.exe -m pip install faster-whisper
 ```
 
 Модель, около 1,6 ГБ, скачивается сама при первом запуске в кэш
@@ -297,7 +297,7 @@ Hugging Face перенесён переменной пользователя `H
 вкладка «Обработка», `http://localhost:8014/<слаг>/obrabotka/`; сама по себе —
 
 ```
-.venv/Scripts/python.exe kanal/golos/mikser.py <слаг>
+.venv/Scripts/python.exe channel/voice/mikser.py <слаг>
 ```
 
 на `http://localhost:8013`. Звук считает сервер той же цепочкой,
@@ -310,7 +310,7 @@ Hugging Face перенесён переменной пользователя `H
 - **«Записать итог»** — дорожки с текущими ручками в
   `media/golos/<слаг>/obrabotka/itog/`: те же имена файлов и та же длина,
   обрезка in/out из `dubli.json` подходит как есть; там же `vse.wav`.
-- То же без страницы: `.venv/Scripts/python.exe kanal/golos/obrabotka.py <слаг>`
+- То же без страницы: `.venv/Scripts/python.exe channel/voice/obrabotka.py <слаг>`
   пишет `itog/` по сохранённым ручкам; с `--ton 0 -1 -2` — сравнение тонов
   с `index.html`.
 
@@ -346,14 +346,14 @@ Hugging Face перенесён переменной пользователя `H
 
 ## Файлы
 
-- Код — `manim/kanal/golos/`: `server.py` — сервер, дубли, разметка
+- Код — `manim/channel/voice/`: `server.py` — сервер, дубли, разметка
   и отчёт; `tekst.py` — разбор блока `## Текст`; `golos.html`
   и `golos-worklet.js` — страница и вход (уровень и звук дубля);
   `proba.py` — проба без микрофона; `slova.py` — слова по времени
   и сверка с текстом, в своём окружении `.venv`; `obrabotka.py` —
   обработка голоса, ручки в `obrabotka.json`; `mikser.py` и `mikser.html` —
   микшер этих ручек; потом `tempo.py`.
-- Текст и тайм-коды — `manim/kanal/ozvuchka/<слаг>.md` и `<слаг>.json`, в git.
+- Текст и тайм-коды — `manim/channel/narration/<слаг>.md` и `<слаг>.json`, в git.
 - Записи — `manim/media/golos/<слаг>/`: `dubli/NNN.wav` (моно, 48 кГц,
   24 бита, запись целиком) и `dubli.json` — у каждой дорожки фраза,
   обрезка `in`/`out` от начала записи и `at`, место `in` от начала сцены.
@@ -375,7 +375,7 @@ Hugging Face перенесён переменной пользователя `H
 ## Готово, когда
 
 - Дубль, записанный хлопком на вспышку, совпадает с видео в пределах 20 мс.
-- На стыках дублей в собранной дорожке детектор щелчков из `zvuk/dsp.py`
+- На стыках дублей в собранной дорожке детектор щелчков из `sound/dsp.py`
   ничего не находит.
 - Правка файла озвучки меняет только блок `## Текст` — проверяется diff.
 - Всё, кроме самого микрофона, проверяется без него: есть отладочный
