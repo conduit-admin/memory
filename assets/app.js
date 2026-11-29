@@ -724,7 +724,7 @@
   }
 
   /* Канал — своей панелью над роликами (владелец, 2026-10-17). Адрес —
-     поле `youtube` в шапке заметки, сейчас manim/kanal/README.md; появится
+     поле `youtube` в шапке заметки, сейчас manim/channel/README.md; появится
      поле `telegram` — встанет второй строкой без правки кода. Сайт ищет
      поле, а не файл. Лицо строки — знак из шапки сайта: сайт назван
      по каналу, и знак у них один. В счёт роликов канал не идёт. */
@@ -819,11 +819,11 @@
     return Math.max(0, STAGES.indexOf(n.fm.stadiya || STAGES[0]));
   }
 
-  /* Серия матцентра по имени листка: math/serii/seriya-08.pdf — «Серия 8».
+  /* Серия матцентра по имени листка: math/problem-sets/seriya-08.pdf — «Серия 8».
      Названия у самого файла нет, а таблица серий лежит в заметке, которую
      ради одной подписи пришлось бы грузить. */
   function seriesTitle(path) {
-    var m = /^math\/serii\/seriya-0*(\d+)\.pdf$/.exec(path);
+    var m = /^math\/problem-sets\/seriya-0*(\d+)\.pdf$/.exec(path);
     return m ? "Серия " + m[1] : "";
   }
 
@@ -957,9 +957,9 @@
     var docs = (DATA.tex || []).filter(function (d) { return d.pdf; });
 
     var tut = docs.filter(function (d) { return d.group === "tutoring"; });
-    /* Карточки учеников (tutoring/ucheniki/) — своей группой после тем:
+    /* Карточки учеников (tutoring/students/) — своей группой после тем:
        открывают их реже листков. Новая карточка появится сама. */
-    var pupils = DATA.notes.filter(function (n) { return n.folder === "tutoring/ucheniki"; })
+    var pupils = DATA.notes.filter(function (n) { return n.folder === "tutoring/students"; })
       .sort(function (a, b) { return a.title.localeCompare(b.title, "ru"); });
     list = block(main, "Репетиторство", "moss", tut.length + pupils.length);
     tocAdd(list, "Репетиторство", tut.length + pupils.length);
@@ -1054,15 +1054,15 @@
   /* С октября 2026 физика ведётся листками, а не базой разборов и приёмов:
      прежние разборы и приёмы лежат в physics/arhiv/ и на сайт не идут.
      Наверху план обучения — заметки раздела с `type: plan`, — ниже листки
-     блоками по подпапкам physics/listki/. Четыре известные подпапки идут
+     блоками по подпапкам physics/sheets/. Четыре известные подпапки идут
      в своём порядке и со своими названиями; любая новая появится следом
      отдельным блоком, с заголовком из своего README или по имени папки. */
 
   var PHYS_GROUPS = [
-    ["serii", "Серии", "ans"],
-    ["razbory", "Разборы", "moss"],
-    ["eksperiment", "Эксперимент", "warm"],
-    ["teoriya", "Теория", "cold"]
+    ["problem-sets", "Серии", "ans"],
+    ["solutions", "Разборы", "moss"],
+    ["experiment", "Эксперимент", "warm"],
+    ["theory", "Теория", "cold"]
   ];
 
   function isPhysics(d) {
@@ -1134,7 +1134,7 @@
       mine.forEach(function (d) {
         var box = list.appendChild(texCard(d));
         var c = box.querySelector(".card") || box;
-        if (g[0] === "serii" && physSeriesNo(d)) serii.push({ card: c, no: physSeriesNo(d) });
+        if (g[0] === "problem-sets" && physSeriesNo(d)) serii.push({ card: c, no: physSeriesNo(d) });
       });
       if (!mine.length) empty(list, "Листков пока нет.");
     });
@@ -1151,7 +1151,7 @@
       if (known.indexOf(sub) < 0 && extra.indexOf(sub) < 0) extra.push(sub);
     });
     extra.forEach(function (sub) {
-      var readme = noteAt("physics/listki/" + (sub ? sub + "/" : "") + "README.md");
+      var readme = noteAt("physics/sheets/" + (sub ? sub + "/" : "") + "README.md");
       list = block(main, readme ? readme.title : (sub || "Листки"), "slate");
       docs.filter(function (d) { return d.group.replace(/^physics\/?/, "") === sub; })
         .forEach(function (d) { list.appendChild(texCard(d)); });
@@ -1219,7 +1219,7 @@
      Решённая залита цветом раздела, упражнение обведено пунктиром. */
   function setCard(r, tasks) {
     var name = r[0], file = r[6];
-    var path = file && file !== "—" ? "math/serii/" + file : "";
+    var path = file && file !== "—" ? "math/problem-sets/" + file : "";
     var sheet = path && DATA.files.filter(function (f) { return f.path === path; })[0];
     var has = !!sheet;
     /* С миниатюрой листка слева — серия узнаётся по первой странице. Всё
@@ -1893,7 +1893,7 @@
 
   var ROOT_LABEL = {
     "physics": "Физика", "math": "Математика", "ml": "ИИ",
-    "manim": "Канал и ролики", "web": "Сайты", "tex": "TeX", "roli": "Роли"
+    "manim": "Канал и ролики", "web": "Сайты", "tex": "TeX", "start": "Роли"
   };
 
   function norm(s) {
@@ -2165,7 +2165,7 @@
     if (VIEW === "physics") return viewPhysics(main);
     if (VIEW === "math") return viewMath(main);
     if (VIEW === "ml") return viewMl(main);
-    if (VIEW === "roli") return viewRoli(main);
+    if (VIEW === "start") return viewRoli(main);
     return viewProekty(main);
   }
 
