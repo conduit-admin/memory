@@ -106,7 +106,7 @@
      а теория бывает тёзкой зачётного конспекта. К имени дописаны номер
      и вид, у теории и эксперимента — название их блока. */
   function physName(doc, title) {
-    var m = /^seriya-0*(\d+)(-razbor)?\.tex$/.exec(doc.tex);
+    var m = /^set-0*(\d+)(-solution)?\.tex$/.exec(doc.tex);
     if (m) return (m[2] ? "Разбор серии " : "Серия ") + m[1] + ". " + title;
     var sub = doc.group.replace(/^physics\/?/, "");
     var g = PHYS_GROUPS.filter(function (g) { return g[0] === sub; })[0];
@@ -1072,11 +1072,11 @@
   /* Что засчитано по сериям — таблица «Сдача» в плане: номер серии, сколько
      в ней задач и засчитанные номера через запятую. Таблица ведётся при
      проверке решений, и полоска у новой серии появляется вместе с её
-     строкой. Серия узнаётся по имени листка: seriya-02.tex — строка «2». */
+     строкой. Серия узнаётся по имени листка: set-02.tex — строка «2». */
   var PHYS_PLAN = "physics/plan.md";
 
   function physSeriesNo(d) {
-    var m = /^seriya-0*(\d+)\.tex$/.exec(d.tex);
+    var m = /^set-0*(\d+)\.tex$/.exec(d.tex);
     return m ? m[1] : "";
   }
 
