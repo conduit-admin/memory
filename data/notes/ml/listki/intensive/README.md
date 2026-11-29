@@ -1,36 +1,56 @@
 # Интенсив к МЭ
 
-Муниципальный этап — **9 декабря**. Интенсив — 29.11–8.12, около полутора
-часов в день. Упор — на таблицы в pandas, программы и модели: на этапе
-это задачи 3–6 из шести.
+Муниципальный этап — **9 декабря**. До него — девять пробных туров,
+по туру в день, с 30.11 по 8.12.
 
-- **День** — сначала урок с самого начала: всё, что нужно к задачам дня,
-  даже если что-то уже знакомо (минут 40). Потом 4–5 задач в духе
-  муниципальных этапов (минут 50). Задачи — свои, отдельный задачник
-  «Интенсив»; сдача — архивом проверки с [сайта курса](https://conduit-admin.github.io/vsosh-ii/),
-  как все задачи курса.
-- **Туры** — в конце, сб 5.12 и вс 6.12: настоящие варианты МЭ 2025,
-  по 3 часа подряд, как на этапе — программы сдаются по ходу, ответы
-  задач 1–4 после конца тура. 7.12 — разбор обоих туров по решениям жюри.
-- **8.12** — лёгкий день: математика этапа — матрицы и вероятность —
-  коротким уроком и несколькими задачами.
+- **Тур** — как на этапе: 180 минут подряд, шесть задач по 100 баллов.
+  Задачи 1–3 — математика с ответом, на бумаге; 4 — таблица; 5–6 —
+  программы на Python с подзадачами.
+- Задачи свои, по мотивам прошлых муниципальных этапов, кое-где чуть
+  сложнее. Тема задачи заранее не названа, как на этапе.
+- Задачник «Туры»: номер — тур и задача, `tour13` — тур 1, задача 3.
+  Сдача — архивом проверки с [сайта курса](https://conduit-admin.github.io/vsosh-ii/),
+  как все задачи курса: `python kontest.py tour13 <ответ>`, вердикт сразу.
+- Теория — шпаргалки и уроки ниже: заглянуть и вспомнить.
 
-| День | Тема |
+| Тур | День |
 |---|---|
-| 1 · вс 29.11 | Таблица: от файла до ответа — чтение, типы, чистка, фильтры |
-| 2 · пн 30.11 | Таблица: группы, ничьи, соединения, время и окна |
-| 3 · вт 1.12 | Программы: скорость, ввод, сортировка, префиксы, окна |
-| 4 · ср 2.12 | Программы: строки, сетки, подсчёт, простая динамика |
-| 5 · чт 3.12 | Модели руками: соседи, лучшая константа, метрики |
-| 6 · пт 4.12 | Модели руками: деревья, k-средних, ReLU-слои |
-| сб 5.12 | Тур 1 — вариант III Сириуса |
-| вс 6.12 | Тур 2 — вариант I Сириуса |
-| пн 7.12 | Разбор туров |
-| вт 8.12 | Математика этапа, лёгкий день |
+| 1 | пн 30.11 |
+| 2 | вт 1.12 |
+| 3 | ср 2.12 |
+| 4 | чт 3.12 |
+| 5 | пт 4.12 |
+| 6 | сб 5.12 |
+| 7 | вс 6.12 |
+| 8 | пн 7.12 |
+| 9 | вт 8.12 |
 
 Остальные задачи и теория курса — в соседних вкладках.
 
-## День 1 · вс 29.11 — Таблица: от файла до ответа
+## Под рукой: шпаргалки
 
-- [Урок дня 1, PDF](https://conduit-admin.github.io/vsosh-ii/data/files/intensive-1-pandas.pdf)
-- [Задачи дня 1](https://conduit-admin.github.io/vsosh-ii/treyl.html#int)
+- [Таблицы в pandas](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy-shpargalka.pdf)
+- [Массивы в numpy](https://conduit-admin.github.io/vsosh-ii/data/files/massivy-shpargalka.pdf)
+- [Вероятность в задачах ML](https://conduit-admin.github.io/vsosh-ii/data/files/probability-shpargalka.pdf)
+- [Метрики и лучшая константа](https://conduit-admin.github.io/vsosh-ii/data/files/metrics-shpargalka.pdf)
+- [Матрицы](https://conduit-admin.github.io/vsosh-ii/data/files/matricy-shpargalka.pdf)
+- [Ближайшие соседи](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-1-sosedi-shpargalka.pdf)
+- [Решающие деревья](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-2-derevya-shpargalka.pdf)
+- [Линейная регрессия](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-3-regressiya-shpargalka.pdf)
+- [Логистическая регрессия и перцептрон](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-4-klassifikatory-shpargalka.pdf)
+- [k-средних](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-5-k-srednih-shpargalka.pdf)
+
+## Под рукой: уроки
+
+- [Таблицы в pandas](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy.pdf)
+- [Массивы в numpy](https://conduit-admin.github.io/vsosh-ii/data/files/massivy.pdf)
+- [Матрицы как преобразования](https://conduit-admin.github.io/vsosh-ii/data/files/matricy.pdf)
+- [Ближайшие соседи](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-1-sosedi.pdf)
+- [Решающие деревья](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-2-derevya.pdf)
+- [Линейная регрессия](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-3-regressiya.pdf)
+- [Логистическая регрессия и перцептрон](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-4-klassifikatory.pdf)
+- [k-средних](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-5-k-srednih.pdf)
+
+## Тур 1 — пн 30.11
+
+- [Задачи тура 1](https://conduit-admin.github.io/vsosh-ii/treyl.html#tour)
