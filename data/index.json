@@ -12,16 +12,7 @@
    "links": []
   },
   {
-   "path": "physics/README.md",
-   "folder": "physics",
-   "title": "Физика",
-   "fm": {},
-   "links": [
-    "plan"
-   ]
-  },
-  {
-   "path": "physics/sbornik.md",
+   "path": "physics/problem-book.md",
    "folder": "physics",
    "title": "Сборник",
    "fm": {
@@ -30,6 +21,15 @@
     "vsego": 543,
     "resheno": 80
    },
+   "links": [
+    "plan"
+   ]
+  },
+  {
+   "path": "physics/README.md",
+   "folder": "physics",
+   "title": "Физика",
+   "fm": {},
    "links": [
     "plan"
    ]
@@ -1085,164 +1085,164 @@
  ],
  "files": [
   {
-   "path": "physics/sheets/experiment/eksperiment-01.pdf",
+   "path": "physics/sheets/experiment/experiment-01.pdf",
    "folder": "physics/sheets/experiment",
-   "title": "eksperiment-01",
+   "title": "experiment-01",
    "kind": "pdf",
    "pages": 4,
    "size": 138373,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/experiment/eksperiment-01.png"
+   "thumb": "data/thumbs/physics/sheets/experiment/experiment-01.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-01.pdf",
+   "path": "physics/sheets/problem-sets/set-01.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-01",
+   "title": "set-01",
    "kind": "pdf",
    "pages": 4,
    "size": 169470,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-01.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-01.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-02.pdf",
+   "path": "physics/sheets/problem-sets/set-02.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-02",
+   "title": "set-02",
    "kind": "pdf",
    "pages": 4,
    "size": 191955,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-02.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-02.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-03.pdf",
+   "path": "physics/sheets/problem-sets/set-03.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-03",
+   "title": "set-03",
    "kind": "pdf",
    "pages": 6,
    "size": 183860,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-03.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-03.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-04.pdf",
+   "path": "physics/sheets/problem-sets/set-04.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-04",
+   "title": "set-04",
    "kind": "pdf",
    "pages": 5,
    "size": 174104,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-04.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-04.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-05.pdf",
+   "path": "physics/sheets/problem-sets/set-05.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-05",
+   "title": "set-05",
    "kind": "pdf",
    "pages": 5,
    "size": 191277,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-05.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-05.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-06.pdf",
+   "path": "physics/sheets/problem-sets/set-06.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-06",
+   "title": "set-06",
    "kind": "pdf",
    "pages": 4,
    "size": 203288,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-06.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-06.png"
   },
   {
-   "path": "physics/sheets/problem-sets/seriya-07.pdf",
+   "path": "physics/sheets/problem-sets/set-07.pdf",
    "folder": "physics/sheets/problem-sets",
-   "title": "seriya-07",
+   "title": "set-07",
    "kind": "pdf",
    "pages": 6,
    "size": 182711,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-07.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-07.png"
   },
   {
-   "path": "physics/sheets/solutions/seriya-01-razbor.pdf",
+   "path": "physics/sheets/solutions/set-01-solution.pdf",
    "folder": "physics/sheets/solutions",
-   "title": "seriya-01-razbor",
+   "title": "set-01-solution",
    "kind": "pdf",
    "pages": 8,
    "size": 281539,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/solutions/seriya-01-razbor.png"
+   "thumb": "data/thumbs/physics/sheets/solutions/set-01-solution.png"
   },
   {
-   "path": "physics/sheets/solutions/seriya-02-razbor.pdf",
+   "path": "physics/sheets/solutions/set-02-solution.pdf",
    "folder": "physics/sheets/solutions",
-   "title": "seriya-02-razbor",
+   "title": "set-02-solution",
    "kind": "pdf",
    "pages": 7,
    "size": 267977,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/solutions/seriya-02-razbor.png"
+   "thumb": "data/thumbs/physics/sheets/solutions/set-02-solution.png"
   },
   {
-   "path": "physics/sheets/solutions/seriya-04-razbor.pdf",
+   "path": "physics/sheets/solutions/set-04-solution.pdf",
    "folder": "physics/sheets/solutions",
-   "title": "seriya-04-razbor",
+   "title": "set-04-solution",
    "kind": "pdf",
    "pages": 9,
    "size": 260211,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/solutions/seriya-04-razbor.png"
+   "thumb": "data/thumbs/physics/sheets/solutions/set-04-solution.png"
   },
   {
-   "path": "physics/sheets/theory/elektrostatika-teoriya.pdf",
+   "path": "physics/sheets/theory/conservation-laws-theory.pdf",
    "folder": "physics/sheets/theory",
-   "title": "elektrostatika-teoriya",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 196010,
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/elektrostatika-teoriya.png"
-  },
-  {
-   "path": "physics/sheets/theory/kolebaniya-teoriya.pdf",
-   "folder": "physics/sheets/theory",
-   "title": "kolebaniya-teoriya",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 137455,
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/kolebaniya-teoriya.png"
-  },
-  {
-   "path": "physics/sheets/theory/magnetizm-teoriya.pdf",
-   "folder": "physics/sheets/theory",
-   "title": "magnetizm-teoriya",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 132681,
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/magnetizm-teoriya.png"
-  },
-  {
-   "path": "physics/sheets/theory/termodinamika-teoriya.pdf",
-   "folder": "physics/sheets/theory",
-   "title": "termodinamika-teoriya",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 141354,
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/termodinamika-teoriya.png"
-  },
-  {
-   "path": "physics/sheets/theory/zakony-sohraneniya-teoriya.pdf",
-   "folder": "physics/sheets/theory",
-   "title": "zakony-sohraneniya-teoriya",
+   "title": "conservation-laws-theory",
    "kind": "pdf",
    "pages": 4,
    "size": 157448,
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/zakony-sohraneniya-teoriya.png"
+   "thumb": "data/thumbs/physics/sheets/theory/conservation-laws-theory.png"
+  },
+  {
+   "path": "physics/sheets/theory/electrostatics-theory.pdf",
+   "folder": "physics/sheets/theory",
+   "title": "electrostatics-theory",
+   "kind": "pdf",
+   "pages": 8,
+   "size": 196010,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/electrostatics-theory.png"
+  },
+  {
+   "path": "physics/sheets/theory/magnetism-theory.pdf",
+   "folder": "physics/sheets/theory",
+   "title": "magnetism-theory",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 132681,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/magnetism-theory.png"
+  },
+  {
+   "path": "physics/sheets/theory/oscillations-theory.pdf",
+   "folder": "physics/sheets/theory",
+   "title": "oscillations-theory",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 137455,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/oscillations-theory.png"
+  },
+  {
+   "path": "physics/sheets/theory/thermodynamics-theory.pdf",
+   "folder": "physics/sheets/theory",
+   "title": "thermodynamics-theory",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 141354,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/thermodynamics-theory.png"
   },
   {
    "path": "math/problem-books/gorod-10.pdf",
@@ -3333,158 +3333,158 @@
   },
   {
    "title": "Вязкость и упругость",
-   "tex": "eksperiment-01.tex",
+   "tex": "experiment-01.tex",
    "group": "physics/experiment",
-   "pdf": "physics/sheets/experiment/eksperiment-01.pdf",
+   "pdf": "physics/sheets/experiment/experiment-01.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Эксперимент 1",
-   "thumb": "data/thumbs/physics/sheets/experiment/eksperiment-01.png"
+   "thumb": "data/thumbs/physics/sheets/experiment/experiment-01.png"
   },
   {
    "title": "Точечные заряды",
-   "tex": "seriya-01.tex",
+   "tex": "set-01.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-01.pdf",
+   "pdf": "physics/sheets/problem-sets/set-01.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 1",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-01.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-01.png"
   },
   {
    "title": "Малые колебания",
-   "tex": "seriya-02.tex",
+   "tex": "set-02.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-02.pdf",
+   "pdf": "physics/sheets/problem-sets/set-02.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 2",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-02.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-02.png"
   },
   {
    "title": "Проводники и изображения",
-   "tex": "seriya-03.tex",
+   "tex": "set-03.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-03.pdf",
+   "pdf": "physics/sheets/problem-sets/set-03.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 3",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-03.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-03.png"
   },
   {
    "title": "Импульс и энергия",
-   "tex": "seriya-04.tex",
+   "tex": "set-04.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-04.pdf",
+   "pdf": "physics/sheets/problem-sets/set-04.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 4",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-04.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-04.png"
   },
   {
    "title": "Первое начало",
-   "tex": "seriya-05.tex",
+   "tex": "set-05.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-05.pdf",
+   "pdf": "physics/sheets/problem-sets/set-05.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 5",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-05.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-05.png"
   },
   {
    "title": "Гаусс и суперпозиция",
-   "tex": "seriya-06.tex",
+   "tex": "set-06.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-06.pdf",
+   "pdf": "physics/sheets/problem-sets/set-06.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 6",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-06.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-06.png"
   },
   {
    "title": "Сила Лоренца",
-   "tex": "seriya-07.tex",
+   "tex": "set-07.tex",
    "group": "physics/problem-sets",
-   "pdf": "physics/sheets/problem-sets/seriya-07.pdf",
+   "pdf": "physics/sheets/problem-sets/set-07.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Серия 7",
-   "thumb": "data/thumbs/physics/sheets/problem-sets/seriya-07.png"
+   "thumb": "data/thumbs/physics/sheets/problem-sets/set-07.png"
   },
   {
    "title": "Точечные заряды",
-   "tex": "seriya-01-razbor.tex",
+   "tex": "set-01-solution.tex",
    "group": "physics/solutions",
-   "pdf": "physics/sheets/solutions/seriya-01-razbor.pdf",
+   "pdf": "physics/sheets/solutions/set-01-solution.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Разбор серии 1",
-   "thumb": "data/thumbs/physics/sheets/solutions/seriya-01-razbor.png"
+   "thumb": "data/thumbs/physics/sheets/solutions/set-01-solution.png"
   },
   {
    "title": "Малые колебания",
-   "tex": "seriya-02-razbor.tex",
+   "tex": "set-02-solution.tex",
    "group": "physics/solutions",
-   "pdf": "physics/sheets/solutions/seriya-02-razbor.pdf",
+   "pdf": "physics/sheets/solutions/set-02-solution.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Разбор серии 2",
-   "thumb": "data/thumbs/physics/sheets/solutions/seriya-02-razbor.png"
+   "thumb": "data/thumbs/physics/sheets/solutions/set-02-solution.png"
   },
   {
    "title": "Импульс и энергия",
-   "tex": "seriya-04-razbor.tex",
+   "tex": "set-04-solution.tex",
    "group": "physics/solutions",
-   "pdf": "physics/sheets/solutions/seriya-04-razbor.pdf",
+   "pdf": "physics/sheets/solutions/set-04-solution.pdf",
    "num": "",
    "date": "2026-11-29",
    "vid": "Разбор серии 4",
-   "thumb": "data/thumbs/physics/sheets/solutions/seriya-04-razbor.png"
-  },
-  {
-   "title": "Электростатика",
-   "tex": "elektrostatika-teoriya.tex",
-   "group": "physics/theory",
-   "pdf": "physics/sheets/theory/elektrostatika-teoriya.pdf",
-   "num": "",
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/elektrostatika-teoriya.png"
-  },
-  {
-   "title": "Колебания",
-   "tex": "kolebaniya-teoriya.tex",
-   "group": "physics/theory",
-   "pdf": "physics/sheets/theory/kolebaniya-teoriya.pdf",
-   "num": "",
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/kolebaniya-teoriya.png"
-  },
-  {
-   "title": "Магнетизм",
-   "tex": "magnetizm-teoriya.tex",
-   "group": "physics/theory",
-   "pdf": "physics/sheets/theory/magnetizm-teoriya.pdf",
-   "num": "",
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/magnetizm-teoriya.png"
-  },
-  {
-   "title": "Термодинамика",
-   "tex": "termodinamika-teoriya.tex",
-   "group": "physics/theory",
-   "pdf": "physics/sheets/theory/termodinamika-teoriya.pdf",
-   "num": "",
-   "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/termodinamika-teoriya.png"
+   "thumb": "data/thumbs/physics/sheets/solutions/set-04-solution.png"
   },
   {
    "title": "Законы сохранения",
-   "tex": "zakony-sohraneniya-teoriya.tex",
+   "tex": "conservation-laws-theory.tex",
    "group": "physics/theory",
-   "pdf": "physics/sheets/theory/zakony-sohraneniya-teoriya.pdf",
+   "pdf": "physics/sheets/theory/conservation-laws-theory.pdf",
    "num": "",
    "date": "2026-11-29",
-   "thumb": "data/thumbs/physics/sheets/theory/zakony-sohraneniya-teoriya.png"
+   "thumb": "data/thumbs/physics/sheets/theory/conservation-laws-theory.png"
+  },
+  {
+   "title": "Электростатика",
+   "tex": "electrostatics-theory.tex",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/electrostatics-theory.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/electrostatics-theory.png"
+  },
+  {
+   "title": "Магнетизм",
+   "tex": "magnetism-theory.tex",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/magnetism-theory.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/magnetism-theory.png"
+  },
+  {
+   "title": "Колебания",
+   "tex": "oscillations-theory.tex",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/oscillations-theory.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/oscillations-theory.png"
+  },
+  {
+   "title": "Термодинамика",
+   "tex": "thermodynamics-theory.tex",
+   "group": "physics/theory",
+   "pdf": "physics/sheets/theory/thermodynamics-theory.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/physics/sheets/theory/thermodynamics-theory.png"
   },
   {
    "title": "Массивы в numpy",
