@@ -1065,9 +1065,9 @@
    ]
   },
   {
-   "path": "roli/chancellor.md",
+   "path": "roli/core.md",
    "folder": "roli",
-   "title": "Канцлер",
+   "title": "Ядро",
    "fm": {
     "type": "rol",
     "poryadok": 1,
@@ -1075,7 +1075,7 @@
     "kratko": "сессия, с которой начинается день: заводит остальные"
    },
    "links": [],
-   "prompt": "Это Канцлер на сегодня. Порядок — .claude/constitution/chancellor.md. Сегодня:"
+   "prompt": "Это Ядро на сегодня. Порядок — .claude/constitution/core.md. Сегодня:"
   }
  ],
  "files": [
@@ -2870,6 +2870,15 @@
    "num": "",
    "date": "2026-11-17",
    "thumb": "data/thumbs/tutoring/listki/polynomials.png"
+  },
+  {
+   "title": "Многочлены",
+   "tex": "polynomials-olympiad.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/polynomials-olympiad.pdf",
+   "num": "",
+   "date": "2026-11-27",
+   "thumb": "data/thumbs/tutoring/listki/polynomials-olympiad.png"
   },
   {
    "title": "Многочлены",
