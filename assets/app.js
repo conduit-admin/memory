@@ -956,10 +956,23 @@
        Тона блоков все разные — соседние плашки одного оттенка сливаются. */
     var docs = (DATA.tex || []).filter(function (d) { return d.pdf; });
 
-    /* Блока «Репетиторство» нет с 2026-11-30 (владелец: «убери вкладку
-       репетиторство, оставь только актуальное»). Листки по-прежнему
-       выкладываются и попадают в «Актуальное» и в поиск, когда свежие;
-       своего списка у них больше нет. Вернуть блок — git log этого места. */
+    var tut = docs.filter(function (d) { return d.group === "tutoring"; });
+    /* Карточки учеников (tutoring/students/) — своей группой после тем:
+       открывают их реже листков. Новая карточка появится сама. */
+    var pupils = DATA.notes.filter(function (n) { return n.folder === "tutoring/students"; })
+      .sort(function (a, b) { return a.title.localeCompare(b.title, "ru"); });
+    list = block(main, "Репетиторство", "moss", tut.length + pupils.length);
+    tocAdd(list, "Репетиторство", tut.length + pupils.length);
+    tutoringGroups(list, tut);
+    if (pupils.length) {
+      var who = group(list, "tutoring:ucheniki", "Ученики", String(pupils.length));
+      pupils.forEach(function (n) {
+        row(who, "#/n/" + encodeURI(n.path), n.title,
+            { sub: [n.fm.klass ? n.fm.klass + " класс" : "", n.fm.tsel || ""]
+                     .filter(Boolean).join(" · ") });
+      });
+    }
+    if (!tut.length) empty(list, "Листков пока нет.");
 
     /* Статьи: документы из корня tex/documents/ — одной панелью строк,
        любая его подпапка — своей группой, с README вместо заголовка
