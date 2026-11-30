@@ -26,8 +26,6 @@
 | 8 | пн 7.12 |
 | 9 | вт 8.12 |
 
-Остальные задачи и теория курса — в соседних вкладках.
-
 ## Под рукой: шпаргалки
 
 - [Таблицы в pandas](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy-shpargalka.pdf)
