@@ -935,13 +935,6 @@
    "links": []
   },
   {
-   "path": "tex/documents/ml/README.md",
-   "folder": "tex/documents/ml",
-   "title": "Шпаргалки кружка ML",
-   "fm": {},
-   "links": []
-  },
-  {
    "path": "tex/README.md",
    "folder": "tex",
    "title": "LaTeX",
@@ -1623,26 +1616,6 @@
    "thumb": "data/thumbs/tex/documents/kompleksnyy-metod.png"
   },
   {
-   "path": "tex/documents/ml/lineynye-modeli.pdf",
-   "folder": "tex/documents/ml",
-   "title": "lineynye-modeli",
-   "kind": "pdf",
-   "pages": 11,
-   "size": 282506,
-   "date": "2026-10-08",
-   "thumb": "data/thumbs/tex/documents/ml/lineynye-modeli.png"
-  },
-  {
-   "path": "tex/documents/ml/numpy-pandas.pdf",
-   "folder": "tex/documents/ml",
-   "title": "numpy-pandas",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 308800,
-   "date": "2026-10-08",
-   "thumb": "data/thumbs/tex/documents/ml/numpy-pandas.png"
-  },
-  {
    "path": "tex/documents/oscillations.pdf",
    "folder": "tex/documents",
    "title": "oscillations",
@@ -1786,24 +1759,6 @@
    "num": "",
    "date": "2026-10-29",
    "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
-  },
-  {
-   "title": "Линейные модели",
-   "tex": "lineynye-modeli.tex",
-   "group": "ml",
-   "pdf": "tex/documents/ml/lineynye-modeli.pdf",
-   "num": "",
-   "date": "2026-10-08",
-   "thumb": "data/thumbs/tex/documents/ml/lineynye-modeli.png"
-  },
-  {
-   "title": "NumPy и pandas",
-   "tex": "numpy-pandas.tex",
-   "group": "ml",
-   "pdf": "tex/documents/ml/numpy-pandas.pdf",
-   "num": "",
-   "date": "2026-10-08",
-   "thumb": "data/thumbs/tex/documents/ml/numpy-pandas.png"
   },
   {
    "title": "Олимпиадная математика",
