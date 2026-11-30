@@ -53,7 +53,8 @@ INCLUDE = [
     "tex/**/*.md",
     "tex/**/*.pdf",
     # из репетиторства наружу идут собранные листки — проект «Репетиторство»
-    # во вкладке проектов; markdown оттуда см. PRIVATE_MD
+    # во вкладке проектов; markdown оттуда см. PRIVATE_MD. С 2026-11-30 из
+    # этих двух шаблонов уходит только названное в REPETITORSTVO
     "tutoring/listki/*.pdf",
     # и карточки учеников — группой «Ученики» в том же блоке, целиком и с именем:
     # решение владельца 2026-10-11, взамен прежнего «наружу только листки»
@@ -125,50 +126,15 @@ EXCLUDE = {
     "web/projects/conduit-26.md",
 }
 
-# Старые листки репетиторства, набранные на A4 до стандарта A5 (06.10.2026):
-# владелец убрал их с сайта 2026-10-08 — «они старые». Файлы в knowledge
-# остаются как референс, наружу не идёт ни один файл этих тем. Тема — начало
-# имени файла в tutoring/listki/. «Сравнения по модулю» сюда не входят:
-# их перевели на A5 и оставили на сайте.
-ARHIV_LISTKI = (
-    "kombinatorika",
-    "parametr",
-    "planimetriya",
-    "probnoe-",
-)
-
-# Листки, которые не использовались на занятиях последнюю неделю: владелец
-# снял их с сайта 2026-11-30 — «всё, что не использовалось последнюю неделю».
-# Имена точные, без расширения, а не начала: у одной темы часть файлов в ходу
-# (`stereometriya`), часть снята (`stereometriya-baza`). Файлы в knowledge
-# остаются; вернуть листок на сайт — убрать его строку.
-SNYATYE_LISTKI = frozenset((
-    "bayes-i-nezavisimost", "bayes-i-nezavisimost-razbor",
-    "diagnostika-fizika-10", "diagnostika-fizika-10-razbor",
-    "diagnostika-veroyatnost-voprosy", "diagnostika-veroyatnost-zadachi",
-    "dispersiya-i-kovariaciya", "dispersiya-i-kovariaciya-razbor",
-    "graficheskiy-metod", "graficheskiy-metod-razbor",
-    "kinematika", "kinematika-razbor",
-    "matozhidanie", "matozhidanie-razbor",
-    "neravenstva-zanyatie-01", "neravenstva-zanyatie-01-razbor",
-    "ocenka-i-primer-zanyatie-01", "ocenka-i-primer-zanyatie-01-razbor",
-    "ocenka-i-primer-zanyatie-02", "ocenka-i-primer-zanyatie-02-razbor",
-    "olimpiada-01", "olimpiada-01-razbor", "olimpiada-02",
-    "orthocenter", "orthocenter-razbor",
-    "polynomials", "polynomials-razbor",
-    "poryadok", "poryadok-dz", "poryadok-razbor",
-    "raznoboy-01", "raznoboy-02", "raznoboy-02-razbor",
-    "sravneniya", "sravneniya-dz", "sravneniya-dz-razbor", "sravneniya-razbor",
-    "stepen-tochki", "stepen-tochki-razbor",
-    "stereometriya-baza",
-    "stereometriya-zanyatie-02", "stereometriya-zanyatie-02-razbor",
-    "trehchlen", "trehchlen-dz", "trehchlen-razbor",
-    "trial-math-physics-10", "trial-math-physics-10-razbor",
-    "uravneniya-v-celyh", "uravneniya-v-celyh-razbor",
-    "uslovnaya-veroyatnost", "uslovnaya-veroyatnost-razbor",
-    "uslovnaya-veroyatnost-dz", "uslovnaya-veroyatnost-dz-razbor",
-    "veroyatnost-sobytiya-dz", "veroyatnost-sobytiya-dz-razbor",
-    "vpisannost", "vpisannost-dz", "vpisannost-razbor",
+# Репетиторство на сайте — только то, что владелец назвал сам: с 2026-11-30
+# раздел закрыт по умолчанию («убери все файлы, я сам буду писать, что туда
+# добавлять»). Прежде наружу шло всё из tutoring/listki/ и карточки учеников,
+# а старое снималось списками — список рос быстрее, чем его чистили.
+# Здесь — пути от корня knowledge. Новый листок сам на сайт не уедет:
+# добавить — дописать строку по просьбе владельца. Файлы в knowledge остаются.
+REPETITORSTVO = frozenset((
+    # эталонное пробное «Олимпиадная математика», 9–11 класс — только условие
+    "tutoring/listki/trial-olympiad-9-11.pdf",
 ))
 
 # Служебное и черновое наружу не идёт вовсе — этого нет и в белом списке,
@@ -842,8 +808,7 @@ def skipped(rel):
                 and rel.startswith(tuple(d + "/" for d in PRIVATE_MD))
                 and not rel.startswith(tuple(d + "/" for d in PUBLIC_MD)))
             or p.stem.endswith(PRIVATE_SUFFIX)
-            or (str(p.parent) == "tutoring/listki"
-                and (p.name.startswith(ARHIV_LISTKI) or p.stem in SNYATYE_LISTKI)))
+            or (rel.startswith("tutoring/") and rel not in REPETITORSTVO))
 
 
 def collect():
