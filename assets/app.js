@@ -909,6 +909,20 @@
       });
     } else empty(list, "Роликов пока нет.");
 
+    /* Разборы к роликам (tex/documents/channel/) — группой здесь же, под
+       роликами: с 2026-11-30 (владелец) не в «Статьях». Новый разбор
+       появится сам. */
+    var razbory = (DATA.tex || []).filter(function (d) { return d.pdf && d.group === "channel"; });
+    if (razbory.length) {
+      var rme = noteAt("tex/documents/channel/README.md");
+      var rb = group(list, "tex:channel", rme ? rme.title : "Разборы к роликам", files(razbory.length));
+      razbory.forEach(function (d) {
+        row(rb, pdfHref(d.pdf), d.title, { aside: shortDate(d.date), thumb: d.thumb });
+      });
+      if (rme) row(rb, "#/n/" + encodeURI(rme.path), "Как устроено", { aside: "→" })
+        .classList.add("row-aux");
+    }
+
     /* Сайты. Строка ведёт прямо на сайт (поле `ssylka`): за ним и приходят,
        а описание в заметке читают раз. У кондуитов под строкой сайта —
        строка редактора: писать туда может только владелец, и с главной
@@ -977,11 +991,11 @@
     /* Статьи: документы из корня tex/documents/ — одной панелью строк,
        любая его подпапка — своей группой, с README вместо заголовка
        и строкой «как устроено» внутри. Новая подпапка появится без правки
-       кода. Шпаргалки кружка ML (tex/documents/ml/) — здесь же, своей
-       группой: с 2026-10-20 во вкладке «ИИ» только листки. Листки физики
-       и ИИ сюда не идут — они на своих вкладках. */
+       кода. Листки физики и ИИ сюда не идут — они на своих вкладках,
+       разборы к роликам — в «Анимациях». Шпаргалок кружка ML
+       (tex/documents/ml/) на сайте нет с 2026-11-30. */
     var rest = docs.filter(function (d) {
-      return d.group !== "tutoring" && !isPhysics(d) && !isMl(d);
+      return d.group !== "tutoring" && d.group !== "channel" && !isPhysics(d) && !isMl(d);
     });
     list = block(main, "Статьи", "rose", rest.length);
     tocAdd(list, "Статьи", rest.length);
