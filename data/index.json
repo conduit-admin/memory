@@ -586,6 +586,20 @@
    ]
   },
   {
+   "path": "manim/projects/fifteen-puzzle.md",
+   "folder": "manim/projects",
+   "title": "Пятнашки",
+   "fm": {
+    "type": "proekt",
+    "vid": "animatsiya",
+    "fail": "fifteen_puzzle.py",
+    "stadiya": "программируется",
+    "video": "",
+    "data": ""
+   },
+   "links": []
+  },
+  {
    "path": "manim/projects/inertia-peresborka.md",
    "folder": "manim/projects",
    "title": "Момент инерции — пересборка",
