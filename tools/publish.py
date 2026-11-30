@@ -487,6 +487,87 @@ KONTEST = "ml/kontest"
 KURS_CARD = "web/projects/vsosh-ii.md"
 PUNKTY = {"а": "a", "б": "b", "в": "c", "г": "d"}
 
+# Пока идёт интенсив к МЭ (30.11.2026, владелец: «скрой всё лишнее с сайта ии
+# пока и странички ии на лучезарности, оставь только нужную теорию и 1 тур
+# пока и план»): на вкладке «ИИ» — план и задачник «Туры», теория — ссылками
+# в плане (блоки листков снимает app.js, ML_LISTKI). None — все задачники.
+VIDNO_TREYLY = {"tour"}
+# Тур задачника с турами (поле tour_size) открыт, если в плане интенсива есть
+# его карточка дня «## Тур N — …», — так же решает скрипт выкладки сайта курса.
+# Задачи закрытых туров не идут ни в задачник, ни в заметку с условиями:
+# тур готовят заранее, а открывает его карточка. Плана нет — открыты все.
+PLAN = "ml/listki/intensive/README.md"
+
+
+def otkrytye_tury():
+    """Номера туров с карточкой дня в плане интенсива; None — плана нет."""
+    p = KNOWLEDGE / PLAN
+    if not p.is_file():
+        return None
+    return {int(n) for n in re.findall(r"^##\s+Тур\s+(\d+)\b", p.read_text(encoding="utf-8"), re.M)}
+
+
+def skrytye(cfg):
+    """Номера задач (строками), которых пока нет на витрине: у задачника
+    с турами — задачи туров без карточки в плане."""
+    tury = otkrytye_tury() if cfg.get("tour_size") else None
+    if tury is None:
+        return set()
+    return {n for n in cfg.get("zadachi", {}) if int(n) // 10 not in tury}
+
+
+def bez_skrytyh(text, tid, skryt):
+    """Условия без скрытых задач и без описаний меток, которые стоят только
+    на них; остальной текст — как в файле. Тот же разрез, что у сайта курса."""
+    if not skryt:
+        return text
+    blocks, cur = [], []
+    for line in text.replace("\r\n", "\n").split("\n"):
+        if line.startswith("## ") and cur:
+            blocks.append(cur)
+            cur = []
+        cur.append(line)
+    blocks.append(cur)
+    task_re = re.compile(r"## %s(\d+)\.\s" % re.escape(tid))
+    tags = {True: set(), False: set()}
+    for b in blocks:
+        m = task_re.match(b[0])
+        first = next((x for x in b[1:] if x.strip()), "")
+        if m and first.startswith("Метки:"):
+            tags[m.group(1) in skryt] |= {t.strip() for t in first[len("Метки:"):].split(",") if t.strip()}
+    only_hidden = tags[True] - tags[False]
+    out = []
+    for b in blocks:
+        m = task_re.match(b[0])
+        if m and m.group(1) in skryt:
+            continue
+        if b[0].strip() == "## Метки":
+            kept, drop = [], False
+            for line in b:
+                mt = re.match(r"- \*\*(.+?)\*\* — ", line)
+                if mt:
+                    drop = mt.group(1) in only_hidden
+                elif not line.startswith("  "):
+                    drop = False
+                if not drop:
+                    kept.append(line)
+            b = kept
+        out.append(b)
+    return "\n".join(x for b in out for x in b).rstrip("\n") + "\n"
+
+
+def uslovie_skryt(src):
+    """Условия задачника, если в них есть закрытые туры: (текст без них,
+    сколько задач скрыто); иначе None — файл идёт как есть."""
+    cfg_path = src.parent / "zadachi.json"
+    if src.name != "usloviya.md" or not cfg_path.is_file():
+        return None
+    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    skryt = skrytye(cfg) if "treyl" in cfg else set()
+    if not skryt:
+        return None
+    return bez_skrytyh(src.read_text(encoding="utf-8"), cfg["treyl"], skryt), len(skryt)
+
 
 def parse_usloviya(text, tid):
     """Условия задачника: заголовок, вступление, разделы до задач, метки и задачи.
@@ -564,7 +645,9 @@ def treyly(seen):
         if "treyl" not in cfg or rel not in seen:
             continue
         tid = cfg["treyl"]
-        u = parse_usloviya(md.read_text(encoding="utf-8"), tid)
+        if VIDNO_TREYLY is not None and tid not in VIDNO_TREYLY:
+            continue
+        u = parse_usloviya(bez_skrytyh(md.read_text(encoding="utf-8"), tid, skrytye(cfg)), tid)
         used = {}
         for z in u["zadachi"]:
             for m in z["metki"]:
@@ -741,7 +824,12 @@ def collect():
 
             dst = HERE / "data" / "notes" / rel
             dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src, dst)
+            cut = uslovie_skryt(src) if rel.startswith(KONTEST + "/") else None
+            if cut:
+                dst.write_text(cut[0], encoding="utf-8", newline="\n")
+                print("%s: закрытых туров задач %d — на витрину не идут" % (rel, cut[1]))
+            else:
+                shutil.copy2(src, dst)
 
             folder = str(pathlib.PurePosixPath(rel).parent)
             folder = "" if folder == "." else folder

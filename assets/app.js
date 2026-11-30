@@ -1407,9 +1407,17 @@
     });
   }
 
+  /* С 30.11.2026, пока идёт интенсив, вкладка «ИИ» — план и «Туры»
+     (владелец: «скрой всё лишнее … оставь только нужную теорию и 1 тур пока
+     и план»): теория — ссылками в плане, блоки листков не рисуются. Вернуть —
+     ML_LISTKI = true; какие задачники видны, решает tools/publish.py
+     (VIDNO_TREYLY). */
+  var ML_LISTKI = false;
+
   function viewMl(main) {
     viewIntensiv(main);
     mlTrails(main);
+    if (!ML_LISTKI) return;
     var docs = (DATA.tex || []).filter(isMl);
     var known = ML_GROUPS.map(function (g) { return g[0]; });
 
