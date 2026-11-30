@@ -1763,26 +1763,6 @@
    "date": "2026-09-10"
   },
   {
-   "path": "tutoring/listki/bayes-i-nezavisimost-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "bayes-i-nezavisimost-razbor",
-   "kind": "pdf",
-   "pages": 10,
-   "size": 219864,
-   "date": "2026-11-16",
-   "thumb": "data/thumbs/tutoring/listki/bayes-i-nezavisimost-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/bayes-i-nezavisimost.pdf",
-   "folder": "tutoring/listki",
-   "title": "bayes-i-nezavisimost",
-   "kind": "pdf",
-   "pages": 7,
-   "size": 203227,
-   "date": "2026-11-16",
-   "thumb": "data/thumbs/tutoring/listki/bayes-i-nezavisimost.png"
-  },
-  {
    "path": "tutoring/listki/derivatives-olympiad.pdf",
    "folder": "tutoring/listki",
    "title": "derivatives-olympiad",
@@ -1791,26 +1771,6 @@
    "size": 207713,
    "date": "2026-11-27",
    "thumb": "data/thumbs/tutoring/listki/derivatives-olympiad.png"
-  },
-  {
-   "path": "tutoring/listki/diagnostika-fizika-10-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "diagnostika-fizika-10-razbor",
-   "kind": "pdf",
-   "pages": 16,
-   "size": 295707,
-   "date": "2026-10-15",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-fizika-10-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/diagnostika-fizika-10.pdf",
-   "folder": "tutoring/listki",
-   "title": "diagnostika-fizika-10",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 167734,
-   "date": "2026-10-15",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-fizika-10.png"
   },
   {
    "path": "tutoring/listki/diagnostika-oge-9-razbor.pdf",
@@ -1833,66 +1793,6 @@
    "thumb": "data/thumbs/tutoring/listki/diagnostika-oge-9.png"
   },
   {
-   "path": "tutoring/listki/diagnostika-veroyatnost-voprosy.pdf",
-   "folder": "tutoring/listki",
-   "title": "diagnostika-veroyatnost-voprosy",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 128545,
-   "date": "2026-11-03",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-veroyatnost-voprosy.png"
-  },
-  {
-   "path": "tutoring/listki/diagnostika-veroyatnost-zadachi.pdf",
-   "folder": "tutoring/listki",
-   "title": "diagnostika-veroyatnost-zadachi",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 137144,
-   "date": "2026-11-03",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-veroyatnost-zadachi.png"
-  },
-  {
-   "path": "tutoring/listki/dispersiya-i-kovariaciya-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "dispersiya-i-kovariaciya-razbor",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 203697,
-   "date": "2026-11-22",
-   "thumb": "data/thumbs/tutoring/listki/dispersiya-i-kovariaciya-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/dispersiya-i-kovariaciya.pdf",
-   "folder": "tutoring/listki",
-   "title": "dispersiya-i-kovariaciya",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 226520,
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/dispersiya-i-kovariaciya.png"
-  },
-  {
-   "path": "tutoring/listki/graficheskiy-metod-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "graficheskiy-metod-razbor",
-   "kind": "pdf",
-   "pages": 17,
-   "size": 260433,
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/tutoring/listki/graficheskiy-metod-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/graficheskiy-metod.pdf",
-   "folder": "tutoring/listki",
-   "title": "graficheskiy-metod",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 153298,
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/tutoring/listki/graficheskiy-metod.png"
-  },
-  {
    "path": "tutoring/listki/graphs-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "graphs-razbor",
@@ -1911,46 +1811,6 @@
    "size": 122338,
    "date": "2026-11-29",
    "thumb": "data/thumbs/tutoring/listki/graphs.png"
-  },
-  {
-   "path": "tutoring/listki/kinematika-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "kinematika-razbor",
-   "kind": "pdf",
-   "pages": 16,
-   "size": 324555,
-   "date": "2026-10-16",
-   "thumb": "data/thumbs/tutoring/listki/kinematika-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/kinematika.pdf",
-   "folder": "tutoring/listki",
-   "title": "kinematika",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 203100,
-   "date": "2026-10-16",
-   "thumb": "data/thumbs/tutoring/listki/kinematika.png"
-  },
-  {
-   "path": "tutoring/listki/matozhidanie-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "matozhidanie-razbor",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 238278,
-   "date": "2026-11-11",
-   "thumb": "data/thumbs/tutoring/listki/matozhidanie-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/matozhidanie.pdf",
-   "folder": "tutoring/listki",
-   "title": "matozhidanie",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 203927,
-   "date": "2026-11-11",
-   "thumb": "data/thumbs/tutoring/listki/matozhidanie.png"
   },
   {
    "path": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
@@ -1993,116 +1853,6 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
-   "path": "tutoring/listki/neravenstva-zanyatie-01-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "neravenstva-zanyatie-01-razbor",
-   "kind": "pdf",
-   "pages": 12,
-   "size": 248573,
-   "date": "2026-10-20",
-   "thumb": "data/thumbs/tutoring/listki/neravenstva-zanyatie-01-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/neravenstva-zanyatie-01.pdf",
-   "folder": "tutoring/listki",
-   "title": "neravenstva-zanyatie-01",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 179048,
-   "date": "2026-10-20",
-   "thumb": "data/thumbs/tutoring/listki/neravenstva-zanyatie-01.png"
-  },
-  {
-   "path": "tutoring/listki/ocenka-i-primer-zanyatie-01-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "ocenka-i-primer-zanyatie-01-razbor",
-   "kind": "pdf",
-   "pages": 10,
-   "size": 234787,
-   "date": "2026-10-18",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-01-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/ocenka-i-primer-zanyatie-01.pdf",
-   "folder": "tutoring/listki",
-   "title": "ocenka-i-primer-zanyatie-01",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 122521,
-   "date": "2026-10-18",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-01.png"
-  },
-  {
-   "path": "tutoring/listki/ocenka-i-primer-zanyatie-02-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "ocenka-i-primer-zanyatie-02-razbor",
-   "kind": "pdf",
-   "pages": 11,
-   "size": 262567,
-   "date": "2026-11-01",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-02-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/ocenka-i-primer-zanyatie-02.pdf",
-   "folder": "tutoring/listki",
-   "title": "ocenka-i-primer-zanyatie-02",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 160009,
-   "date": "2026-11-01",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-02.png"
-  },
-  {
-   "path": "tutoring/listki/olimpiada-01-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "olimpiada-01-razbor",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 223182,
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/olimpiada-01-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/olimpiada-01.pdf",
-   "folder": "tutoring/listki",
-   "title": "olimpiada-01",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 111268,
-   "date": "2026-10-20",
-   "thumb": "data/thumbs/tutoring/listki/olimpiada-01.png"
-  },
-  {
-   "path": "tutoring/listki/olimpiada-02.pdf",
-   "folder": "tutoring/listki",
-   "title": "olimpiada-02",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 143334,
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/olimpiada-02.png"
-  },
-  {
-   "path": "tutoring/listki/orthocenter-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "orthocenter-razbor",
-   "kind": "pdf",
-   "pages": 11,
-   "size": 229150,
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/orthocenter-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/orthocenter.pdf",
-   "folder": "tutoring/listki",
-   "title": "orthocenter",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 130591,
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/orthocenter.png"
-  },
-  {
    "path": "tutoring/listki/polynomials-olympiad.pdf",
    "folder": "tutoring/listki",
    "title": "polynomials-olympiad",
@@ -2111,86 +1861,6 @@
    "size": 185612,
    "date": "2026-11-27",
    "thumb": "data/thumbs/tutoring/listki/polynomials-olympiad.png"
-  },
-  {
-   "path": "tutoring/listki/polynomials-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "polynomials-razbor",
-   "kind": "pdf",
-   "pages": 10,
-   "size": 210992,
-   "date": "2026-11-17",
-   "thumb": "data/thumbs/tutoring/listki/polynomials-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/polynomials.pdf",
-   "folder": "tutoring/listki",
-   "title": "polynomials",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 140026,
-   "date": "2026-11-17",
-   "thumb": "data/thumbs/tutoring/listki/polynomials.png"
-  },
-  {
-   "path": "tutoring/listki/poryadok-dz.pdf",
-   "folder": "tutoring/listki",
-   "title": "poryadok-dz",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 134231,
-   "date": "2026-10-30",
-   "thumb": "data/thumbs/tutoring/listki/poryadok-dz.png"
-  },
-  {
-   "path": "tutoring/listki/poryadok-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "poryadok-razbor",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 245258,
-   "date": "2026-10-30",
-   "thumb": "data/thumbs/tutoring/listki/poryadok-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/poryadok.pdf",
-   "folder": "tutoring/listki",
-   "title": "poryadok",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 164993,
-   "date": "2026-10-30",
-   "thumb": "data/thumbs/tutoring/listki/poryadok.png"
-  },
-  {
-   "path": "tutoring/listki/raznoboy-01.pdf",
-   "folder": "tutoring/listki",
-   "title": "raznoboy-01",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 136527,
-   "date": "2026-11-03",
-   "thumb": "data/thumbs/tutoring/listki/raznoboy-01.png"
-  },
-  {
-   "path": "tutoring/listki/raznoboy-02-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "raznoboy-02-razbor",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 210402,
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/raznoboy-02-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/raznoboy-02.pdf",
-   "folder": "tutoring/listki",
-   "title": "raznoboy-02",
-   "kind": "pdf",
-   "pages": 2,
-   "size": 118120,
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/raznoboy-02.png"
   },
   {
    "path": "tutoring/listki/raznoboy-dz-02.pdf",
@@ -2243,76 +1913,6 @@
    "thumb": "data/thumbs/tutoring/listki/revisit-01.png"
   },
   {
-   "path": "tutoring/listki/sravneniya-dz-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "sravneniya-dz-razbor",
-   "kind": "pdf",
-   "pages": 10,
-   "size": 260287,
-   "date": "2026-10-22",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya-dz-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/sravneniya-dz.pdf",
-   "folder": "tutoring/listki",
-   "title": "sravneniya-dz",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 166319,
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya-dz.png"
-  },
-  {
-   "path": "tutoring/listki/sravneniya-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "sravneniya-razbor",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 206673,
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/sravneniya.pdf",
-   "folder": "tutoring/listki",
-   "title": "sravneniya",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 160415,
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya.png"
-  },
-  {
-   "path": "tutoring/listki/stepen-tochki-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "stepen-tochki-razbor",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 209631,
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/stepen-tochki-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/stepen-tochki.pdf",
-   "folder": "tutoring/listki",
-   "title": "stepen-tochki",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 127037,
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/stepen-tochki.png"
-  },
-  {
-   "path": "tutoring/listki/stereometriya-baza.pdf",
-   "folder": "tutoring/listki",
-   "title": "stereometriya-baza",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 152062,
-   "date": "2026-11-06",
-   "thumb": "data/thumbs/tutoring/listki/stereometriya-baza.png"
-  },
-  {
    "path": "tutoring/listki/stereometriya-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "stereometriya-razbor",
@@ -2321,26 +1921,6 @@
    "size": 211112,
    "date": "2026-11-06",
    "thumb": "data/thumbs/tutoring/listki/stereometriya-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/stereometriya-zanyatie-02-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "stereometriya-zanyatie-02-razbor",
-   "kind": "pdf",
-   "pages": 10,
-   "size": 226838,
-   "date": "2026-11-08",
-   "thumb": "data/thumbs/tutoring/listki/stereometriya-zanyatie-02-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/stereometriya-zanyatie-02.pdf",
-   "folder": "tutoring/listki",
-   "title": "stereometriya-zanyatie-02",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 148554,
-   "date": "2026-11-08",
-   "thumb": "data/thumbs/tutoring/listki/stereometriya-zanyatie-02.png"
   },
   {
    "path": "tutoring/listki/stereometriya.pdf",
@@ -2353,62 +1933,12 @@
    "thumb": "data/thumbs/tutoring/listki/stereometriya.png"
   },
   {
-   "path": "tutoring/listki/trehchlen-dz.pdf",
-   "folder": "tutoring/listki",
-   "title": "trehchlen-dz",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 215688,
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/trehchlen-dz.png"
-  },
-  {
-   "path": "tutoring/listki/trehchlen-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "trehchlen-razbor",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 231502,
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/trehchlen-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/trehchlen.pdf",
-   "folder": "tutoring/listki",
-   "title": "trehchlen",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 173969,
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/trehchlen.png"
-  },
-  {
-   "path": "tutoring/listki/trial-math-physics-10-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "trial-math-physics-10-razbor",
-   "kind": "pdf",
-   "pages": 14,
-   "size": 345202,
-   "date": "2026-11-19",
-   "thumb": "data/thumbs/tutoring/listki/trial-math-physics-10-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/trial-math-physics-10.pdf",
-   "folder": "tutoring/listki",
-   "title": "trial-math-physics-10",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 178944,
-   "date": "2026-11-19",
-   "thumb": "data/thumbs/tutoring/listki/trial-math-physics-10.png"
-  },
-  {
    "path": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "trial-olympiad-9-11-razbor",
    "kind": "pdf",
-   "pages": 20,
-   "size": 270784,
+   "pages": 23,
+   "size": 359378,
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11-razbor.png"
   },
@@ -2421,116 +1951,6 @@
    "size": 233532,
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
-  },
-  {
-   "path": "tutoring/listki/uravneniya-v-celyh-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "uravneniya-v-celyh-razbor",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 223322,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/tutoring/listki/uravneniya-v-celyh-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/uravneniya-v-celyh.pdf",
-   "folder": "tutoring/listki",
-   "title": "uravneniya-v-celyh",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 160542,
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/tutoring/listki/uravneniya-v-celyh.png"
-  },
-  {
-   "path": "tutoring/listki/uslovnaya-veroyatnost-dz-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "uslovnaya-veroyatnost-dz-razbor",
-   "kind": "pdf",
-   "pages": 9,
-   "size": 197074,
-   "date": "2026-11-09",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost-dz-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/uslovnaya-veroyatnost-dz.pdf",
-   "folder": "tutoring/listki",
-   "title": "uslovnaya-veroyatnost-dz",
-   "kind": "pdf",
-   "pages": 5,
-   "size": 186782,
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost-dz.png"
-  },
-  {
-   "path": "tutoring/listki/uslovnaya-veroyatnost-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "uslovnaya-veroyatnost-razbor",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 194062,
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/uslovnaya-veroyatnost.pdf",
-   "folder": "tutoring/listki",
-   "title": "uslovnaya-veroyatnost",
-   "kind": "pdf",
-   "pages": 4,
-   "size": 175227,
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost.png"
-  },
-  {
-   "path": "tutoring/listki/veroyatnost-sobytiya-dz-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "veroyatnost-sobytiya-dz-razbor",
-   "kind": "pdf",
-   "pages": 11,
-   "size": 234811,
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/veroyatnost-sobytiya-dz-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/veroyatnost-sobytiya-dz.pdf",
-   "folder": "tutoring/listki",
-   "title": "veroyatnost-sobytiya-dz",
-   "kind": "pdf",
-   "pages": 8,
-   "size": 215597,
-   "date": "2026-11-04",
-   "thumb": "data/thumbs/tutoring/listki/veroyatnost-sobytiya-dz.png"
-  },
-  {
-   "path": "tutoring/listki/vpisannost-dz.pdf",
-   "folder": "tutoring/listki",
-   "title": "vpisannost-dz",
-   "kind": "pdf",
-   "pages": 6,
-   "size": 186123,
-   "date": "2026-10-12",
-   "thumb": "data/thumbs/tutoring/listki/vpisannost-dz.png"
-  },
-  {
-   "path": "tutoring/listki/vpisannost-razbor.pdf",
-   "folder": "tutoring/listki",
-   "title": "vpisannost-razbor",
-   "kind": "pdf",
-   "pages": 16,
-   "size": 238090,
-   "date": "2026-10-11",
-   "thumb": "data/thumbs/tutoring/listki/vpisannost-razbor.png"
-  },
-  {
-   "path": "tutoring/listki/vpisannost.pdf",
-   "folder": "tutoring/listki",
-   "title": "vpisannost",
-   "kind": "pdf",
-   "pages": 7,
-   "size": 173715,
-   "date": "2026-10-11",
-   "thumb": "data/thumbs/tutoring/listki/vpisannost.png"
   }
  ],
  "tex": [
@@ -2677,24 +2097,6 @@
    "thumb": "data/thumbs/tex/documents/ml/numpy-pandas.png"
   },
   {
-   "title": "Формула Байеса и независимость",
-   "tex": "bayes-i-nezavisimost.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/bayes-i-nezavisimost.pdf",
-   "num": "",
-   "date": "2026-11-16",
-   "thumb": "data/thumbs/tutoring/listki/bayes-i-nezavisimost.png"
-  },
-  {
-   "title": "Формула Байеса и независимость",
-   "tex": "bayes-i-nezavisimost-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/bayes-i-nezavisimost-razbor.pdf",
-   "num": "",
-   "date": "2026-11-16",
-   "thumb": "data/thumbs/tutoring/listki/bayes-i-nezavisimost-razbor.png"
-  },
-  {
    "title": "Производная",
    "tex": "derivatives-olympiad.tex",
    "group": "tutoring",
@@ -2702,24 +2104,6 @@
    "num": "",
    "date": "2026-11-27",
    "thumb": "data/thumbs/tutoring/listki/derivatives-olympiad.png"
-  },
-  {
-   "title": "Физика",
-   "tex": "diagnostika-fizika-10.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/diagnostika-fizika-10.pdf",
-   "num": "",
-   "date": "2026-10-15",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-fizika-10.png"
-  },
-  {
-   "title": "Физика",
-   "tex": "diagnostika-fizika-10-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/diagnostika-fizika-10-razbor.pdf",
-   "num": "",
-   "date": "2026-10-15",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-fizika-10-razbor.png"
   },
   {
    "title": "ОГЭ по математике",
@@ -2740,60 +2124,6 @@
    "thumb": "data/thumbs/tutoring/listki/diagnostika-oge-9-razbor.png"
   },
   {
-   "title": "Теория вероятностей",
-   "tex": "diagnostika-veroyatnost-voprosy.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/diagnostika-veroyatnost-voprosy.pdf",
-   "num": "",
-   "date": "2026-11-03",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-veroyatnost-voprosy.png"
-  },
-  {
-   "title": "Теория вероятностей",
-   "tex": "diagnostika-veroyatnost-zadachi.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/diagnostika-veroyatnost-zadachi.pdf",
-   "num": "",
-   "date": "2026-11-03",
-   "thumb": "data/thumbs/tutoring/listki/diagnostika-veroyatnost-zadachi.png"
-  },
-  {
-   "title": "Дисперсия и ковариация",
-   "tex": "dispersiya-i-kovariaciya.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/dispersiya-i-kovariaciya.pdf",
-   "num": "",
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/dispersiya-i-kovariaciya.png"
-  },
-  {
-   "title": "Дисперсия и ковариация",
-   "tex": "dispersiya-i-kovariaciya-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/dispersiya-i-kovariaciya-razbor.pdf",
-   "num": "",
-   "date": "2026-11-22",
-   "thumb": "data/thumbs/tutoring/listki/dispersiya-i-kovariaciya-razbor.png"
-  },
-  {
-   "title": "Графический метод",
-   "tex": "graficheskiy-metod.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/graficheskiy-metod.pdf",
-   "num": "",
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/tutoring/listki/graficheskiy-metod.png"
-  },
-  {
-   "title": "Графический метод",
-   "tex": "graficheskiy-metod-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/graficheskiy-metod-razbor.pdf",
-   "num": "",
-   "date": "2026-11-10",
-   "thumb": "data/thumbs/tutoring/listki/graficheskiy-metod-razbor.png"
-  },
-  {
    "title": "Графы",
    "tex": "graphs.tex",
    "group": "tutoring",
@@ -2810,42 +2140,6 @@
    "num": "",
    "date": "2026-11-29",
    "thumb": "data/thumbs/tutoring/listki/graphs-razbor.png"
-  },
-  {
-   "title": "Бросок и окружность",
-   "tex": "kinematika.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/kinematika.pdf",
-   "num": "",
-   "date": "2026-10-16",
-   "thumb": "data/thumbs/tutoring/listki/kinematika.png"
-  },
-  {
-   "title": "Бросок и окружность",
-   "tex": "kinematika-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/kinematika-razbor.pdf",
-   "num": "",
-   "date": "2026-10-16",
-   "thumb": "data/thumbs/tutoring/listki/kinematika-razbor.png"
-  },
-  {
-   "title": "Матожидание и индикаторы",
-   "tex": "matozhidanie.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/matozhidanie.pdf",
-   "num": "",
-   "date": "2026-11-11",
-   "thumb": "data/thumbs/tutoring/listki/matozhidanie.png"
-  },
-  {
-   "title": "Матожидание и индикаторы",
-   "tex": "matozhidanie-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/matozhidanie-razbor.pdf",
-   "num": "",
-   "date": "2026-11-11",
-   "thumb": "data/thumbs/tutoring/listki/matozhidanie-razbor.png"
   },
   {
    "title": "Разнобой к муниципальному этапу",
@@ -2884,114 +2178,6 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
   },
   {
-   "title": "Неравенства",
-   "tex": "neravenstva-zanyatie-01.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/neravenstva-zanyatie-01.pdf",
-   "num": "",
-   "date": "2026-10-20",
-   "thumb": "data/thumbs/tutoring/listki/neravenstva-zanyatie-01.png"
-  },
-  {
-   "title": "Неравенства",
-   "tex": "neravenstva-zanyatie-01-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/neravenstva-zanyatie-01-razbor.pdf",
-   "num": "",
-   "date": "2026-10-20",
-   "thumb": "data/thumbs/tutoring/listki/neravenstva-zanyatie-01-razbor.png"
-  },
-  {
-   "title": "Оценка и пример",
-   "tex": "ocenka-i-primer-zanyatie-01.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/ocenka-i-primer-zanyatie-01.pdf",
-   "num": "",
-   "date": "2026-10-18",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-01.png"
-  },
-  {
-   "title": "Оценка и пример",
-   "tex": "ocenka-i-primer-zanyatie-01-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/ocenka-i-primer-zanyatie-01-razbor.pdf",
-   "num": "",
-   "date": "2026-10-18",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-01-razbor.png"
-  },
-  {
-   "title": "Оценка и пример",
-   "tex": "ocenka-i-primer-zanyatie-02.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/ocenka-i-primer-zanyatie-02.pdf",
-   "num": "",
-   "date": "2026-11-01",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-02.png"
-  },
-  {
-   "title": "Оценка и пример",
-   "tex": "ocenka-i-primer-zanyatie-02-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/ocenka-i-primer-zanyatie-02-razbor.pdf",
-   "num": "",
-   "date": "2026-11-01",
-   "thumb": "data/thumbs/tutoring/listki/ocenka-i-primer-zanyatie-02-razbor.png"
-  },
-  {
-   "title": "Олимпиада",
-   "tex": "olimpiada-01.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/olimpiada-01.pdf",
-   "num": "",
-   "date": "2026-10-20",
-   "thumb": "data/thumbs/tutoring/listki/olimpiada-01.png"
-  },
-  {
-   "title": "Олимпиада",
-   "tex": "olimpiada-01-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/olimpiada-01-razbor.pdf",
-   "num": "",
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/olimpiada-01-razbor.png"
-  },
-  {
-   "title": "Олимпиада",
-   "tex": "olimpiada-02.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/olimpiada-02.pdf",
-   "num": "",
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/olimpiada-02.png"
-  },
-  {
-   "title": "Ортоцентр",
-   "tex": "orthocenter.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/orthocenter.pdf",
-   "num": "",
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/orthocenter.png"
-  },
-  {
-   "title": "Ортоцентр",
-   "tex": "orthocenter-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/orthocenter-razbor.pdf",
-   "num": "",
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/orthocenter-razbor.png"
-  },
-  {
-   "title": "Многочлены",
-   "tex": "polynomials.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/polynomials.pdf",
-   "num": "",
-   "date": "2026-11-17",
-   "thumb": "data/thumbs/tutoring/listki/polynomials.png"
-  },
-  {
    "title": "Многочлены",
    "tex": "polynomials-olympiad.tex",
    "group": "tutoring",
@@ -2999,69 +2185,6 @@
    "num": "",
    "date": "2026-11-27",
    "thumb": "data/thumbs/tutoring/listki/polynomials-olympiad.png"
-  },
-  {
-   "title": "Многочлены",
-   "tex": "polynomials-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/polynomials-razbor.pdf",
-   "num": "",
-   "date": "2026-11-17",
-   "thumb": "data/thumbs/tutoring/listki/polynomials-razbor.png"
-  },
-  {
-   "title": "Порядок числа",
-   "tex": "poryadok.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/poryadok.pdf",
-   "num": "",
-   "date": "2026-10-30",
-   "thumb": "data/thumbs/tutoring/listki/poryadok.png"
-  },
-  {
-   "title": "Порядок числа",
-   "tex": "poryadok-dz.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/poryadok-dz.pdf",
-   "num": "",
-   "date": "2026-10-30",
-   "thumb": "data/thumbs/tutoring/listki/poryadok-dz.png"
-  },
-  {
-   "title": "Порядок числа",
-   "tex": "poryadok-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/poryadok-razbor.pdf",
-   "num": "",
-   "date": "2026-10-30",
-   "thumb": "data/thumbs/tutoring/listki/poryadok-razbor.png"
-  },
-  {
-   "title": "Разнобой",
-   "tex": "raznoboy-01.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/raznoboy-01.pdf",
-   "num": "",
-   "date": "2026-11-03",
-   "thumb": "data/thumbs/tutoring/listki/raznoboy-01.png"
-  },
-  {
-   "title": "Разнобой",
-   "tex": "raznoboy-02.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/raznoboy-02.pdf",
-   "num": "",
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/raznoboy-02.png"
-  },
-  {
-   "title": "Разнобой",
-   "tex": "raznoboy-02-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/raznoboy-02-razbor.pdf",
-   "num": "",
-   "date": "2026-11-20",
-   "thumb": "data/thumbs/tutoring/listki/raznoboy-02-razbor.png"
   },
   {
    "title": "Разнобой",
@@ -3109,60 +2232,6 @@
    "thumb": "data/thumbs/tutoring/listki/revisit-01-razbor.png"
   },
   {
-   "title": "Сравнения по модулю",
-   "tex": "sravneniya.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/sravneniya.pdf",
-   "num": "",
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya.png"
-  },
-  {
-   "title": "Сравнения по модулю",
-   "tex": "sravneniya-dz.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/sravneniya-dz.pdf",
-   "num": "",
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya-dz.png"
-  },
-  {
-   "title": "Сравнения по модулю",
-   "tex": "sravneniya-dz-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/sravneniya-dz-razbor.pdf",
-   "num": "",
-   "date": "2026-10-22",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya-dz-razbor.png"
-  },
-  {
-   "title": "Сравнения по модулю",
-   "tex": "sravneniya-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/sravneniya-razbor.pdf",
-   "num": "",
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/sravneniya-razbor.png"
-  },
-  {
-   "title": "Степень точки",
-   "tex": "stepen-tochki.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/stepen-tochki.pdf",
-   "num": "",
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/stepen-tochki.png"
-  },
-  {
-   "title": "Степень точки",
-   "tex": "stepen-tochki-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/stepen-tochki-razbor.pdf",
-   "num": "",
-   "date": "2026-10-25",
-   "thumb": "data/thumbs/tutoring/listki/stepen-tochki-razbor.png"
-  },
-  {
    "title": "Стереометрия",
    "tex": "stereometriya.tex",
    "group": "tutoring",
@@ -3172,15 +2241,6 @@
    "thumb": "data/thumbs/tutoring/listki/stereometriya.png"
   },
   {
-   "title": "Основы стереометрии",
-   "tex": "stereometriya-baza.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/stereometriya-baza.pdf",
-   "num": "",
-   "date": "2026-11-06",
-   "thumb": "data/thumbs/tutoring/listki/stereometriya-baza.png"
-  },
-  {
    "title": "Стереометрия",
    "tex": "stereometriya-razbor.tex",
    "group": "tutoring",
@@ -3188,69 +2248,6 @@
    "num": "",
    "date": "2026-11-06",
    "thumb": "data/thumbs/tutoring/listki/stereometriya-razbor.png"
-  },
-  {
-   "title": "Шары и касание",
-   "tex": "stereometriya-zanyatie-02.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/stereometriya-zanyatie-02.pdf",
-   "num": "",
-   "date": "2026-11-08",
-   "thumb": "data/thumbs/tutoring/listki/stereometriya-zanyatie-02.png"
-  },
-  {
-   "title": "Шары и касание",
-   "tex": "stereometriya-zanyatie-02-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/stereometriya-zanyatie-02-razbor.pdf",
-   "num": "",
-   "date": "2026-11-08",
-   "thumb": "data/thumbs/tutoring/listki/stereometriya-zanyatie-02-razbor.png"
-  },
-  {
-   "title": "Квадратный трёхчлен",
-   "tex": "trehchlen.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/trehchlen.pdf",
-   "num": "",
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/trehchlen.png"
-  },
-  {
-   "title": "Квадратный трёхчлен",
-   "tex": "trehchlen-dz.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/trehchlen-dz.pdf",
-   "num": "",
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/trehchlen-dz.png"
-  },
-  {
-   "title": "Квадратный трёхчлен",
-   "tex": "trehchlen-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/trehchlen-razbor.pdf",
-   "num": "",
-   "date": "2026-10-10",
-   "thumb": "data/thumbs/tutoring/listki/trehchlen-razbor.png"
-  },
-  {
-   "title": "Математика и физика",
-   "tex": "trial-math-physics-10.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/trial-math-physics-10.pdf",
-   "num": "",
-   "date": "2026-11-19",
-   "thumb": "data/thumbs/tutoring/listki/trial-math-physics-10.png"
-  },
-  {
-   "title": "Математика и физика",
-   "tex": "trial-math-physics-10-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/trial-math-physics-10-razbor.pdf",
-   "num": "",
-   "date": "2026-11-19",
-   "thumb": "data/thumbs/tutoring/listki/trial-math-physics-10-razbor.png"
   },
   {
    "title": "Олимпиадная математика",
@@ -3269,105 +2266,6 @@
    "num": "",
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11-razbor.png"
-  },
-  {
-   "title": "Уравнения в целых числах",
-   "tex": "uravneniya-v-celyh.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/uravneniya-v-celyh.pdf",
-   "num": "",
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/tutoring/listki/uravneniya-v-celyh.png"
-  },
-  {
-   "title": "Уравнения в целых числах",
-   "tex": "uravneniya-v-celyh-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/uravneniya-v-celyh-razbor.pdf",
-   "num": "",
-   "date": "2026-10-13",
-   "thumb": "data/thumbs/tutoring/listki/uravneniya-v-celyh-razbor.png"
-  },
-  {
-   "title": "Условная вероятность",
-   "tex": "uslovnaya-veroyatnost.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/uslovnaya-veroyatnost.pdf",
-   "num": "",
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost.png"
-  },
-  {
-   "title": "Условная вероятность и независимость",
-   "tex": "uslovnaya-veroyatnost-dz.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/uslovnaya-veroyatnost-dz.pdf",
-   "num": "",
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost-dz.png"
-  },
-  {
-   "title": "Условная вероятность и независимость",
-   "tex": "uslovnaya-veroyatnost-dz-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/uslovnaya-veroyatnost-dz-razbor.pdf",
-   "num": "",
-   "date": "2026-11-09",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost-dz-razbor.png"
-  },
-  {
-   "title": "Условная вероятность",
-   "tex": "uslovnaya-veroyatnost-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/uslovnaya-veroyatnost-razbor.pdf",
-   "num": "",
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/uslovnaya-veroyatnost-razbor.png"
-  },
-  {
-   "title": "Вероятность события",
-   "tex": "veroyatnost-sobytiya-dz.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/veroyatnost-sobytiya-dz.pdf",
-   "num": "",
-   "date": "2026-11-04",
-   "thumb": "data/thumbs/tutoring/listki/veroyatnost-sobytiya-dz.png"
-  },
-  {
-   "title": "Вероятность события",
-   "tex": "veroyatnost-sobytiya-dz-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/veroyatnost-sobytiya-dz-razbor.pdf",
-   "num": "",
-   "date": "2026-11-07",
-   "thumb": "data/thumbs/tutoring/listki/veroyatnost-sobytiya-dz-razbor.png"
-  },
-  {
-   "title": "Четыре точки на окружности",
-   "tex": "vpisannost.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/vpisannost.pdf",
-   "num": "",
-   "date": "2026-10-11",
-   "thumb": "data/thumbs/tutoring/listki/vpisannost.png"
-  },
-  {
-   "title": "Четыре точки на окружности",
-   "tex": "vpisannost-dz.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/vpisannost-dz.pdf",
-   "num": "",
-   "date": "2026-10-12",
-   "thumb": "data/thumbs/tutoring/listki/vpisannost-dz.png"
-  },
-  {
-   "title": "Четыре точки на окружности",
-   "tex": "vpisannost-razbor.tex",
-   "group": "tutoring",
-   "pdf": "tutoring/listki/vpisannost-razbor.pdf",
-   "num": "",
-   "date": "2026-10-11",
-   "thumb": "data/thumbs/tutoring/listki/vpisannost-razbor.png"
   },
   {
    "title": "Вязкость и упругость",
