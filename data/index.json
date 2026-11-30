@@ -2403,6 +2403,26 @@
    "thumb": "data/thumbs/tutoring/listki/trial-math-physics-10.png"
   },
   {
+   "path": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "trial-olympiad-9-11-razbor",
+   "kind": "pdf",
+   "pages": 17,
+   "size": 356780,
+   "date": "2026-11-30",
+   "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/trial-olympiad-9-11.pdf",
+   "folder": "tutoring/listki",
+   "title": "trial-olympiad-9-11",
+   "kind": "pdf",
+   "pages": 10,
+   "size": 266494,
+   "date": "2026-11-30",
+   "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
+  },
+  {
    "path": "tutoring/listki/uravneniya-v-celyh-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "uravneniya-v-celyh-razbor",
@@ -3231,6 +3251,24 @@
    "num": "",
    "date": "2026-11-19",
    "thumb": "data/thumbs/tutoring/listki/trial-math-physics-10-razbor.png"
+  },
+  {
+   "title": "Олимпиадная математика",
+   "tex": "trial-olympiad-9-11.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/trial-olympiad-9-11.pdf",
+   "num": "",
+   "date": "2026-11-30",
+   "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
+  },
+  {
+   "title": "Олимпиадная математика",
+   "tex": "trial-olympiad-9-11-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
+   "num": "",
+   "date": "2026-11-30",
+   "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11-razbor.png"
   },
   {
    "title": "Уравнения в целых числах",
