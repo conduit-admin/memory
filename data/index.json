@@ -1625,6 +1625,16 @@
    "date": "2026-09-10"
   },
   {
+   "path": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "trial-olympiad-9-11-razbor",
+   "kind": "pdf",
+   "pages": 23,
+   "size": 359378,
+   "date": "2026-11-30",
+   "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11-razbor.png"
+  },
+  {
    "path": "tutoring/listki/trial-olympiad-9-11.pdf",
    "folder": "tutoring/listki",
    "title": "trial-olympiad-9-11",
@@ -1768,6 +1778,15 @@
    "num": "",
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
+  },
+  {
+   "title": "Олимпиадная математика",
+   "tex": "trial-olympiad-9-11-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
+   "num": "",
+   "date": "2026-11-30",
+   "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11-razbor.png"
   },
   {
    "title": "Вязкость и упругость",
