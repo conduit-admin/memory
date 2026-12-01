@@ -137,6 +137,11 @@ REPETITORSTVO = frozenset((
     # эталонное пробное «Олимпиадная математика», 9–11 класс, и разбор к нему
     "tutoring/listki/trial-olympiad-9-11.pdf",
     "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
+    # разнобой к муниципальному этапу, серии 1 и 2, с разборами (2026-12-01)
+    "tutoring/listki/municipal-mix-dz.pdf",
+    "tutoring/listki/municipal-mix-dz-razbor.pdf",
+    "tutoring/listki/municipal-mix-dz-02.pdf",
+    "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
 ))
 
 # Служебное и черновое наружу не идёт вовсе — этого нет и в белом списке,
