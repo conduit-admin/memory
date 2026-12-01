@@ -1659,6 +1659,46 @@
    "date": "2026-09-10"
   },
   {
+   "path": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "municipal-mix-dz-02-razbor",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 177958,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/municipal-mix-dz-02.pdf",
+   "folder": "tutoring/listki",
+   "title": "municipal-mix-dz-02",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 125941,
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02.png"
+  },
+  {
+   "path": "tutoring/listki/municipal-mix-dz-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "municipal-mix-dz-razbor",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 173010,
+   "date": "2026-11-25",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/municipal-mix-dz.pdf",
+   "folder": "tutoring/listki",
+   "title": "municipal-mix-dz",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 136989,
+   "date": "2026-11-25",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
+  },
+  {
    "path": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "trial-olympiad-9-11-razbor",
@@ -1803,6 +1843,42 @@
    "num": "",
    "date": "2026-10-29",
    "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
+  },
+  {
+   "title": "Разнобой к муниципальному этапу",
+   "tex": "municipal-mix-dz.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/municipal-mix-dz.pdf",
+   "num": "",
+   "date": "2026-11-25",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
+  },
+  {
+   "title": "Разнобой",
+   "tex": "municipal-mix-dz-02.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/municipal-mix-dz-02.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02.png"
+  },
+  {
+   "title": "Разнобой",
+   "tex": "municipal-mix-dz-02-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
+   "num": "",
+   "date": "2026-11-29",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-02-razbor.png"
+  },
+  {
+   "title": "Разнобой к муниципальному этапу",
+   "tex": "municipal-mix-dz-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/municipal-mix-dz-razbor.pdf",
+   "num": "",
+   "date": "2026-11-25",
+   "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
   },
   {
    "title": "Олимпиадная математика",
