@@ -406,6 +406,7 @@
     "isogonal-squares-notes",
     "konvencii",
     "montazh",
+    "rubik-corner",
     "vertikal"
    ]
   },
@@ -597,7 +598,10 @@
     "video": "",
     "data": ""
    },
-   "links": []
+   "links": [
+    "ochered",
+    "rubik-corner"
+   ]
   },
   {
    "path": "manim/projects/inertia-peresborka.md",
@@ -749,6 +753,22 @@
     "video": "https://www.youtube.com/shorts/dMjW-JTkKWg"
    },
    "links": []
+  },
+  {
+   "path": "manim/projects/rubik-corner.md",
+   "folder": "manim/projects",
+   "title": "Кубик Рубика: один угол не повернуть",
+   "fm": {
+    "type": "proekt",
+    "vid": "animatsiya",
+    "fail": "",
+    "stadiya": "сценарий",
+    "video": "",
+    "data": ""
+   },
+   "links": [
+    "idei"
+   ]
   },
   {
    "path": "manim/projects/squared-rectangle-notes.md",
