@@ -761,7 +761,7 @@
    "fm": {
     "type": "proekt",
     "vid": "animatsiya",
-    "fail": "",
+    "fail": "rubik_corner.py",
     "stadiya": "сценарий",
     "video": "",
     "data": ""
