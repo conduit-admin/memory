@@ -105,7 +105,7 @@ kratko: работы и разборы для класса 11-1
 Обновить — одна команда из корня хранилища:
 
 ```
-python .claude/meta/push-eleven-one.py [--dry-run]
+python .agent/meta/push-eleven-one.py [--dry-run]
 ```
 
 Она копирует PDF из списка, рисует миниатюры с обложек, пишет индекс,

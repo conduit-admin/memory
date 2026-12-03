@@ -84,7 +84,7 @@ kratko: задачи к ВсОШ по ИИ задачниками, теория 
 Обновить — одна команда из корня хранилища:
 
 ```
-python .claude/meta/push-vsosh-ii.py [--dry-run | --local]
+python .agent/meta/push-vsosh-ii.py [--dry-run | --local]
 ```
 
 Она копирует листки, рисует миниатюры с обложек, собирает архив,

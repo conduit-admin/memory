@@ -1003,7 +1003,7 @@
     "kratko": "сессия, с которой начинается день: заводит остальные"
    },
    "links": [],
-   "prompt": "Это Ядро на сегодня. Порядок — .claude/constitution/core.md. Сегодня:"
+   "prompt": "Это Ядро на сегодня. Порядок — .agent/constitution/core.md. Сегодня:"
   }
  ],
  "files": [
