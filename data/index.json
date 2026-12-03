@@ -2310,6 +2310,51 @@
  ],
  "treyly": [
   {
+   "id": "mat",
+   "title": "Математика",
+   "path": "ml/kontest/mat/usloviya.md",
+   "date": "2026-11-29",
+   "n": 14,
+   "metki": [
+    "матрицы",
+    "пример"
+   ],
+   "thumb": "data/thumbs/treyly/mat.svg"
+  },
+  {
+   "id": "ml",
+   "title": "ML",
+   "path": "ml/kontest/ml/usloviya.md",
+   "date": "2026-12-03",
+   "n": 45,
+   "metki": [
+    "pandas",
+    "чистка",
+    "группы",
+    "numpy",
+    "функция",
+    "без циклов",
+    "модели",
+    "соседи",
+    "деревья",
+    "линейные",
+    "кластеры",
+    "прогноз"
+   ],
+   "thumb": "data/thumbs/treyly/ml.svg"
+  },
+  {
+   "id": "prog",
+   "title": "Программы",
+   "path": "ml/kontest/prog/usloviya.md",
+   "date": "2026-11-29",
+   "n": 12,
+   "metki": [
+    "ряд"
+   ],
+   "thumb": "data/thumbs/treyly/prog.svg"
+  },
+  {
    "id": "tour",
    "title": "Туры",
    "path": "ml/kontest/tour/usloviya.md",
