@@ -1425,6 +1425,16 @@
    "thumb": "data/thumbs/ml/listki/teoriya/metrics-shpargalka.png"
   },
   {
+   "path": "ml/listki/teoriya/model-task-cheatsheet.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "model-task-cheatsheet",
+   "kind": "pdf",
+   "pages": 9,
+   "size": 316357,
+   "date": "2026-12-03",
+   "thumb": "data/thumbs/ml/listki/teoriya/model-task-cheatsheet.png"
+  },
+  {
    "path": "ml/listki/teoriya/modeli-1-sosedi-shpargalka.pdf",
    "folder": "ml/listki/teoriya",
    "title": "modeli-1-sosedi-shpargalka",
@@ -2146,6 +2156,16 @@
    "date": "2026-11-27",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/teoriya/metrics-shpargalka.png"
+  },
+  {
+   "title": "Задача-модель: от train до ответа",
+   "tex": "model-task-cheatsheet.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/model-task-cheatsheet.pdf",
+   "num": "",
+   "date": "2026-12-03",
+   "vid": "Шпаргалка",
+   "thumb": "data/thumbs/ml/listki/teoriya/model-task-cheatsheet.png"
   },
   {
    "title": "Ближайшие соседи",

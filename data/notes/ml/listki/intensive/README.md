@@ -46,6 +46,7 @@
 - [Логистическая регрессия и перцептрон](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-4-klassifikatory-shpargalka.pdf)
 - [k-средних](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-5-k-srednih-shpargalka.pdf)
 - [Программы тура](https://conduit-admin.github.io/vsosh-ii/data/files/prog-shpargalka.pdf)
+- [Задача-модель: от train до ответа](https://conduit-admin.github.io/vsosh-ii/data/files/model-task-cheatsheet.pdf)
 
 ## Под рукой: уроки
 
