@@ -2124,7 +2124,6 @@
     var hash = decodeURI(location.hash.replace(/^#/, ""));
     if (hash.indexOf("/n/") === 0) return hash.slice(3);
     if (isDetail(location.hash)) return "";
-    if (VIEW === "ml") return INTENSIV;
     return VIEW === "math" ? SERII : (VIEW === "physics" ? PHYS_PLAN : "");
   }
 
