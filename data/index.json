@@ -51,8 +51,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "матцентр",
-    "vsego": 147,
-    "resheno": 105
+    "vsego": 161,
+    "resheno": 110
    },
    "links": []
   },
@@ -1341,6 +1341,24 @@
    "date": "2026-11-08"
   },
   {
+   "path": "math/problem-sets/seriya-19.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-19",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 121883,
+   "date": "2026-12-03"
+  },
+  {
+   "path": "math/problem-sets/seriya-20.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-20",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 131629,
+   "date": "2026-12-03"
+  },
+  {
    "path": "ml/listki/teoriya/massivy-shpargalka.pdf",
    "folder": "ml/listki/teoriya",
    "title": "massivy-shpargalka",
@@ -1499,6 +1517,16 @@
    "size": 237220,
    "date": "2026-11-27",
    "thumb": "data/thumbs/ml/listki/teoriya/probability-shpargalka.png"
+  },
+  {
+   "path": "ml/listki/teoriya/prog-shpargalka.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "prog-shpargalka",
+   "kind": "pdf",
+   "pages": 15,
+   "size": 344751,
+   "date": "2026-12-03",
+   "thumb": "data/thumbs/ml/listki/teoriya/prog-shpargalka.png"
   },
   {
    "path": "ml/listki/teoriya/tablicy-shpargalka.pdf",
@@ -2212,6 +2240,16 @@
    "date": "2026-11-27",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/teoriya/probability-shpargalka.png"
+  },
+  {
+   "title": "Программы тура",
+   "tex": "prog-shpargalka.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/prog-shpargalka.pdf",
+   "num": "",
+   "date": "2026-12-03",
+   "vid": "Шпаргалка",
+   "thumb": "data/thumbs/ml/listki/teoriya/prog-shpargalka.png"
   },
   {
    "title": "Таблицы в pandas",
