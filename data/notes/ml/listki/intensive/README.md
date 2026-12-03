@@ -62,3 +62,7 @@
 ## Тур 2 — вт 1.12
 
 - [Задачи тура 2](https://conduit-admin.github.io/vsosh-ii/treyl.html#tour)
+
+## Тур 3 — ср 2.12
+
+- [Задачи тура 3](https://conduit-admin.github.io/vsosh-ii/treyl.html#tour)

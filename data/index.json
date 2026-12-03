@@ -370,6 +370,15 @@
    ]
   },
   {
+   "path": "manim/channel/narration/rubik_corner.md",
+   "folder": "manim/channel/narration",
+   "title": "Кубик Рубика: один угол не повернуть",
+   "fm": {
+    "type": "ozvuchka"
+   },
+   "links": []
+  },
+  {
    "path": "manim/channel/narration/squared_rectangle.md",
    "folder": "manim/channel/narration",
    "title": "Разрезание на квадраты",
@@ -2286,11 +2295,12 @@
    "id": "tour",
    "title": "Туры",
    "path": "ml/kontest/tour/usloviya.md",
-   "date": "2026-11-30",
-   "n": 12,
+   "date": "2026-12-03",
+   "n": 18,
    "metki": [
     "тур 1",
-    "тур 2"
+    "тур 2",
+    "тур 3"
    ]
   }
  ]
