@@ -51,7 +51,7 @@
    "fm": {
     "type": "meta",
     "istochnik": "матцентр",
-    "vsego": 161,
+    "vsego": 164,
     "resheno": 110
    },
    "links": []
@@ -1183,9 +1183,9 @@
    "folder": "math/problem-sets",
    "title": "grobariy",
    "kind": "pdf",
-   "pages": 2,
-   "size": 169423,
-   "date": "2026-11-18"
+   "pages": 0,
+   "size": 175806,
+   "date": "2026-12-03"
   },
   {
    "path": "math/problem-sets/seriya-01.pdf",
