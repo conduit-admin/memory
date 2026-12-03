@@ -372,10 +372,8 @@
   {
    "path": "manim/channel/narration/rubik_corner.md",
    "folder": "manim/channel/narration",
-   "title": "Кубик Рубика: один угол не повернуть",
-   "fm": {
-    "type": "ozvuchka"
-   },
+   "title": "rubik_corner",
+   "fm": {},
    "links": []
   },
   {
