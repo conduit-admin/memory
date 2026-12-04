@@ -869,6 +869,7 @@
     "znachok": "assets/web/conduit-city-26.svg"
    },
    "links": [
+    "luchi",
     "steklo"
    ]
   },
@@ -955,6 +956,18 @@
    "links": [
     "cvetnoy",
     "eleven-one",
+    "steklo"
+   ]
+  },
+  {
+   "path": "web/styles/luchi.md",
+   "folder": "web/styles",
+   "title": "Лучи",
+   "fm": {
+    "type": "style",
+    "kratko": "белый лист в чёрной обводке, лучи на фоне, золото только на чёрном, один фиолетовый"
+   },
+   "links": [
     "steklo"
    ]
   },
