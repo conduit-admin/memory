@@ -192,8 +192,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "проверка kontest.py",
-    "vsego": 68,
-    "resheno": 18
+    "vsego": 89,
+    "resheno": 24
    },
    "links": []
   },
@@ -769,7 +769,7 @@
     "type": "proekt",
     "vid": "animatsiya",
     "fail": "rubik_corner.py",
-    "stadiya": "программируется",
+    "stadiya": "подгонка",
     "video": "",
     "data": ""
    },
