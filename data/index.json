@@ -135,6 +135,21 @@
    "links": []
   },
   {
+   "path": "ml/me-prep-plan.md",
+   "folder": "ml",
+   "title": "ВсОШ по ИИ: подготовка к муниципальному этапу",
+   "fm": {
+    "type": "plan",
+    "kratko": "ВсОШ по ИИ — что повторить к муниципальному этапу 9 декабря, по дням с 5 по 8 декабря",
+    "data": "2026-12-05"
+   },
+   "links": [
+    "resheno",
+    "vsosh-ii-format",
+    "zadaniya"
+   ]
+  },
+  {
    "path": "ml/notes/jupyter.md",
    "folder": "ml/notes",
    "title": "Jupyter",
@@ -249,6 +264,7 @@
     "kratko": "что задано по курсу ВсОШ по ИИ, по дням, свежие сверху"
    },
    "links": [
+    "me-prep-plan",
     "resheno"
    ]
   },
