@@ -392,7 +392,10 @@
    "fm": {
     "type": "ozvuchka"
    },
-   "links": []
+   "links": [
+    "telegram",
+    "youtube"
+   ]
   },
   {
    "path": "manim/channel/narration/squared_rectangle.md",
