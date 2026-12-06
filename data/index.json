@@ -1747,6 +1747,26 @@
    "date": "2026-09-10"
   },
   {
+   "path": "tutoring/listki/games-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "games-razbor",
+   "kind": "pdf",
+   "pages": 11,
+   "size": 219312,
+   "date": "2026-12-06",
+   "thumb": "data/thumbs/tutoring/listki/games-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/games.pdf",
+   "folder": "tutoring/listki",
+   "title": "games",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 132194,
+   "date": "2026-12-06",
+   "thumb": "data/thumbs/tutoring/listki/games.png"
+  },
+  {
    "path": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "municipal-mix-dz-02-razbor",
@@ -1931,6 +1951,24 @@
    "num": "",
    "date": "2026-10-29",
    "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
+  },
+  {
+   "title": "Игры",
+   "tex": "games.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/games.pdf",
+   "num": "",
+   "date": "2026-12-06",
+   "thumb": "data/thumbs/tutoring/listki/games.png"
+  },
+  {
+   "title": "Игры",
+   "tex": "games-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/games-razbor.pdf",
+   "num": "",
+   "date": "2026-12-06",
+   "thumb": "data/thumbs/tutoring/listki/games-razbor.png"
   },
   {
    "title": "Разнобой к муниципальному этапу",
