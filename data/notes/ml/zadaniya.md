@@ -37,6 +37,12 @@ kratko: что задано по курсу ВсОШ по ИИ, по дням, �
 | пн 7.12 | prog6 | Отрезок с точностью p/q | Программы | `prog-shpargalka` |
 | пн 7.12 | prog8 | Признаки с зазором | Программы | `prog-shpargalka` |
 | пн 7.12 | ml43 | Прокат самокатов | ML | `model-task-cheatsheet` |
+| пн 7.12, вечер | ml8 | Анкета | ML | `tablicy`, `tablicy-shpargalka` |
+| пн 7.12, вечер | ml6 | Склад | ML | `tablicy`, `tablicy-shpargalka` |
+| пн 7.12, вечер | ml5 | Отзывы | ML | `tablicy`, `tablicy-shpargalka` |
+| пн 7.12, вечер | ml13 | Контест | ML | `tablicy`, `tablicy-shpargalka` |
+| пн 7.12, вечер | ml15 | Датчики | ML | `tablicy`, `tablicy-shpargalka` |
+| пн 7.12, вечер | ml12 | Энергосеть | ML | `tablicy`, `tablicy-shpargalka` |
 | вт 8.12 | ml32 | Лучший вопрос | ML | `modeli-2-derevya` |
 | вт 8.12 | ml36 | Веса объектов | ML | `modeli-3-regressiya`, `modeli-4-klassifikatory` |
 | вт 8.12 | ml40 | Шаг k-средних | ML | `modeli-5-k-srednih` |

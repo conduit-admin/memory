@@ -55,6 +55,8 @@
 
 ## Под рукой: уроки
 
+- [Динамика к муниципу](https://conduit-admin.github.io/vsosh-ii/data/files/municipal-dp.pdf)
+- [ML к муниципу](https://conduit-admin.github.io/vsosh-ii/data/files/municipal-ml.pdf)
 - [Таблицы в pandas](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy.pdf)
 - [Массивы в numpy](https://conduit-admin.github.io/vsosh-ii/data/files/massivy.pdf)
 - [Матрицы как преобразования](https://conduit-admin.github.io/vsosh-ii/data/files/matricy.pdf)
