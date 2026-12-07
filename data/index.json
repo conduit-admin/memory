@@ -1429,6 +1429,16 @@
    "thumb": "data/thumbs/ml/listki/teoriya/massivy.png"
   },
   {
+   "path": "ml/listki/teoriya/matricy-shpargalka-numpy.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "matricy-shpargalka-numpy",
+   "kind": "pdf",
+   "pages": 10,
+   "size": 270370,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/ml/listki/teoriya/matricy-shpargalka-numpy.png"
+  },
+  {
    "path": "ml/listki/teoriya/matricy-shpargalka.pdf",
    "folder": "ml/listki/teoriya",
    "title": "matricy-shpargalka",
@@ -2218,6 +2228,16 @@
    "date": "2026-10-25",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/teoriya/matricy-shpargalka.png"
+  },
+  {
+   "title": "Матрицы в numpy",
+   "tex": "matricy-shpargalka-numpy.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/matricy-shpargalka-numpy.pdf",
+   "num": "",
+   "date": "2026-12-07",
+   "vid": "Шпаргалка",
+   "thumb": "data/thumbs/ml/listki/teoriya/matricy-shpargalka-numpy.png"
   },
   {
    "title": "Метрики и лучшая константа",

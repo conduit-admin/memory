@@ -43,6 +43,7 @@
 - [Вероятность в задачах ML](https://conduit-admin.github.io/vsosh-ii/data/files/probability-shpargalka.pdf)
 - [Метрики и лучшая константа](https://conduit-admin.github.io/vsosh-ii/data/files/metrics-shpargalka.pdf)
 - [Матрицы](https://conduit-admin.github.io/vsosh-ii/data/files/matricy-shpargalka.pdf)
+- [Матрицы в numpy](https://conduit-admin.github.io/vsosh-ii/data/files/matricy-shpargalka-numpy.pdf) — как посчитать программой и где счёт врёт
 - [Ближайшие соседи](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-1-sosedi-shpargalka.pdf)
 - [Решающие деревья](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-2-derevya-shpargalka.pdf)
 - [Линейная регрессия](https://conduit-admin.github.io/vsosh-ii/data/files/modeli-3-regressiya-shpargalka.pdf)
