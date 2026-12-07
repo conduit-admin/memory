@@ -38,6 +38,7 @@
 
 ## Под рукой: шпаргалки
 
+- [Математика перед МЭ](https://conduit-admin.github.io/vsosh-ii/data/files/math-review-cheatsheet.pdf) — повторение: матрицы, вероятность, метрики, линейные модели
 - [Таблицы в pandas](https://conduit-admin.github.io/vsosh-ii/data/files/tablicy-shpargalka.pdf)
 - [Массивы в numpy](https://conduit-admin.github.io/vsosh-ii/data/files/massivy-shpargalka.pdf)
 - [Вероятность в задачах ML](https://conduit-admin.github.io/vsosh-ii/data/files/probability-shpargalka.pdf)

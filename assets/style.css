@@ -1440,6 +1440,26 @@ body {
 .back:hover, .ext:hover { background: var(--soft); }
 .ext { margin-right: 8px; }
 
+/* «Назад» — просто стрелка, как в карточке ученика на кондуите: без
+   пилюли, без золотого отклика и без движения. Слово остаётся у ссылки
+   для читалки экрана, на экране его нет. Стрелка — картинкой: днём
+   чёрная, ночью молочная. */
+.back {
+  display: block;
+  width: 44px;
+  height: 40px;
+  min-height: 0;
+  margin: 0 0 8px -8px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: center / 28px 28px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21 12H4M11 5l-7 7 7 7' fill='none' stroke='%23141118' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  font-size: 0;
+}
+
+.back:hover { background-color: transparent; }
+.back:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+
 /* Кнопка к документу. Крупнее обычной: на странице PDF она главное и почти
    единственное действие, и попасть в неё пальцем надо с первого раза. */
 .ext.big {
@@ -1659,48 +1679,45 @@ a.toc-pill { text-decoration: none; }
    не звали нажать сильнее, чем нужно. */
 .card { transition: border-color .16s ease; }
 
-/* Отклик на касание. На телефоне подсветка касания погашена нарочно, поэтому
-   без этого кнопки кажутся мёртвыми: нажал — и ничего. Сжатие берём
-   преобразованием, оно не трогает разметку и ничего не сдвигает вокруг. */
-.tab, .chip, .back, .ext {
-  transition: background-color .14s ease, color .14s ease,
-              border-color .14s ease, opacity .14s ease, filter .14s ease;
+/* Отклик на нажатие — как на кондуите кружка (владелец, 2026-12-07):
+   контур кнопки на миг желтеет и гаснет, сама кнопка неподвижна. Прежние
+   сжатие кнопок и подсветка карточек и строк сняты: они двигали и мигали
+   целыми блоками, и сайт от них был тяжелее.
+
+   Правила те же, что там:
+   — по нажатию, а не по касанию: пока палец лежит, ничего не горит;
+   — только у маленьких кнопок: пилюли оглавления, «Копировать»,
+     «Скачать», пилюли файлов. У строки и карточки с файлом загорается
+     её круглая кнопка справа, а не вся строка;
+   — у вкладок, строк без файла, шапок групп и стрелки «назад» его нет:
+     вкладке отвечает переезд черты, остальным — сама смена экрана.
+
+   Контур — отдельный слой поверх страницы, его ставит stroke() в app.js:
+   пилюля метки в задачнике при нажатии перерисовывается, и анимация
+   на ней самой обрывалась бы. Слой ниже полосы вкладок (z-index 20):
+   при прокрутке контур уходит под неё, а не едет поверх. Контур
+   на полпикселя шире кнопки и толще её обводки — иначе из-под золота
+   видна чёрная кромка. */
+.stroke-fx {
+  position: absolute;
+  z-index: 10;
+  box-sizing: border-box;
+  border: 3px solid var(--gold-logo);
+  pointer-events: none;
+  animation: stroke-fade .7s ease-in-out both;
 }
 
-/* Класс ставится на нажатие из скрипта, анимация доигрывает сама. Через :active
-   на телефоне это не работает: браузер придерживает состояние, пока не убедится,
-   что палец не поехал прокручивать. */
-@keyframes tap {
-  0% { transform: scale(.92); }
-  100% { transform: scale(1); }
+@keyframes stroke-fade {
+  0%   { opacity: 1; }
+  30%  { opacity: 1; }
+  100% { opacity: 0; }
 }
-
-/* На карточке во всю ширину сжатие выглядит рывком — она отзывается подсветкой. */
-@keyframes tapCard {
-  0% { background-color: var(--quiet-on); }
-  100% { background-color: var(--surface); }
-}
-
-/* Класс продублирован нарочно: иначе первые полсекунды после смены раздела
-   отклик глушился бы анимацией входа, у которой вес селектора выше. */
-.tap.tap { animation: tap .19s cubic-bezier(.2, .8, .3, 1); }
-.card.tap.tap { animation: tapCard .4s ease-out; }
-
-/* Строка группы и шапка группы — во всю ширину, как карточка: отзываются
-   подсветкой, а не сжатием. */
-@keyframes tapRow {
-  0% { background-color: var(--quiet-on); }
-  100% { background-color: transparent; }
-}
-
-a.row.tap.tap, .group-head.tap.tap { animation: tapRow .4s ease-out; }
 
 /* Движение выключается системной настройкой — она не про красоту. */
 @media (prefers-reduced-motion: reduce) {
   .tabs::before { transition: none; }
   #main.leaving { transition: none; }
   #main.entering { animation: none; }
-  .tap.tap, .card.tap.tap, a.row.tap.tap, .group-head.tap.tap { animation: none; }
   .brand.tap.tap .brand-rays, .brand.tap.tap .brand-logo { animation: none; }
   .chev { transition: none; }
   /* Каркас остаётся, движение по нему — нет: он и без бега говорит,
@@ -1801,6 +1818,8 @@ a.row.tap.tap, .group-head.tap.tap { animation: tapRow .4s ease-out; }
 
 /* Рамка миниатюры ночью не нужна: белая бумага сама себе край. */
 [data-theme="dark"] .thumb { border-color: var(--paper); }
+
+[data-theme="dark"] .back { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21 12H4M11 5l-7 7 7 7' fill='none' stroke='%23EBE7F0' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 
 /* Смена темы кругом из знака: кадры «до» и «после» лежат друг на друге
    без собственного растворения, круг вырезает скрипт. Знак на время

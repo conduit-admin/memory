@@ -584,7 +584,8 @@
     copy: { c: "currentColor", d: '<rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.2"/>' +
       '<path d="M15.5 8.5V6.2a2.2 2.2 0 0 0-2.2-2.2H6.2A2.2 2.2 0 0 0 4 6.2v7.1a2.2 2.2 0 0 0 2.2 2.2h2.3"/>' },
     check: { c: "currentColor", d: '<path d="M5 12.5l4.5 4.5L19 7.5"/>' },
-    download: { c: "currentColor", d: '<path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/>' },
+    /* просто стрелка вниз, без лотка под ней — как «↓» на кондуите кружка */
+    download: { c: "currentColor", d: '<path d="M12 4v15.5M5.5 13l6.5 6.5 6.5-6.5"/>' },
     /* Карандаш — строка редактора сайта, у которого нет своего значка
        редактора (поле redaktor_znachok). */
     pencil: { c: "currentColor", d: '<path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 0 1 3 3L8 18.5z"/>' +
@@ -1896,7 +1897,8 @@
   }
 
   function backButton() {
-    var b = el("a", "back", "← Назад");
+    /* На экране — только стрелка (стили), слово — для читалки экрана. */
+    var b = el("a", "back", "Назад");
     b.href = "#/";
     return b;
   }
@@ -2247,22 +2249,57 @@
     });
   }
 
-  /* Отклик на касание. Класс ставится на pointerdown, а не через :active:
-     браузер придерживает :active, пока не убедится, что палец не поехал
-     прокручивать, и на быстром тапе состояние не успевает появиться. */
+  /* Отклик на нажатие — как на кондуите кружка: контур кнопки на миг
+     желтеет, сама кнопка не двигается. Сжатия и подсветки строк больше нет.
+
+     Жёлтый контур — по нажатию, а не по касанию: пока палец лежит на кнопке,
+     ничего не горит; увёл палец или начал прокрутку — нажатия не было,
+     и контура тоже. Слушатель стоит на перехвате, раньше обработчика самой
+     кнопки: тот может перерисовать страницу, и мерить стало бы нечего. */
+  var STROKED = ".toc-pill, button.copy, a.dl, a.file-pill, a.ext";
+  /* Строка и карточка с файлом целиком не отзываются: золотое кольцо
+     встаёт на их круглой кнопке «Скачать» справа. */
+  var WITH_DL = ".row-box > a.row, .doc-box > a.card";
+
   function enableTapFeedback() {
+    /* Знак вспыхивает лучами по касанию — это его собственный отклик. */
     document.addEventListener("pointerdown", function (e) {
-      var node = e.target.closest &&
-        e.target.closest(".tab, .chip, a.card, a.back, a.ext, a.row, .group-head, .toc-pill, " +
-                         ".brand, button.copy, a.dl, a.role-main, a.file-pill");
+      var node = e.target.closest && e.target.closest(".brand");
       if (!node) return;
-      /* Карточка роли — не ссылка целиком: в ней ссылка и кнопка. Нажатие
-         на ссылку отзывается всей карточкой, как у обычной карточки. */
-      if (node.classList.contains("role-main")) node = node.parentNode;
       node.classList.remove("tap");
-      void node.offsetWidth;
+      void node.offsetWidth;      // перезапуск на повторном касании
       node.classList.add("tap");
     }, { passive: true });
+
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest) return;
+      var node = e.target.closest(STROKED);
+      if (!node) {
+        var wide = e.target.closest(WITH_DL);
+        node = wide && wide.parentNode.querySelector(":scope > .dl");
+      }
+      if (node && !node.disabled) stroke(node);
+    }, true);
+  }
+
+  function stroke(node) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var r = node.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    var cs = getComputedStyle(node);
+    var fx = document.createElement("i");
+    fx.className = "stroke-fx";
+    // на полпикселя шире кнопки: иначе из-под золота видна кромка её обводки
+    var pad = .5;
+    fx.style.left = (r.left + window.scrollX - pad) + "px";
+    fx.style.top = (r.top + window.scrollY - pad) + "px";
+    fx.style.width = (r.width + 2 * pad) + "px";
+    fx.style.height = (r.height + 2 * pad) + "px";
+    fx.style.borderRadius = "calc(" + cs.borderRadius.split(" ")[0] + " + " + pad + "px)";
+    fx.addEventListener("animationend", function () { fx.remove(); });
+    // вкладка в фоне анимаций не играет, и событие не придёт: убираем по времени
+    setTimeout(function () { fx.remove(); }, 900);
+    document.body.appendChild(fx);
   }
 
   /* Смена темы — нажатием на знак. Тему до отрисовки уже поставил скрипт

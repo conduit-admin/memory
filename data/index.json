@@ -1430,6 +1430,16 @@
    "thumb": "data/thumbs/ml/listki/teoriya/massivy.png"
   },
   {
+   "path": "ml/listki/teoriya/math-review-cheatsheet.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "math-review-cheatsheet",
+   "kind": "pdf",
+   "pages": 7,
+   "size": 250127,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/ml/listki/teoriya/math-review-cheatsheet.png"
+  },
+  {
    "path": "ml/listki/teoriya/matricy-shpargalka-numpy.pdf",
    "folder": "ml/listki/teoriya",
    "title": "matricy-shpargalka-numpy",
@@ -1594,9 +1604,10 @@
    "folder": "ml/listki/teoriya",
    "title": "municipal-ml",
    "kind": "pdf",
-   "pages": 17,
-   "size": 467077,
-   "date": "2026-12-07"
+   "pages": 16,
+   "size": 457727,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/ml/listki/teoriya/municipal-ml.png"
   },
   {
    "path": "ml/listki/teoriya/probability-shpargalka.pdf",
@@ -2236,7 +2247,8 @@
    "pdf": "ml/listki/teoriya/math-review-cheatsheet.pdf",
    "num": "",
    "date": "2026-12-07",
-   "vid": "Шпаргалка"
+   "vid": "Шпаргалка",
+   "thumb": "data/thumbs/ml/listki/teoriya/math-review-cheatsheet.png"
   },
   {
    "title": "Матрицы как преобразования",
@@ -2405,7 +2417,8 @@
    "pdf": "ml/listki/teoriya/municipal-ml.pdf",
    "num": "",
    "date": "2026-12-07",
-   "vid": "Урок"
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/teoriya/municipal-ml.png"
   },
   {
    "title": "Вероятность в задачах ML",
