@@ -294,10 +294,19 @@ body {
    Запускает их класс tap, который общий обработчик касаний ставит
    на знак при каждом нажатии (enableTapFeedback в app.js); двойной класс —
    чтобы перебить анимацию входа экрана, как у остальных откликов. */
-.brand-rays { transform-origin: 50px 50px; }
+.brand-rays, .brand-legs { transform-origin: 50px 50px; }
 
 .brand.tap.tap .brand-rays { animation: rays-flash .7s cubic-bezier(.2, .8, .3, 1); }
+/* Белые ноги «Л» вытягиваются вместе с лучами, но слабее: они и так
+   доходят до радиуса 46 из 50, и в 1,08 раза — это до самого края круга. */
+.brand.tap.tap .brand-legs { animation: legs-flash .7s cubic-bezier(.2, .8, .3, 1); }
 .brand.tap.tap .brand-logo { animation: ring-flash .7s cubic-bezier(.2, .8, .3, 1); }
+
+@keyframes legs-flash {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
 
 @keyframes rays-flash {
   0%   { transform: scale(1);   stroke: #FDD17A; stroke-width: 2.6; }
@@ -1715,7 +1724,8 @@ a.toc-pill { text-decoration: none; }
 /* Движение выключается системной настройкой — она не про красоту. */
 @media (prefers-reduced-motion: reduce) {
   .tabs::before { transition: none; }
-  .brand.tap.tap .brand-rays, .brand.tap.tap .brand-logo { animation: none; }
+  .brand.tap.tap .brand-rays, .brand.tap.tap .brand-legs,
+  .brand.tap.tap .brand-logo { animation: none; }
   .chev { transition: none; }
 }
 
