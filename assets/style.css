@@ -1223,11 +1223,6 @@ body {
   display: block;
   border-radius: var(--radius-sm);
   background: var(--quiet);
-  /* Светлая полоса едет по каркасу слева направо: каркас «дышит», пока
-     содержимое в пути. Это не украшение, а знак загрузки. */
-  background-image: linear-gradient(100deg, transparent 20%, var(--skel) 50%, transparent 80%);
-  background-size: 220% 100%;
-  animation: sweep 1.25s linear infinite;
 }
 
 .skel-head { height: 44px; border-radius: var(--radius-sm); }
@@ -1236,11 +1231,6 @@ body {
 .note .skeleton { margin-top: 14px; }
 .note .skel-row { height: 15px; border-radius: 7px; }
 .note .skel-row:last-child { width: 62%; }
-
-@keyframes sweep {
-  from { background-position: 120% 0; }
-  to { background-position: -120% 0; }
-}
 
 /* Пустой раздел — «Листков пока нет» и подобное. Белая карточка
    с пунктирной серой рамкой: место есть, содержимого ещё нет. Пунктир —
@@ -1684,30 +1674,6 @@ a.toc-pill { text-decoration: none; }
 
 /* ── движение ──────────────────────────────────────────── */
 
-/* Смена экрана. Содержимое уходит и приходит целиком, одним слоем: и уход, и
-   приход — это одна прозрачность и один сдвиг на всём #main сразу. Поэлементное
-   появление отсюда убрано нарочно — на длинном списке оно читается не как
-   оживление, а как отрисовка на глазах. Шапка и полоса вкладок в движении
-   не участвуют: они остаются на месте, пока под ними меняется содержимое.
-
-   Уход короткий и с разгоном, приход длиннее и с торможением: тогда смена
-   читается как одно движение вперёд, а не как две одинаковые половины.
-
-   Направление сдвига задаёт скрипт: открытие заметки, возврат из неё и смена
-   вкладки двигаются по-разному, но правило на всех одно. */
-#main.leaving {
-  opacity: 0;
-  transform: translateY(var(--out-dy, 0));
-  transition: opacity .08s ease-in, transform .08s ease-in;
-}
-
-@keyframes screenIn {
-  from { opacity: 0; transform: translateY(var(--in-dy, 8px)); }
-  to { opacity: 1; transform: none; }
-}
-
-#main.entering { animation: screenIn .26s cubic-bezier(.22, .8, .24, 1) both; }
-
 /* Карточки — данные, а не кнопки: подъёма под курсором у них нет, чтобы
    не звали нажать сильнее, чем нужно. */
 .card { transition: border-color .16s ease; }
@@ -1749,13 +1715,8 @@ a.toc-pill { text-decoration: none; }
 /* Движение выключается системной настройкой — она не про красоту. */
 @media (prefers-reduced-motion: reduce) {
   .tabs::before { transition: none; }
-  #main.leaving { transition: none; }
-  #main.entering { animation: none; }
   .brand.tap.tap .brand-rays, .brand.tap.tap .brand-logo { animation: none; }
   .chev { transition: none; }
-  /* Каркас остаётся, движение по нему — нет: он и без бега говорит,
-     что содержимое ещё едет. */
-  .skel-head, .skel-row { animation: none; background-image: none; }
 }
 
 @media (max-width: 640px) {
@@ -1854,6 +1815,10 @@ a.toc-pill { text-decoration: none; }
 [data-theme="dark"] .tabs.stuck { box-shadow: inset 0 0 0 2px #C9C4D1, 0 0 0 100vmax var(--plane); }
 
 /* Рамка миниатюры ночью не нужна: белая бумага сама себе край. */
+/* Число в пилюле оглавления: чёрный медальон на чёрной пилюле пропадал,
+   а под курсором проступал дырой. Ночью медальон — графит плашек. */
+[data-theme="dark"] .toc-n { background: var(--plat-plate); }
+
 [data-theme="dark"] .thumb { border-color: var(--paper); }
 
 [data-theme="dark"] .back { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21 12H4M11 5l-7 7 7 7' fill='none' stroke='%23EBE7F0' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }

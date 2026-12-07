@@ -1994,7 +1994,6 @@
      букву читалось бы как мигание. */
   function showSearch() {
     var main = document.getElementById("main");
-    main.classList.remove("leaving", "entering");
     main.innerHTML = "";
     if (QUERY) { viewSearch(main); metals(main); }
     else paint();
@@ -2083,39 +2082,6 @@
 
   /* ── смена экрана ────────────────────────────────────── */
 
-  /* Куда уходит старое содержимое и откуда приходит новое. Смысл в направлении:
-     открыли заметку — она приходит снизу, будто шагнули вглубь; вернулись
-     в список — он опускается сверху, тем же путём назад; сменили вкладку —
-     движение нейтральное, соседний экран не глубже и не выше. Величины
-     намеренно маленькие: это подсказка о направлении, а не переезд. */
-  var OUT_DY = { tab: "-4px", open: "-6px", back: "6px" };
-  var IN_DY = { tab: "8px", open: "12px", back: "-9px" };
-
-  var swapToken = 0;
-  var enterBound = false;
-
-  function bindEnter(main) {
-    if (enterBound) return;
-    enterBound = true;
-    /* Класс держится только на время движения: оставленный навсегда, он держал
-       бы отдельный слой отрисовки под весь экран. Чужое движение всплывает сюда
-       же изнутри, поэтому проверяем, что доиграло именно наше. */
-    main.addEventListener("animationend", function (e) {
-      if (e.target === main) main.classList.remove("entering");
-    });
-  }
-
-  /* Класс снимается и ставится заново в один заход: без этого повторная смена
-     на тот же экран не переиграла бы анимацию. Обращение к offsetWidth нужно
-     затем, чтобы браузер заметил снятие и счёл постановку новой анимацией. */
-  function enter(main, dy) {
-    bindEnter(main);
-    main.style.setProperty("--in-dy", dy);
-    main.classList.remove("entering");
-    void main.offsetWidth;
-    main.classList.add("entering");
-  }
-
   /* Текст заметок держим в памяти: второй раз к той же заметке — уже без сети. */
   var SRC = {};
 
@@ -2136,14 +2102,10 @@
     return VIEW === "math" ? SERII : (VIEW === "physics" ? PHYS_PLAN : "");
   }
 
-  /* Содержимое сначала уходит, и только потом подменяется. Метка нужна на
-     случай двух быстрых нажатий подряд: рисует только последнее.
-
-     Файл заметки запрашивается ДО того, как начнётся движение: пока он едет,
-     на экране остаётся прежнее содержимое, и переход играет уже с готовым
-     текстом. Иначе получалось обидно — красивый переход, а под ним пустая
-     панель, которая только потом наполняется. Ждём не дольше четверти секунды:
-     на медленной сети честнее показать каркас, чем держать старый экран. */
+  /* Файл заметки запрашивается ДО подмены экрана: пока он едет, на экране
+     остаётся прежнее содержимое, и новое появляется уже с готовым текстом.
+     Ждём не дольше четверти секунды: на медленной сети честнее показать
+     каркас, чем держать старый экран. */
   function swap(mode) {
     var path = pendingPath();
     /* Задачник ждёт так же, как заметка: его задачи — отдельный файл. */
@@ -2152,27 +2114,18 @@
       : (isTrail(location.hash)
         ? Promise.race([loadTrails().catch(function () {}), after(250)])
         : Promise.resolve());
-    ready.then(function () { runSwap(mode); });
+    ready.then(runSwap);
   }
 
   function after(ms) {
     return new Promise(function (ok) { setTimeout(ok, ms); });
   }
 
-  function runSwap(mode) {
-    var main = document.getElementById("main");
-    var mine = ++swapToken;
-    main.style.setProperty("--out-dy", OUT_DY[mode]);
-    main.classList.remove("entering");
-    main.classList.add("leaving");
-    setTimeout(function () {
-      if (mine !== swapToken) return;
-      /* Прыжок к началу делаем на погасшем экране: его не видно. */
-      window.scrollTo(0, 0);
-      main.classList.remove("leaving");
-      paint();
-      enter(main, IN_DY[mode]);
-    }, 80);
+  /* Экран меняется сразу, без ухода и прихода — как на кондуите кружка
+     (владелец, 2026-12-07): движение целого экрана делало сайт тяжелее. */
+  function runSwap() {
+    window.scrollTo(0, 0);
+    paint();
   }
 
   /* ── отрисовка и маршруты ────────────────────────────── */
