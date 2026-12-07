@@ -1789,6 +1789,16 @@
    "date": "2026-09-10"
   },
   {
+   "path": "tex/documents/waves.pdf",
+   "folder": "tex/documents",
+   "title": "waves",
+   "kind": "pdf",
+   "pages": 10,
+   "size": 259267,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/tex/documents/waves.png"
+  },
+  {
    "path": "tutoring/listki/games-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "games-razbor",
@@ -1939,6 +1949,15 @@
    "pdf": "tex/documents/oscillations.pdf",
    "num": "",
    "date": "2026-09-10"
+  },
+  {
+   "title": "Волны",
+   "tex": "waves.tex",
+   "group": "",
+   "pdf": "tex/documents/waves.pdf",
+   "num": "",
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/tex/documents/waves.png"
   },
   {
    "title": "Сломанная палочка",
