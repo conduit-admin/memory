@@ -1750,6 +1750,16 @@
    "thumb": "data/thumbs/tex/documents/elektromagnitnye-kolebaniya.png"
   },
   {
+   "path": "tex/documents/em-waves-problems.pdf",
+   "folder": "tex/documents",
+   "title": "em-waves-problems",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 221659,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
+  },
+  {
    "path": "tex/documents/integraly-kr.pdf",
    "folder": "tex/documents",
    "title": "integraly-kr",
@@ -1914,6 +1924,15 @@
    "num": "",
    "date": "2026-10-11",
    "thumb": "data/thumbs/tex/documents/elektromagnitnye-kolebaniya.png"
+  },
+  {
+   "title": "Электро\\-магнитные волны",
+   "tex": "em-waves-problems.tex",
+   "group": "",
+   "pdf": "tex/documents/em-waves-problems.pdf",
+   "num": "",
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
   },
   {
    "title": "Определённые интегралы",
