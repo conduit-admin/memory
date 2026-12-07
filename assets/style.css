@@ -7,8 +7,9 @@
    заголовки. Нарядное — золотые вставки разной формы.
    Описание — web/styles/bumaga.md в knowledge.
 
-   Тема одна, светлая: «только светлая» объявлено и браузеру, иначе Chrome
-   на Android с включённым тёмным режимом перекрашивает страницу сам. */
+   Темы две. Этот набор — дневной; ночной — в конце файла, под
+   :root[data-theme="dark"]. Дневной объявлен «только светлым», иначе
+   Chrome на Android с включённым тёмным режимом перекрашивает страницу сам. */
 
 :root {
   color-scheme: only light;
@@ -82,6 +83,21 @@
   --black: #141118;
   --frame: 2.5px solid var(--black);
   --frame-sm: 2px solid var(--black);
+  /* Чёрная заливка — полоса вкладок, медальоны, плитки значков. Отдельно
+     от --black: тот ночью становится чернилами и светлеет, а заливка
+     остаётся чёрной — золото знака стоит только на ней. */
+  --coal: var(--black);
+  /* То, что в стилях было литералом и ночью меняется: подложка под
+     текстом на муаре, бегущий свет каркаса, свет и тень платиновой
+     плашки, число на ней. */
+  --veil: rgba(255, 255, 255, 0.92);
+  --skel: rgba(255, 255, 255, 0.7);
+  --plat-glow: rgba(255, 255, 255, 0.95);
+  --plat-top: rgba(255, 255, 255, 0.7);
+  --plat-shadow: 0 2px 6px rgba(40, 46, 60, 0.12), 0 22px 44px -26px rgba(40, 46, 60, 0.5);
+  --plate-count: rgba(20, 17, 24, 0.62);
+  --paper: #FFFFFF;
+  --muar: url("muar.svg?v=0d7e740b");
 
 
   /* Краски разделов прежнего набора сведены к строгому: разделы различаются
@@ -180,7 +196,7 @@ html {
    одинаковыми, и едет вместе со страницей. */
 html {
   background-color: var(--plane);
-  background-image: url("muar.svg?v=0d7e740b");
+  background-image: var(--muar);
   background-size: 480px 360px;
   background-position: 50% 0;
 }
@@ -215,16 +231,21 @@ body {
 }
 
 /* Вместо надписи — знак владельца, 64 пункта: заметно крупнее поля поиска
-   рядом, знак здесь главный. Ссылка ведёт на главную, её же цель касания —
-   сам знак. Отклик на нажатие — тот же, что у кнопок. */
+   рядом, знак здесь главный. Это кнопка: нажатие вспыхивает лучами
+   и меняет тему, как на кондуите кружка. На главную ведёт вкладка
+   «Проекты» — полоса вкладок всегда на экране. */
 .brand {
+  appearance: none;
   display: block;
   flex: none;
   line-height: 0;
   margin: 0;
+  padding: 0;
+  border: 0;
   border-radius: 50%;
+  background: none;
   color: inherit;
-  text-decoration: none;
+  cursor: pointer;
 }
 
 /* Фокус с клавиатуры — тем же цветом текста, что у поля, и снаружи кольца. */
@@ -343,7 +364,7 @@ body {
   margin-bottom: 20px;
   border-radius: 999px;
   /* Полоса — чёрная, как круг знака: чёрного владелец просил больше. */
-  background: var(--black);
+  background: var(--coal);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
   overflow-x: auto;
   scrollbar-width: none;
@@ -457,12 +478,11 @@ body {
    светлое пятно в углу, — только холодная, и тень серая, а не тёплая. */
 .block-head.plat {
   background-color: var(--plat-plate);
-  box-shadow: 0 2px 6px rgba(40, 46, 60, 0.12), 0 22px 44px -26px rgba(40, 46, 60, 0.5),
-              inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  box-shadow: var(--plat-shadow), inset 0 1px 0 var(--plat-top);
 }
 
 .block-head.plat::after {
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.95), transparent 68%);
+  background: radial-gradient(circle, var(--plat-glow), transparent 68%);
 }
 
 /* Алмазная бирюза — высший металл (владелец, 2026-10-08: «можно ли
@@ -537,7 +557,7 @@ body {
 /* Число документов — справа на плашке, приглушённым чёрным. */
 .block-count {
   margin-left: auto;
-  color: rgba(20, 17, 24, 0.62);
+  color: var(--plate-count);
   font-size: 16px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
@@ -586,7 +606,7 @@ body {
   height: 25px;
   padding: 0 7px;
   border-radius: 999px;
-  background: var(--black);
+  background: var(--coal);
   /* золото знака на чёрном — то же правило, что у выбранной вкладки */
   color: var(--gold-logo);
   font-size: 13.5px;
@@ -777,7 +797,8 @@ body {
   padding: 3px;
   border: var(--frame-sm);
   border-radius: 9px;
-  background: var(--surface);
+  /* бумага под рисунком белая в обеих темах: рисунки чёрным по белому */
+  background: var(--paper);
   object-fit: contain;
 }
 
@@ -795,7 +816,7 @@ body {
   width: 46px;
   height: 46px;
   border-radius: 11px;
-  background: var(--black);
+  background: var(--coal);
   color: var(--gold-2);
 }
 
@@ -860,7 +881,7 @@ body {
   /* Все плитки ролей одинаковые — чёрные, значок светлым золотом, как знак:
      пёстрые плитки разных красок спорили бы со строгим набором. Цвет
      из набора ICONS в app.js здесь не используется. */
-  background: var(--black);
+  background: var(--coal);
   color: var(--gold-2);
 }
 
@@ -1075,7 +1096,7 @@ body {
    край цветом полоски, лёгкая подкраска внутри. --prog задан на карточке. */
 .mark.on {
   border-color: var(--prog, var(--violet));
-  background: color-mix(in oklch, var(--prog, var(--violet)) 14%, white);
+  background: color-mix(in oklch, var(--prog, var(--violet)) 14%, var(--surface));
   color: var(--black);
 }
 
@@ -1152,7 +1173,7 @@ body {
   background: var(--quiet);
   /* Светлая полоса едет по каркасу слева направо: каркас «дышит», пока
      содержимое в пути. Это не украшение, а знак загрузки. */
-  background-image: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.7) 50%, transparent 80%);
+  background-image: linear-gradient(100deg, transparent 20%, var(--skel) 50%, transparent 80%);
   background-size: 220% 100%;
   animation: sweep 1.25s linear infinite;
 }
@@ -1211,7 +1232,7 @@ body {
   border-radius: calc(var(--radius) - 2.5px) calc(var(--radius) - 2.5px) 0 0;
   background-color: var(--plat-plate);
   background-image: var(--plate-sheen);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  box-shadow: inset 0 1px 0 var(--plat-top);
   font-size: 29px;
   line-height: 1.15;
   color: var(--black);
@@ -1227,7 +1248,7 @@ body {
   width: 55%;
   padding-bottom: 55%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.95), transparent 68%);
+  background: radial-gradient(circle, var(--plat-glow), transparent 68%);
   pointer-events: none;
 }
 
@@ -1421,10 +1442,10 @@ body {
    как аватар. Выбранная пилюля — чёрная, и медальон числа в ней
    белеет: чёрный на чёрном пропал бы. Метки — те же пилюли мельче. */
 .toc-pill[aria-current="page"],
-.toc-pill[aria-pressed="true"] { background: var(--black); color: #FFFFFF; }
+.toc-pill[aria-pressed="true"] { background: var(--black); color: var(--surface); }
 
 .toc-pill[aria-current="page"] .toc-n,
-.toc-pill[aria-pressed="true"] .toc-n { background: #FFFFFF; color: var(--black); }
+.toc-pill[aria-pressed="true"] .toc-n { background: var(--surface); color: var(--black); }
 
 a.toc-pill { text-decoration: none; }
 .toc-pill.with-img { padding-left: 5px; gap: 9px; }
@@ -1460,7 +1481,7 @@ a.toc-pill { text-decoration: none; }
   margin: 0;
   padding: 9px 14px;
   border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--veil);
   color: var(--ink-muted);
   font-size: 15.5px;
 }
@@ -1693,3 +1714,81 @@ a.row.tap.tap, .group-head.tap.tap { animation: tapRow .4s ease-out; }
   /* плашка названия прижата к рамке и при узких полях */
   .note > h1 { margin: -18px -16px 16px; padding: 15px 16px 13px; font-size: 25px; }
 }
+
+/* ── тёмная тема ───────────────────────────────────────────
+
+   Зеркало дневной, как на кондуите кружка: лист тёмный, обводка и текст
+   молочные, золото и фиолетовый — те же по смыслу. Отличие от кондуита
+   одно, и оно нарочно: там страница чистая чёрная, здесь — чернильная,
+   на тон светлее чёрного, а лист ещё на тон светлее страницы. Кондуит —
+   таблица цифр, витрину читают подолгу: молочный текст по чистому чёрному
+   на длинной заметке режет, а чёрной полосе вкладок и чёрному кругу знака
+   на чернильной странице есть от чего отличаться.
+
+   Тему выбирает метка data-theme на <html>: её ставит скрипт в <head>
+   до отрисовки — сохранённый выбор, а без него настройка системы.
+   Меняет её нажатие на знак (enableThemeSwitch в app.js).
+
+   Что не зеркалится:
+   — бумага под рисунками (--paper) белая и ночью: обложки нарисованы
+     чёрным по белому;
+   — чёрная заливка (--coal) остаётся чёрной: золото знака стоит только
+     на ней, и ночью правило то же;
+   — рамки на тон тише текста: в полную силу они спорили бы с ним;
+   — шкала продвижения ночью начинается светлее: дневное начало #3F1680
+     на тёмном листе не видно совсем. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --plane: #0B0A0F;
+  --surface: #131118;
+  --ink: #EBE7F0;
+  --ink-2: #CDC8D6;
+  --ink-muted: #9A95A3;
+  --ink-inv: #131118;
+  --border: #2A2830;
+  --border-strong: #55525D;
+  --wash: rgba(255, 255, 255, 0.045);
+  --quiet: rgba(255, 255, 255, 0.07);
+  --quiet-on: rgba(255, 255, 255, 0.14);
+
+  --violet: #A98BEA;
+  --violet-start: #8B62E0;
+  --violet-full: #F0B3C8;
+  --soft: #221F29;
+  --line: #4A4752;
+  --gold: #D9B45A;
+
+  --plat: #2A2931;
+  --plat-plate: #2A2E35;
+  --plate-sheen: linear-gradient(142deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0) 46%);
+  /* светлой кромки у ночной плашки нет: на тёмном она читается обводкой */
+  --plate-edge: transparent;
+  --plat-glow: rgba(255, 255, 255, 0.22);
+  --plat-top: transparent;
+  --plat-shadow: 0 0 0 transparent;
+  --plate-count: #A9A6AF;
+
+  --black: #EBE7F0;
+  --frame: 2.5px solid #C9C4D1;
+  --frame-sm: 2px solid #C9C4D1;
+  --coal: #000000;
+  --veil: rgba(19, 17, 24, 0.92);
+  --skel: rgba(255, 255, 255, 0.08);
+  --muar: url("muar-dark.svg?v=fdf2f16c");
+
+  --s8: #9A95A3;
+}
+
+/* Полоса вкладок ночью — чёрная в той же рамке, что листы: без неё
+   чёрное на чернильном держалось бы одним оттенком. */
+[data-theme="dark"] .tabs { box-shadow: inset 0 0 0 2px #C9C4D1; }
+
+/* Рамка миниатюры ночью не нужна: белая бумага сама себе край. */
+[data-theme="dark"] .thumb { border-color: var(--paper); }
+
+/* Смена темы кругом из знака: кадры «до» и «после» лежат друг на друге
+   без собственного растворения, круг вырезает скрипт. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-group(theme-origin) { animation: none; }
+::view-transition-old(theme-origin), ::view-transition-new(theme-origin) { display: none; }

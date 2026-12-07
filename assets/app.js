@@ -2247,7 +2247,7 @@
     document.addEventListener("pointerdown", function (e) {
       var node = e.target.closest &&
         e.target.closest(".tab, .chip, a.card, a.back, a.ext, a.row, .group-head, .toc-pill, " +
-                         "a.brand, button.copy, a.dl, a.role-main, a.file-pill");
+                         ".brand, button.copy, a.dl, a.role-main, a.file-pill");
       if (!node) return;
       /* Карточка роли — не ссылка целиком: в ней ссылка и кнопка. Нажатие
          на ссылку отзывается всей карточкой, как у обычной карточки. */
@@ -2256,6 +2256,114 @@
       void node.offsetWidth;
       node.classList.add("tap");
     }, { passive: true });
+  }
+
+  /* Смена темы — нажатием на знак. Тему до отрисовки уже поставил скрипт
+     в <head> — меткой data-theme на <html>; здесь её только меняют. Нажатие
+     запоминает выбор, и дальше он важнее системы; пока выбора нет, тема идёт
+     за системой и на лету. Устройство то же, что на кондуите кружка.
+
+     Ключ общий для сайтов владельца, а не свой у витрины: все они живут
+     на одном адресе conduit-admin.github.io, localStorage у них общий,
+     и ночь, включённая на одном, включена на всех. Тот же ключ читает
+     скрипт в <head>. */
+  var THEME_KEY = "conduit-admin:theme";
+
+  function enableThemeSwitch() {
+    var btn = document.querySelector(".brand");
+    if (!btn) return;
+    var root = document.documentElement;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    var media = window.matchMedia("(prefers-color-scheme: dark)");
+
+    function saved() {
+      try { return localStorage.getItem(THEME_KEY); } catch (e) { return null; }
+    }
+
+    function show(theme) {
+      root.setAttribute("data-theme", theme);
+      if (meta) meta.content = theme === "dark" ? "#0B0A0F" : "#FFFFFF";
+      btn.setAttribute("aria-pressed", String(theme === "dark"));
+    }
+
+    show(root.getAttribute("data-theme") === "dark" ? "dark" : "light");
+
+    function reduced() {
+      return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    }
+
+    /* Новая тема раскрывается кругом из центра знака: браузер снимает кадр
+       «до», ставит тему, и новый кадр открывается окружностью, пока не
+       накроет экран. Где такого перехода нет или движение выключено
+       в системе, тема меняется сразу.
+
+       Центр и радиус считаются в координатах кадра, а не окна: на телефоне
+       кадр больше окна — захватывает место под строкой адреса. Поэтому знак
+       на время перехода снимается отдельным слоем: его место в кадре —
+       точный центр круга, размер кадра даёт радиус. */
+    var CIRCLE_MS = 550;
+
+    function switchTo(theme) {
+      if (!document.startViewTransition || reduced()) { show(theme); return; }
+      btn.style.viewTransitionName = "theme-origin";
+      var vt = document.startViewTransition(function () { show(theme); });
+      vt.ready.then(function () {
+        var c = circleFrom();
+        var at = "px at " + c.x + "px " + c.y + "px)";
+        root.animate(
+          { clipPath: ["circle(0" + at, "circle(" + c.r + at] },
+          { duration: CIRCLE_MS, easing: "cubic-bezier(.4, 0, .2, 1)",
+            pseudoElement: "::view-transition-new(root)" });
+      }).catch(function () { /* переход прерван — тема уже стоит */ });
+      vt.finished.then(unname, unname);
+    }
+
+    function unname() { btn.style.viewTransitionName = ""; }
+
+    function circleFrom() {
+      var mark = getComputedStyle(root, "::view-transition-group(theme-origin)");
+      var frame = getComputedStyle(root, "::view-transition-group(root)");
+      var m = /matrix\(([^)]+)\)/.exec(mark.transform);
+      var w = parseFloat(mark.width), h = parseFloat(mark.height);
+      var W = parseFloat(frame.width), H = parseFloat(frame.height);
+      var x, y;
+      if (m && w && h) {
+        var p = m[1].split(",");
+        x = parseFloat(p[4]) + w / 2;
+        y = parseFloat(p[5]) + h / 2;
+      } else {
+        var b = btn.getBoundingClientRect();
+        x = b.left + b.width / 2;
+        y = b.top + b.height / 2;
+      }
+      if (!W || !H) {
+        W = window.innerWidth;
+        H = Math.max(window.innerHeight, screen.height || 0);
+      }
+      var r = Math.hypot(Math.max(x, W - x), Math.max(y, H - y));
+      return { x: x, y: y, r: Math.ceil(r) + 2 };
+    }
+
+    btn.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+      switchTo(next);
+    });
+
+    var follow = function (e) {
+      var s = saved();
+      if (s !== "light" && s !== "dark") show(e.matches ? "dark" : "light");
+    };
+    if (media.addEventListener) media.addEventListener("change", follow);
+    else if (media.addListener) media.addListener(follow);
+  }
+
+  /* Знак в шапке есть сразу, данных он не ждёт: тема должна переключаться
+     и тогда, когда индекс ещё едет или не приехал вовсе. */
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", enableThemeSwitch);
+  } else {
+    enableThemeSwitch();
   }
 
   /* ── запуск ──────────────────────────────────────────── */

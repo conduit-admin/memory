@@ -4,10 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<!-- Тема одна — «Бумага» (2026-10-08). «only light» — чтобы Chrome на Android
-     с включённым тёмным режимом не перекрашивал страницу сам. -->
-<meta name="color-scheme" content="only light">
+<!-- Темы две, дневная и ночная. Тему ставит скрипт ниже, до отрисовки, иначе
+     ночью страница мигнула бы белым: выбор, сохранённый нажатием на знак,
+     а без него настройка системы. Ключ общий для сайтов владельца: они живут
+     на одном адресе conduit-admin.github.io, и ночь, включённая на одном,
+     включена на всех. Тот же ключ — в app.js. -->
+<meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("conduit-admin:theme"); } catch (e) {}
+  if (t !== "light" && t !== "dark") {
+    t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  document.documentElement.setAttribute("data-theme", t);
+  if (t === "dark") document.querySelector('meta[name="theme-color"]').content = "#0B0A0F";
+})();
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <title>Лучезарность</title>
 <!-- Значок вкладки — знак владельца, векторный, прямо в разметке: тот же
@@ -17,7 +31,7 @@
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Лучезарность">
 <link rel="preload" href="assets/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=202612071439">
+<link rel="stylesheet" href="assets/style.css?v=202612071444">
 
 <!-- Единственное, что тянется со стороны: разбор markdown и вёрстка формул.
      Писать это руками — недели работы и свои же ошибки. Версии закреплены;
@@ -27,16 +41,17 @@
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 
-<meta name="build" content="202612071439">
+<meta name="build" content="202612071444">
 </head>
 <body>
 <div class="wrap">
   <header class="topbar">
     <!-- Знак владельца вместо надписи (2026-10-07). Эталон — manim/channel/logo.svg
          в knowledge, перенесён как есть. Встроен в разметку, а не файлом: приходит
-         вместе со страницей и не мигает пустым местом. Имя для читалки экрана —
-         у ссылки, сам рисунок ей не читается. -->
-    <a class="brand" href="#/" aria-label="Лучезарность">
+         вместе со страницей и не мигает пустым местом. Знак — кнопка темы:
+         нажатие меняет день на ночь и обратно; имя для читалки экрана —
+         у кнопки, сам рисунок ей не читается. -->
+    <button class="brand" type="button" aria-label="Лучезарность: тёмная тема" aria-pressed="false">
       <svg class="brand-logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
         <circle cx="50" cy="50" r="50" fill="#000"/>
         <g class="brand-rays" stroke="#FDD17A" stroke-width="2.6">
@@ -55,7 +70,7 @@
         <polygon points="50.0,50.0 33.0,73.1 27.0,89.8 38.5,76.3" fill="#fff"/>
         <circle cx="50" cy="50" r="4.5" fill="#fff"/>
       </svg>
-    </a>
+    </button>
     <!-- Поиск по названиям — над вкладками, потому что ищет по всем сразу.
          Форма, а не голое поле: читалка экрана объявляет её как поиск,
          а Enter открывает первое найденное вместо перезагрузки. -->
@@ -86,6 +101,6 @@
     </div>
   </main>
 </div>
-<script defer src="assets/app.js?v=202612071439"></script>
+<script defer src="assets/app.js?v=202612071444"></script>
 </body>
 </html>
