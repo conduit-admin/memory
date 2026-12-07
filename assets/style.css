@@ -1803,7 +1803,8 @@ a.row.tap.tap, .group-head.tap.tap { animation: tapRow .4s ease-out; }
 [data-theme="dark"] .thumb { border-color: var(--paper); }
 
 /* Смена темы кругом из знака: кадры «до» и «после» лежат друг на друге
-   без собственного растворения, круг вырезает скрипт. */
+   без собственного растворения, круг вырезает скрипт. Знак на время
+   перехода снят отдельным слоем — по нему скрипт находит центр круга, —
+   и этот слой трогать нельзя: спрячешь его кадры, и знак на полсекунды
+   исчезнет со страницы. */
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
-::view-transition-group(theme-origin) { animation: none; }
-::view-transition-old(theme-origin), ::view-transition-new(theme-origin) { display: none; }

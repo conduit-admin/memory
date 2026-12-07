@@ -1595,9 +1595,8 @@
    "title": "municipal-ml",
    "kind": "pdf",
    "pages": 17,
-   "size": 481084,
-   "date": "2026-12-07",
-   "thumb": "data/thumbs/ml/listki/teoriya/municipal-ml.png"
+   "size": 467077,
+   "date": "2026-12-07"
   },
   {
    "path": "ml/listki/teoriya/probability-shpargalka.pdf",
@@ -2231,6 +2230,15 @@
    "thumb": "data/thumbs/ml/listki/teoriya/massivy-shpargalka.png"
   },
   {
+   "title": "Математика перед МЭ",
+   "tex": "math-review-cheatsheet.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/math-review-cheatsheet.pdf",
+   "num": "",
+   "date": "2026-12-07",
+   "vid": "Шпаргалка"
+  },
+  {
    "title": "Матрицы как преобразования",
    "tex": "matricy.tex",
    "group": "ml/listki/teoriya",
@@ -2397,8 +2405,7 @@
    "pdf": "ml/listki/teoriya/municipal-ml.pdf",
    "num": "",
    "date": "2026-12-07",
-   "vid": "Урок",
-   "thumb": "data/thumbs/ml/listki/teoriya/municipal-ml.png"
+   "vid": "Урок"
   },
   {
    "title": "Вероятность в задачах ML",
