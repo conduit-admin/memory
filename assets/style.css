@@ -93,6 +93,14 @@
   --veil: rgba(255, 255, 255, 0.92);
   --skel: rgba(255, 255, 255, 0.7);
   --plat-glow: rgba(255, 255, 255, 0.95);
+  /* Объём платиновой плашки — брусок, а не парящая карточка: лицо светлее
+     сверху и темнее книзу, по верхней грани тонкий свет, по нижней —
+     тень, и под лицом твёрдый торец в три пункта. Размытого нет ничего:
+     на плоской странице в чёткой рамке мягкая тень читалась грязью. */
+  --plat-face: linear-gradient(180deg, #D6DAE1, #B3B9C4);
+  --plat-light: rgba(255, 255, 255, 0.9);
+  --plat-shade: rgba(40, 46, 60, 0.28);
+  --plat-side: #8B92A0;
   --plate-count: rgba(20, 17, 24, 0.62);
   --paper: #FFFFFF;
   --page-rays: url("luchi.svg?v=dac848dc");
@@ -509,13 +517,20 @@ body {
 /* Чистый металл (владелец, 2026-12-07): без светлой кромки и без тени,
    радиус как у листов под ней. Кромка и размытая тень спорили с плоской
    страницей, где всё остальное — в чёткой рамке; радиус 10 рядом
-   с листами в 14 читался чужим. Остались заливка, косой блик и пятно
-   света в углу — металл держат они. */
+   с листами в 14 читался чужим.
+
+   Объём (тот же день: без него плашка стала плоской) — свой, не прежний:
+   брусок с торцом, см. --plat-face и соседние переменные. Торец — тень
+   без размытия, поэтому отступ под плашкой на его три пункта больше. */
 .block-head.plat {
-  border-color: transparent;
+  border: 0;
+  padding: 12px 17px;
+  margin-bottom: 15px;
   border-radius: var(--radius);
   background-color: var(--plat-plate);
-  box-shadow: none;
+  background-image: var(--plate-sheen), var(--plat-face);
+  box-shadow: inset 0 1px 0 var(--plat-light), inset 0 -1px 0 var(--plat-shade),
+              0 3px 0 var(--plat-side);
 }
 
 .block-head.plat::after {
@@ -1268,7 +1283,8 @@ body {
   border-bottom: var(--frame-sm);
   border-radius: calc(var(--radius) - 2.5px) calc(var(--radius) - 2.5px) 0 0;
   background-color: var(--plat-plate);
-  background-image: var(--plate-sheen);
+  background-image: var(--plate-sheen), var(--plat-face);
+  box-shadow: inset 0 1px 0 var(--plat-light);
   font-size: 29px;
   line-height: 1.15;
   color: var(--black);
@@ -1812,6 +1828,13 @@ a.toc-pill { text-decoration: none; }
   --plat-plate: #2A2E35;
   --plate-sheen: linear-gradient(142deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0) 46%);
   --plat-glow: rgba(255, 255, 255, 0.22);
+  /* ночной брусок: свет только по верхней грани и слабый — кругом он
+     читался бы обводкой; торец темнее лица, но не чёрный, иначе на чёрной
+     странице его нет */
+  --plat-face: linear-gradient(180deg, #3D424C, #24272D);
+  --plat-light: rgba(255, 255, 255, 0.28);
+  --plat-shade: rgba(0, 0, 0, 0.55);
+  --plat-side: #1D2025;
   --plate-count: #A9A6AF;
 
   --black: #EBE7F0;
