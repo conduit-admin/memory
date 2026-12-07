@@ -2402,12 +2402,26 @@
     else if (media.addListener) media.addListener(follow);
   }
 
+  /* Полоса вкладок прилипла к верху окна — ей ставится класс stuck, и она
+     закрывает то, что под неё заезжает (стили, .tabs.stuck). */
+  function watchStuck() {
+    var tabs = document.getElementById("tabs");
+    if (!tabs) return;
+    var check = function () {
+      tabs.classList.toggle("stuck", window.scrollY > 0 && tabs.getBoundingClientRect().top <= 0.5);
+    };
+    window.addEventListener("scroll", check, { passive: true });
+    window.addEventListener("resize", check);
+    check();
+  }
+
   /* Знак в шапке есть сразу, данных он не ждёт: тема должна переключаться
      и тогда, когда индекс ещё едет или не приехал вовсе. */
+  function early() { enableThemeSwitch(); watchStuck(); }
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", enableThemeSwitch);
+    document.addEventListener("DOMContentLoaded", early);
   } else {
-    enableThemeSwitch();
+    early();
   }
 
   /* ── запуск ──────────────────────────────────────────── */
