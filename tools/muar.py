@@ -1,5 +1,4 @@
-"""Собирает assets/muar.svg и assets/muar-dark.svg: фон витрины — муар
-орденской ленты, дневная и ночная плитки.
+"""Собирает assets/muar.svg: фон витрины — муар орденской ленты.
 
 Запуск: python tools/muar.py. Без сторонних библиотек.
 
@@ -19,18 +18,12 @@
 import math
 import pathlib
 
-ASSETS = pathlib.Path(__file__).resolve().parent.parent / "assets"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "muar.svg"
 
 W, H = 480, 360       # плитка
 STEP = 7.2            # шаг между линиями; 360 / 7.2 = 50 линий на плитку
 DX = 4                # шаг по x при построении линии
-# Плитки две, по темам: файл, фон, цвет линий. Днём — платина --plat
-# по белому; ночью — тот же контраст линий с фоном, около 1,4,
-# на чернильной странице (--plane и --plat ночного набора style.css).
-THEMES = [
-    ("muar.svg", "#fff", "#D5D8DE"),
-    ("muar-dark.svg", "#0B0A0F", "#2A2931"),
-]
+COLOR = "#D5D8DE"     # платина, как --plat
 WIDTH = 1
 
 
@@ -63,19 +56,15 @@ for n in range(n0, n1 + 1):
     d = "M" + " ".join("%g %.1f" % (x, y) for x, y in pts)
     paths.append('<path d="%s"/>' % d)
 
-TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d">
+svg = """<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d">
   <!-- Муар орденской ленты: линии уровня y + p(x, y) с шагом %g.
        Собран скриптом tools/muar.py, руками не править. -->
-  <rect width="%d" height="%d" fill="%s"/>
+  <rect width="%d" height="%d" fill="#fff"/>
   <g fill="none" stroke="%s" stroke-width="%g">
 %s
   </g>
 </svg>
-"""
+""" % (W, H, W, H, STEP, W, H, COLOR, WIDTH, "\n".join("    " + s for s in paths))
 
-for name, paper, color in THEMES:
-    svg = TEMPLATE % (W, H, W, H, STEP, W, H, paper, color, WIDTH,
-                      "\n".join("    " + s for s in paths))
-    out = ASSETS / name
-    out.write_text(svg, encoding="utf-8", newline="\n")
-    print(out, len(paths), "линий,", len(svg), "байт")
+OUT.write_text(svg, encoding="utf-8", newline="\n")
+print(OUT, len(paths), "линий,", len(svg), "байт")

@@ -19,7 +19,7 @@
     t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
   }
   document.documentElement.setAttribute("data-theme", t);
-  if (t === "dark") document.querySelector('meta[name="theme-color"]').content = "#0B0A0F";
+  if (t === "dark") document.querySelector('meta[name="theme-color"]').content = "#000000";
 })();
 </script>
 <link rel="manifest" href="manifest.webmanifest">
@@ -31,7 +31,7 @@
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Лучезарность">
 <link rel="preload" href="assets/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=202612071445">
+<link rel="stylesheet" href="assets/style.css?v=202612071450">
 
 <!-- Единственное, что тянется со стороны: разбор markdown и вёрстка формул.
      Писать это руками — недели работы и свои же ошибки. Версии закреплены;
@@ -41,7 +41,7 @@
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 
-<meta name="build" content="202612071445">
+<meta name="build" content="202612071450">
 </head>
 <body>
 <div class="wrap">
@@ -51,6 +51,8 @@
          вместе со страницей и не мигает пустым местом. Знак — кнопка темы:
          нажатие меняет день на ночь и обратно; имя для читалки экрана —
          у кнопки, сам рисунок ей не читается. -->
+    <span class="brand-wrap">
+    <span class="page-rays" aria-hidden="true"></span>
     <button class="brand" type="button" aria-label="Лучезарность: тёмная тема" aria-pressed="false">
       <svg class="brand-logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
         <circle cx="50" cy="50" r="50" fill="#000"/>
@@ -71,6 +73,7 @@
         <circle cx="50" cy="50" r="4.5" fill="#fff"/>
       </svg>
     </button>
+    </span>
     <!-- Поиск по названиям — над вкладками, потому что ищет по всем сразу.
          Форма, а не голое поле: читалка экрана объявляет её как поиск,
          а Enter открывает первое найденное вместо перезагрузки. -->
@@ -101,6 +104,6 @@
     </div>
   </main>
 </div>
-<script defer src="assets/app.js?v=202612071445"></script>
+<script defer src="assets/app.js?v=202612071450"></script>
 </body>
 </html>

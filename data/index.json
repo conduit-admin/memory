@@ -1580,6 +1580,26 @@
    "thumb": "data/thumbs/ml/listki/teoriya/modeli-5-k-srednih.png"
   },
   {
+   "path": "ml/listki/teoriya/municipal-dp.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "municipal-dp",
+   "kind": "pdf",
+   "pages": 19,
+   "size": 385000,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/ml/listki/teoriya/municipal-dp.png"
+  },
+  {
+   "path": "ml/listki/teoriya/municipal-ml.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "municipal-ml",
+   "kind": "pdf",
+   "pages": 17,
+   "size": 481084,
+   "date": "2026-12-07",
+   "thumb": "data/thumbs/ml/listki/teoriya/municipal-ml.png"
+  },
+  {
    "path": "ml/listki/teoriya/probability-shpargalka.pdf",
    "folder": "ml/listki/teoriya",
    "title": "probability-shpargalka",
@@ -2359,6 +2379,26 @@
    "date": "2026-10-26",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/teoriya/modeli-5-k-srednih-shpargalka.png"
+  },
+  {
+   "title": "Динамика",
+   "tex": "municipal-dp.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/municipal-dp.pdf",
+   "num": "",
+   "date": "2026-12-07",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/teoriya/municipal-dp.png"
+  },
+  {
+   "title": "ML к муниципу",
+   "tex": "municipal-ml.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/municipal-ml.pdf",
+   "num": "",
+   "date": "2026-12-07",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/teoriya/municipal-ml.png"
   },
   {
    "title": "Вероятность в задачах ML",

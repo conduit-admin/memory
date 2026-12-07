@@ -2282,7 +2282,7 @@
 
     function show(theme) {
       root.setAttribute("data-theme", theme);
-      if (meta) meta.content = theme === "dark" ? "#0B0A0F" : "#FFFFFF";
+      if (meta) meta.content = theme === "dark" ? "#000000" : "#FFFFFF";
       btn.setAttribute("aria-pressed", String(theme === "dark"));
     }
 
