@@ -199,7 +199,23 @@
     "data": "2026-10-08"
    },
    "links": [
-    "numpy-iznutri"
+    "numpy-iznutri",
+    "pandas-idioms"
+   ]
+  },
+  {
+   "path": "ml/notes/pandas-idioms.md",
+   "folder": "ml/notes",
+   "title": "pandas сверх основ",
+   "fm": {
+    "type": "konspekt",
+    "tema": "pandas сверх основ — пропуски, строки, группы, окна, соединения",
+    "istochnik": "задачи на pandas курса ВсОШ по ИИ, ml6–ml15; урок и шпаргалка «Таблицы в pandas»",
+    "data": "2026-12-08"
+   },
+   "links": [
+    "numpy-iznutri",
+    "pandas-csv"
    ]
   },
   {
