@@ -46,6 +46,10 @@ kratko: что задано по курсу ВсОШ по ИИ, по дням, �
 | вт 8.12 | ml32 | Лучший вопрос | ML | `modeli-2-derevya` |
 | вт 8.12 | ml36 | Веса объектов | ML | `modeli-3-regressiya`, `modeli-4-klassifikatory` |
 | вт 8.12 | ml40 | Шаг k-средних | ML | `modeli-5-k-srednih` |
+| вт 8.12, вечер | ml37 | Логистическая регрессия | ML | `modeli-4-klassifikatory` |
+| вт 8.12, вечер | ml14 | Кружки | ML | `tablicy`, `tablicy-shpargalka` |
+| вт 8.12, вечер | mat9 | Поворот эмбеддингов | Математика | `matricy` |
+| вт 8.12, вечер | prog10 | Конвейер на k ускорителях | Программы | `prog-shpargalka` |
 
 ## Интенсив к МЭ, 30.11–8.12.2026
 
