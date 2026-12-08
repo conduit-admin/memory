@@ -57,6 +57,15 @@
    "links": []
   },
   {
+   "path": "math/stereo-vectors.md",
+   "folder": "math",
+   "title": "Векторы в стереометрии",
+   "fm": {
+    "title": "Векторы в стереометрии — пять задач"
+   },
+   "links": []
+  },
+  {
    "path": "math/zachet.md",
    "folder": "math",
    "title": "Зачёт 26 сентября",
