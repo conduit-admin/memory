@@ -1925,6 +1925,26 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
+   "path": "tutoring/listki/technique-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "technique-razbor",
+   "kind": "pdf",
+   "pages": 10,
+   "size": 221714,
+   "date": "2026-12-09",
+   "thumb": "data/thumbs/tutoring/listki/technique-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/technique.pdf",
+   "folder": "tutoring/listki",
+   "title": "technique",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 201854,
+   "date": "2026-12-09",
+   "thumb": "data/thumbs/tutoring/listki/technique.png"
+  },
+  {
    "path": "tutoring/listki/trial-olympiad-9-11-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "trial-olympiad-9-11-razbor",
@@ -2159,6 +2179,24 @@
    "num": "",
    "date": "2026-11-25",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
+  },
+  {
+   "title": "Техника счёта",
+   "tex": "technique.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/technique.pdf",
+   "num": "",
+   "date": "2026-12-09",
+   "thumb": "data/thumbs/tutoring/listki/technique.png"
+  },
+  {
+   "title": "Техника счёта",
+   "tex": "technique-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/technique-razbor.pdf",
+   "num": "",
+   "date": "2026-12-09",
+   "thumb": "data/thumbs/tutoring/listki/technique-razbor.png"
   },
   {
    "title": "Олимпиадная математика",
