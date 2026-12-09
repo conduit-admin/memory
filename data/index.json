@@ -159,6 +159,17 @@
    ]
   },
   {
+   "path": "ml/municipal-2026.md",
+   "folder": "ml",
+   "title": "ВсОШ по ИИ: муниципальный этап, 9 декабря 2026",
+   "fm": {
+    "type": "note",
+    "kratko": "ВсОШ по ИИ, муниципальный этап 9.12.2026 — условия по памяти и мои ответы",
+    "data": "2026-12-09"
+   },
+   "links": []
+  },
+  {
    "path": "ml/notes/jupyter.md",
    "folder": "ml/notes",
    "title": "Jupyter",
