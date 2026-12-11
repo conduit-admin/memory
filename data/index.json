@@ -86,6 +86,13 @@
    "links": []
   },
   {
+   "path": "ml/kontest/models/usloviya.md",
+   "folder": "ml/kontest/models",
+   "title": "Задачник «Модели»",
+   "fm": {},
+   "links": []
+  },
+  {
    "path": "ml/kontest/README.md",
    "folder": "ml/kontest",
    "title": "Контест: проверка задач по ИИ",
@@ -2621,5 +2628,32 @@
    "thumb": "data/thumbs/ml/listki/teoriya/tablicy-shpargalka.png"
   }
  ],
- "treyly": []
+ "treyly": [
+  {
+   "id": "math",
+   "title": "Математика",
+   "path": "ml/kontest/math/usloviya.md",
+   "date": "2026-12-12",
+   "n": 5,
+   "metki": [
+    "линейные модели",
+    "метрики",
+    "вероятность",
+    "комбинаторика",
+    "кластеризация"
+   ]
+  },
+  {
+   "id": "models",
+   "title": "Модели",
+   "path": "ml/kontest/models/usloviya.md",
+   "date": "2026-12-12",
+   "n": 2,
+   "metki": [
+    "регрессия",
+    "MAPE",
+    "классификация"
+   ]
+  }
+ ]
 }
