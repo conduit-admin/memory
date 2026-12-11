@@ -79,6 +79,13 @@
    "links": []
   },
   {
+   "path": "ml/kontest/math/usloviya.md",
+   "folder": "ml/kontest/math",
+   "title": "Задачник «Математика»",
+   "fm": {},
+   "links": []
+  },
+  {
    "path": "ml/kontest/README.md",
    "folder": "ml/kontest",
    "title": "Контест: проверка задач по ИИ",
@@ -1889,6 +1896,26 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
+   "path": "tutoring/listki/tangents-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "tangents-razbor",
+   "kind": "pdf",
+   "pages": 8,
+   "size": 176110,
+   "date": "2026-12-11",
+   "thumb": "data/thumbs/tutoring/listki/tangents-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/tangents.pdf",
+   "folder": "tutoring/listki",
+   "title": "tangents",
+   "kind": "pdf",
+   "pages": 4,
+   "size": 138224,
+   "date": "2026-12-11",
+   "thumb": "data/thumbs/tutoring/listki/tangents.png"
+  },
+  {
    "path": "tutoring/listki/technique-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "technique-razbor",
@@ -2143,6 +2170,24 @@
    "num": "",
    "date": "2026-11-25",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
+  },
+  {
+   "title": "Касательные",
+   "tex": "tangents.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/tangents.pdf",
+   "num": "",
+   "date": "2026-12-11",
+   "thumb": "data/thumbs/tutoring/listki/tangents.png"
+  },
+  {
+   "title": "Касательные",
+   "tex": "tangents-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/tangents-razbor.pdf",
+   "num": "",
+   "date": "2026-12-11",
+   "thumb": "data/thumbs/tutoring/listki/tangents-razbor.png"
   },
   {
    "title": "Техника счёта",

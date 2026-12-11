@@ -149,6 +149,8 @@ REPETITORSTVO = frozenset((
     "tutoring/listki/gcd-razbor.pdf",
     "tutoring/listki/technique.pdf",
     "tutoring/listki/technique-razbor.pdf",
+    "tutoring/listki/tangents.pdf",
+    "tutoring/listki/tangents-razbor.pdf",
 ))
 
 # Служебное и черновое наружу не идёт вовсе — этого нет и в белом списке,
