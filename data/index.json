@@ -79,37 +79,9 @@
    "links": []
   },
   {
-   "path": "ml/kontest/mat/usloviya.md",
-   "folder": "ml/kontest/mat",
-   "title": "Задачник «Математика»",
-   "fm": {},
-   "links": []
-  },
-  {
-   "path": "ml/kontest/ml/usloviya.md",
-   "folder": "ml/kontest/ml",
-   "title": "Задачник «ML»",
-   "fm": {},
-   "links": []
-  },
-  {
-   "path": "ml/kontest/prog/usloviya.md",
-   "folder": "ml/kontest/prog",
-   "title": "Задачник «Программы»",
-   "fm": {},
-   "links": []
-  },
-  {
    "path": "ml/kontest/README.md",
    "folder": "ml/kontest",
    "title": "Контест: проверка задач по ИИ",
-   "fm": {},
-   "links": []
-  },
-  {
-   "path": "ml/kontest/tour/usloviya.md",
-   "folder": "ml/kontest/tour",
-   "title": "Задачник «Туры»",
    "fm": {},
    "links": []
   },
@@ -128,13 +100,6 @@
     "numpy-pandas",
     "pandas-csv"
    ]
-  },
-  {
-   "path": "ml/listki/intensive/README.md",
-   "folder": "ml/listki/intensive",
-   "title": "Интенсив к МЭ",
-   "fm": {},
-   "links": []
   },
   {
    "path": "ml/listki/municipal/README.md",
@@ -243,8 +208,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "проверка kontest.py",
-    "vsego": 92,
-    "resheno": 30
+    "vsego": 0,
+    "resheno": 0
    },
    "links": []
   },
@@ -300,7 +265,6 @@
     "kratko": "что задано по курсу ВсОШ по ИИ, по дням, свежие сверху"
    },
    "links": [
-    "me-prep-plan",
     "resheno"
    ]
   },
@@ -2612,66 +2576,5 @@
    "thumb": "data/thumbs/ml/listki/teoriya/tablicy-shpargalka.png"
   }
  ],
- "treyly": [
-  {
-   "id": "mat",
-   "title": "Математика",
-   "path": "ml/kontest/mat/usloviya.md",
-   "date": "2026-12-05",
-   "n": 17,
-   "metki": [
-    "матрицы",
-    "пример",
-    "функции потерь",
-    "метрики",
-    "линейные модели"
-   ],
-   "thumb": "data/thumbs/treyly/mat.svg"
-  },
-  {
-   "id": "ml",
-   "title": "ML",
-   "path": "ml/kontest/ml/usloviya.md",
-   "date": "2026-12-03",
-   "n": 45,
-   "metki": [
-    "pandas",
-    "чистка",
-    "группы",
-    "numpy",
-    "функция",
-    "без циклов",
-    "модели",
-    "соседи",
-    "деревья",
-    "линейные",
-    "кластеры",
-    "прогноз"
-   ],
-   "thumb": "data/thumbs/treyly/ml.svg"
-  },
-  {
-   "id": "prog",
-   "title": "Программы",
-   "path": "ml/kontest/prog/usloviya.md",
-   "date": "2026-11-29",
-   "n": 12,
-   "metki": [
-    "ряд"
-   ],
-   "thumb": "data/thumbs/treyly/prog.svg"
-  },
-  {
-   "id": "tour",
-   "title": "Туры",
-   "path": "ml/kontest/tour/usloviya.md",
-   "date": "2026-12-03",
-   "n": 18,
-   "metki": [
-    "тур 1",
-    "тур 2",
-    "тур 3"
-   ]
-  }
- ]
+ "treyly": []
 }
