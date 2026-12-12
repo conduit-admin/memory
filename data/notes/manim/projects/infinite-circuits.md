@@ -1,7 +1,7 @@
 ---
 type: proekt
 vid: animatsiya
-fail:
+fail: infinite_circuits.py
 stadiya: не начат
 video:
 data:
