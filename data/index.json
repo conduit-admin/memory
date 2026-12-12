@@ -1502,6 +1502,16 @@
    "thumb": "data/thumbs/ml/listki/teoriya/metrics-shpargalka.png"
   },
   {
+   "path": "ml/listki/teoriya/ml-01-intro.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "ml-01-intro",
+   "kind": "pdf",
+   "pages": 16,
+   "size": 437314,
+   "date": "2026-12-12",
+   "thumb": "data/thumbs/ml/listki/teoriya/ml-01-intro.png"
+  },
+  {
    "path": "ml/listki/teoriya/model-task-cheatsheet.pdf",
    "folder": "ml/listki/teoriya",
    "title": "model-task-cheatsheet",
@@ -2463,6 +2473,16 @@
    "date": "2026-11-27",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/teoriya/metrics-shpargalka.png"
+  },
+  {
+   "title": "Как устроено машинное обучение",
+   "tex": "ml-01-intro.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/ml-01-intro.pdf",
+   "num": "",
+   "date": "2026-12-12",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/teoriya/ml-01-intro.png"
   },
   {
    "title": "Задача-модель: от train до ответа",
