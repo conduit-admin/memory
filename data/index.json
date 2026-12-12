@@ -79,6 +79,13 @@
    "links": []
   },
   {
+   "path": "ml/kontest/data/usloviya.md",
+   "folder": "ml/kontest/data",
+   "title": "Задачник «Таблицы»",
+   "fm": {},
+   "links": []
+  },
+  {
    "path": "ml/kontest/math/usloviya.md",
    "folder": "ml/kontest/math",
    "title": "Задачник «Математика»",
@@ -2641,6 +2648,18 @@
     "вероятность",
     "комбинаторика",
     "кластеризация"
+   ]
+  },
+  {
+   "id": "data",
+   "title": "Таблицы",
+   "path": "ml/kontest/data/usloviya.md",
+   "date": "2026-12-12",
+   "n": 1,
+   "metki": [
+    "группы",
+    "даты",
+    "соединение"
    ]
   },
   {
