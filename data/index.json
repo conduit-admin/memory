@@ -123,13 +123,6 @@
    ]
   },
   {
-   "path": "ml/listki/municipal/README.md",
-   "folder": "ml/listki/municipal",
-   "title": "Муниципальный этап",
-   "fm": {},
-   "links": []
-  },
-  {
    "path": "ml/me-prep-plan.md",
    "folder": "ml",
    "title": "ВсОШ по ИИ: подготовка к муниципальному этапу",
@@ -1476,7 +1469,7 @@
    "title": "probability-shpargalka",
    "kind": "pdf",
    "pages": 5,
-   "size": 237220,
+   "size": 212903,
    "date": "2026-12-12",
    "thumb": "data/thumbs/ml/listki/math/probability-shpargalka.png"
   },
@@ -1509,16 +1502,6 @@
    "size": 270370,
    "date": "2026-12-12",
    "thumb": "data/thumbs/ml/listki/python/matricy-shpargalka-numpy.png"
-  },
-  {
-   "path": "ml/listki/python/prog-shpargalka.pdf",
-   "folder": "ml/listki/python",
-   "title": "prog-shpargalka",
-   "kind": "pdf",
-   "pages": 15,
-   "size": 344751,
-   "date": "2026-12-12",
-   "thumb": "data/thumbs/ml/listki/python/prog-shpargalka.png"
   },
   {
    "path": "ml/listki/python/tablicy.pdf",
@@ -2312,16 +2295,6 @@
    "date": "2026-12-12",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/python/matricy-shpargalka-numpy.png"
-  },
-  {
-   "title": "Программы тура",
-   "tex": "prog-shpargalka.tex",
-   "group": "ml/listki/python",
-   "pdf": "ml/listki/python/prog-shpargalka.pdf",
-   "num": "",
-   "date": "2026-12-12",
-   "vid": "Шпаргалка",
-   "thumb": "data/thumbs/ml/listki/python/prog-shpargalka.png"
   },
   {
    "title": "Таблицы в pandas",
