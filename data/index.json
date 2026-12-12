@@ -1679,6 +1679,16 @@
    "thumb": "data/thumbs/ml/listki/archive/tablicy.png"
   },
   {
+   "path": "ml/listki/teoriya/math-01-gradient.pdf",
+   "folder": "ml/listki/teoriya",
+   "title": "math-01-gradient",
+   "kind": "pdf",
+   "pages": 16,
+   "size": 387229,
+   "date": "2026-12-12",
+   "thumb": "data/thumbs/ml/listki/teoriya/math-01-gradient.png"
+  },
+  {
    "path": "ml/listki/teoriya/ml-01-intro.pdf",
    "folder": "ml/listki/teoriya",
    "title": "ml-01-intro",
@@ -2650,6 +2660,16 @@
    "date": "2026-10-26",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/archive/tablicy-shpargalka.png"
+  },
+  {
+   "title": "Градиент и оптимизация",
+   "tex": "math-01-gradient.tex",
+   "group": "ml/listki/teoriya",
+   "pdf": "ml/listki/teoriya/math-01-gradient.pdf",
+   "num": "",
+   "date": "2026-12-12",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/teoriya/math-01-gradient.png"
   },
   {
    "title": "Как устроено машинное обучение",
