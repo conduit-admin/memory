@@ -452,6 +452,7 @@
    },
    "links": [
     "idei",
+    "infinite-circuits",
     "isogonal-squares-notes",
     "konvencii",
     "montazh",
@@ -675,6 +676,23 @@
     "stadiya": "программируется"
    },
    "links": []
+  },
+  {
+   "path": "manim/projects/infinite-circuits.md",
+   "folder": "manim/projects",
+   "title": "Бесконечные цепи",
+   "fm": {
+    "type": "proekt",
+    "vid": "animatsiya",
+    "fail": "",
+    "stadiya": "не начат",
+    "video": "",
+    "data": ""
+   },
+   "links": [
+    "idei",
+    "ochered"
+   ]
   },
   {
    "path": "manim/projects/isogonal-squares-notes.md",
