@@ -78,11 +78,10 @@
                 var(--plat);
 
   /* Чёрного больше (2026-10-08): полоса вкладок, плитки значков, текст
-     на золоте и чёрная обводка всего, кроме золота: блоки — 2,5 пункта,
-     мелочь внутри них — 2. */
+     на золоте и чёрная обводка всего, кроме золота: листы и кнопки — 2 пункта,
+     рамка миниатюры — 1. */
   --black: #141118;
-  --frame: 2.5px solid var(--black);
-  --frame-sm: 2px solid var(--black);
+  --frame: 2px solid var(--black);
   /* Чёрная заливка — полоса вкладок, медальоны, плитки значков. Отдельно
      от --black: тот ночью становится чернилами и светлеет, а заливка
      остаётся чёрной — золото знака стоит только на ней. */
@@ -650,7 +649,7 @@ body {
   gap: 7px;
   min-height: var(--tap);
   padding: 0 16px;
-  border: var(--frame-sm);
+  border: var(--frame);
   border-radius: 999px;
   background: var(--surface);
   color: var(--black);
@@ -854,14 +853,14 @@ body {
    «картинки тоже обведи»). Рамка — квадрат с белым полем внутри,
    как паспарту: рисунки разной формы, широкие и квадратные, вписываются
    в него целиком, не обрезаясь, и все рамки в списке одного размера.
-   Рамка в 2 пункта — как у мелочи внутри блоков. */
+   Рамка тоньше, чем у кнопки скачивания рядом. */
 .thumb {
   display: block;
   flex: none;
   aspect-ratio: 1;
   height: auto;
   padding: 3px;
-  border: var(--frame-sm);
+  border: 1px solid var(--black);
   border-radius: 9px;
   /* бумага под рисунком белая в обеих темах: рисунки чёрным по белому */
   background: var(--paper);
@@ -977,7 +976,7 @@ body {
   min-width: var(--tap);
   min-height: var(--tap);
   padding: 0 14px;
-  border: var(--frame-sm);
+  border: var(--frame);
   border-radius: 999px;
   background: var(--surface);
   color: var(--black);
@@ -1176,7 +1175,7 @@ body {
 .progress {
   height: 13px;
   margin-top: 9px;
-  border: var(--frame-sm);
+  border: var(--frame);
   border-radius: 999px;
   background: var(--surface);
   overflow: hidden;
@@ -1284,8 +1283,8 @@ body {
   isolation: isolate;
   margin: -22px -24px 18px;
   padding: 18px 24px 16px;
-  border-bottom: var(--frame-sm);
-  border-radius: calc(var(--radius) - 2.5px) calc(var(--radius) - 2.5px) 0 0;
+  border-bottom: var(--frame);
+  border-radius: calc(var(--radius) - 2px) calc(var(--radius) - 2px) 0 0;
   background-color: var(--plat-plate);
   background-image: var(--plate-sheen), var(--plat-face);
   box-shadow: inset 0 1px 0 var(--plat-light);
@@ -1342,7 +1341,7 @@ body {
 .note blockquote {
   margin: 12px 0;
   padding-left: 14px;
-  border-left: 2.5px solid var(--black);
+  border-left: 2px solid var(--black);
   color: var(--ink-2);
 }
 
@@ -1364,12 +1363,12 @@ body {
 
    Линия слева осталась только у разделов разбора задачи — условие,
    идея, решение, где сломалось: там она отделяет роли друг от друга.
-   Линия той же толщины, что рамки, 2,5; чёрная у решения и идеи, серая
+   Линия той же толщины, что рамки, 2; чёрная у решения и идеи, серая
    у данности и ошибок. */
 .blk {
   margin: 22px 0;
   padding-left: 14px;
-  border-left: 2.5px solid var(--accent, var(--line));
+  border-left: 2px solid var(--accent, var(--line));
 }
 
 .blk:first-child { margin-top: 4px; }
@@ -1425,7 +1424,7 @@ body {
   padding: 3px 11px;
   border-radius: 999px;
   background: var(--surface);
-  border: var(--frame-sm);
+  border: var(--frame);
   color: var(--black);
   font-size: 14px;
   font-weight: 400;
@@ -1463,7 +1462,7 @@ body {
   min-height: 36px;
   margin-bottom: 14px;
   padding: 0 14px;
-  border: var(--frame-sm);
+  border: var(--frame);
   border-radius: 999px;
   background: var(--surface);
   color: var(--black);
@@ -1673,7 +1672,7 @@ a.toc-pill { text-decoration: none; }
   align-items: center;
   min-height: 40px;
   padding: 0 13px;
-  border: var(--frame-sm);
+  border: var(--frame);
   border-radius: 999px;
   background: var(--surface);
   color: var(--black);
@@ -1848,8 +1847,7 @@ a.toc-pill { text-decoration: none; }
   --plate-count: #A9A6AF;
 
   --black: #EBE7F0;
-  --frame: 2.5px solid #C9C4D1;
-  --frame-sm: 2px solid #C9C4D1;
+  --frame: 2px solid #C9C4D1;
   --coal: #000000;
   --veil: rgba(0, 0, 0, 0.92);
   --skel: rgba(255, 255, 255, 0.08);
@@ -1877,10 +1875,9 @@ a.toc-pill { text-decoration: none; }
    перехода снят отдельным слоем — по нему скрипт находит центр круга, —
    и этот слой трогать нельзя: спрячешь его кадры, и знак на полсекунды
    исчезнет со страницы. */
+/* site-theme:start */
+/* При раскрытии круга цвет кнопок и рамок уже должен быть конечным.
+   Вспышка знака работает через animation и остаётся видна. */
+:root[data-theme-changing] * { transition: none !important; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
-
-/* Круг уже открывает готовую тему. Одновременная смена цвета рамок
-   и кнопок заставляла браузер перекрашивать их и под кругом. */
-:root:active-view-transition :is(.search-input, .toc-pill, .group, .row, .copy, .dl, .card) {
-  transition: none;
-}
+/* site-theme:end */

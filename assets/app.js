@@ -2270,8 +2270,9 @@
      скрипт в <head>. */
   var THEME_KEY = "conduit-admin:theme";
 
-  function enableThemeSwitch() {
-    var btn = document.querySelector(".brand");
+  /* site-theme:start */
+  function enableThemeSwitch(selector) {
+    var btn = document.querySelector(selector);
     if (!btn) return;
     var root = document.documentElement;
     var meta = document.querySelector('meta[name="theme-color"]');
@@ -2303,11 +2304,24 @@
        на время перехода снимается отдельным слоем: его место в кадре —
        точный центр круга, размер кадра даёт радиус. */
     var CIRCLE_MS = 550;
+    var active = null;
+    var wanted = root.getAttribute("data-theme");
 
     function switchTo(theme) {
+      wanted = theme;
+      // При повторном нажатии завершаем начатый круг. Даже если
+      // снимок ещё не готов, его обработчик применит последний выбор.
+      if (active) {
+        active.skipTransition();
+        show(wanted);
+        return;
+      }
       if (!document.startViewTransition || reduced()) { show(theme); return; }
       btn.style.viewTransitionName = "theme-origin";
-      var vt = document.startViewTransition(function () { show(theme); });
+      var vt = active = document.startViewTransition(function () {
+        root.setAttribute("data-theme-changing", "");
+        show(wanted);
+      });
       vt.ready.then(function () {
         var c = circleFrom();
         var at = "px at " + c.x + "px " + c.y + "px)";
@@ -2316,10 +2330,14 @@
           { duration: CIRCLE_MS, easing: "cubic-bezier(.4, 0, .2, 1)",
             pseudoElement: "::view-transition-new(root)" });
       }).catch(function () { /* переход прерван — тема уже стоит */ });
-      vt.finished.then(unname, unname);
+      vt.finished.then(finish, finish);
     }
 
-    function unname() { btn.style.viewTransitionName = ""; }
+    function finish() {
+      active = null;
+      btn.style.viewTransitionName = "";
+      root.removeAttribute("data-theme-changing");
+    }
 
     function circleFrom() {
       var mark = getComputedStyle(root, "::view-transition-group(theme-origin)");
@@ -2346,18 +2364,21 @@
     }
 
     btn.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      var next = wanted === "dark" ? "light" : "dark";
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
       switchTo(next);
     });
 
-    var follow = function (e) {
+    function follow(e) {
       var s = saved();
-      if (s !== "light" && s !== "dark") show(e.matches ? "dark" : "light");
-    };
+      if (s === "light" || s === "dark") return;
+      wanted = e.matches ? "dark" : "light";
+      show(wanted);
+    }
     if (media.addEventListener) media.addEventListener("change", follow);
     else if (media.addListener) media.addListener(follow);
   }
+  /* site-theme:end */
 
   /* Полоса вкладок прилипла к верху окна — ей ставится класс stuck, и она
      закрывает то, что под неё заезжает (стили, .tabs.stuck). */
@@ -2374,7 +2395,7 @@
 
   /* Знак в шапке есть сразу, данных он не ждёт: тема должна переключаться
      и тогда, когда индекс ещё едет или не приехал вовсе. */
-  function early() { enableThemeSwitch(); watchStuck(); }
+  function early() { enableThemeSwitch(".brand"); watchStuck(); }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", early);
   } else {
