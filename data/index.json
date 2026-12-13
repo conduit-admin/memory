@@ -1444,6 +1444,16 @@
    "date": "2026-12-03"
   },
   {
+   "path": "ml/listki/math/math-02-bayes.pdf",
+   "folder": "ml/listki/math",
+   "title": "math-02-bayes",
+   "kind": "pdf",
+   "pages": 10,
+   "size": 304941,
+   "date": "2026-12-13",
+   "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
+  },
+  {
    "path": "ml/listki/ml/ml-01-intro.pdf",
    "folder": "ml/listki/ml",
    "title": "ml-01-intro",
@@ -2205,6 +2215,16 @@
    "num": "",
    "date": "2026-10-22",
    "thumb": "data/thumbs/physics/sheets/theory/thermodynamics-theory.png"
+  },
+  {
+   "title": "Условная вероятность",
+   "tex": "math-02-bayes.tex",
+   "group": "ml/listki/math",
+   "pdf": "ml/listki/math/math-02-bayes.pdf",
+   "num": "",
+   "date": "2026-12-13",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
   },
   {
    "title": "Как устроено машинное обучение",
