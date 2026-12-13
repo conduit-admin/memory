@@ -1474,6 +1474,16 @@
    "thumb": "data/thumbs/ml/listki/ml/ml-06-texts.png"
   },
   {
+   "path": "ml/listki/ml/ml-07-trees.pdf",
+   "folder": "ml/listki/ml",
+   "title": "ml-07-trees",
+   "kind": "pdf",
+   "pages": 11,
+   "size": 252939,
+   "date": "2026-12-13",
+   "thumb": "data/thumbs/ml/listki/ml/ml-07-trees.png"
+  },
+  {
    "path": "ml/listki/python/massivy.pdf",
    "folder": "ml/listki/python",
    "title": "massivy",
@@ -2245,6 +2255,16 @@
    "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/ml/ml-06-texts.png"
+  },
+  {
+   "title": "Деревья решений",
+   "tex": "ml-07-trees.tex",
+   "group": "ml/listki/ml",
+   "pdf": "ml/listki/ml/ml-07-trees.pdf",
+   "num": "",
+   "date": "2026-12-13",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/ml/ml-07-trees.png"
   },
   {
    "title": "Массивы в numpy",
