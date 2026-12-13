@@ -1449,8 +1449,8 @@
    "title": "math-01-gradient",
    "kind": "pdf",
    "pages": 16,
-   "size": 388734,
-   "date": "2026-12-12",
+   "size": 387702,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/math/math-01-gradient.png"
   },
   {
@@ -1459,8 +1459,8 @@
    "title": "matricy",
    "kind": "pdf",
    "pages": 22,
-   "size": 397946,
-   "date": "2026-12-12",
+   "size": 395210,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/math/matricy.png"
   },
   {
@@ -1469,8 +1469,8 @@
    "title": "probability-shpargalka",
    "kind": "pdf",
    "pages": 5,
-   "size": 212903,
-   "date": "2026-12-12",
+   "size": 212887,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/math/probability-shpargalka.png"
   },
   {
@@ -1479,8 +1479,8 @@
    "title": "ml-01-intro",
    "kind": "pdf",
    "pages": 16,
-   "size": 437314,
-   "date": "2026-12-12",
+   "size": 435496,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/ml/ml-01-intro.png"
   },
   {
@@ -1489,8 +1489,8 @@
    "title": "massivy",
    "kind": "pdf",
    "pages": 29,
-   "size": 334385,
-   "date": "2026-12-12",
+   "size": 325539,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
   {
@@ -1499,8 +1499,8 @@
    "title": "matricy-shpargalka-numpy",
    "kind": "pdf",
    "pages": 10,
-   "size": 270370,
-   "date": "2026-12-12",
+   "size": 268076,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/python/matricy-shpargalka-numpy.png"
   },
   {
@@ -1509,8 +1509,8 @@
    "title": "tablicy",
    "kind": "pdf",
    "pages": 35,
-   "size": 348458,
-   "date": "2026-12-12",
+   "size": 338725,
+   "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/python/tablicy.png"
   },
   {
@@ -2242,7 +2242,7 @@
    "group": "ml/listki/math",
    "pdf": "ml/listki/math/math-01-gradient.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/math/math-01-gradient.png"
   },
@@ -2252,7 +2252,7 @@
    "group": "ml/listki/math",
    "pdf": "ml/listki/math/matricy.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/math/matricy.png"
   },
@@ -2262,7 +2262,7 @@
    "group": "ml/listki/math",
    "pdf": "ml/listki/math/probability-shpargalka.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/math/probability-shpargalka.png"
   },
@@ -2272,7 +2272,7 @@
    "group": "ml/listki/ml",
    "pdf": "ml/listki/ml/ml-01-intro.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/ml/ml-01-intro.png"
   },
@@ -2282,7 +2282,7 @@
    "group": "ml/listki/python",
    "pdf": "ml/listki/python/massivy.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
@@ -2292,7 +2292,7 @@
    "group": "ml/listki/python",
    "pdf": "ml/listki/python/matricy-shpargalka-numpy.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Шпаргалка",
    "thumb": "data/thumbs/ml/listki/python/matricy-shpargalka-numpy.png"
   },
@@ -2302,7 +2302,7 @@
    "group": "ml/listki/python",
    "pdf": "ml/listki/python/tablicy.pdf",
    "num": "",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/tablicy.png"
   }
