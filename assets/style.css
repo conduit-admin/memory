@@ -205,7 +205,12 @@ html { background-color: var(--plane); }
 
 @supports (overflow: clip) {
   html { overflow: auto; }
-  body { overflow: clip; }
+  body {
+    overflow: clip;
+    /* На короткой выдаче поиска лучи доходят до края окна. */
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
 
   .page-rays {
     display: block;
@@ -1746,13 +1751,28 @@ a.toc-pill { text-decoration: none; }
   /* Подписи вкладок в полосу шириной с телефон помещаются впритык. Полоса умеет
      прокручиваться, но вкладка, наполовину уехавшая за край, выглядит поломкой,
      а не подсказкой, что там есть ещё. */
-  /* Жирный CM широк: на телефоне поля вкладок узкие, иначе «Роли» уезжают. */
-  .tab { padding: 8px 6px; font-size: 14px; }
+  .tab { padding: 8px var(--tab-pad); font-size: 14px; }
   .tabs { --tab-pad: 6px; }
   .note { padding: 18px 16px 22px; }
   .note h1 { font-size: 26px; }
   /* плашка названия прижата к рамке и при узких полях */
   .note > h1 { margin: -18px -16px 16px; padding: 15px 16px 13px; font-size: 25px; }
+}
+
+/* На узком экране сначала ужимаем поля вкладок. Дата PDF
+   делит вторую строку с подписью, название получает всю ширину. */
+@media (max-width: 359px) {
+  .tabs { --tab-pad: 2px; }
+  .tab { font-size: 13.5px; }
+  .row-box .has-thumb:has(.row-aside) {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr) auto;
+    row-gap: 1px;
+  }
+  .row-box .has-thumb:has(.row-aside) .row-label { display: contents; }
+  .row-box .row-thumb { grid-row: 1 / 3; }
+  .row-box .row-label > :first-child { grid-column: 2 / -1; }
+  .row-box .row-aside { grid-column: 3; }
 }
 
 /* ── тёмная тема ───────────────────────────────────────────
