@@ -1454,6 +1454,16 @@
    "thumb": "data/thumbs/ml/listki/ml/ml-01-intro.png"
   },
   {
+   "path": "ml/listki/ml/ml-06-texts.pdf",
+   "folder": "ml/listki/ml",
+   "title": "ml-06-texts",
+   "kind": "pdf",
+   "pages": 13,
+   "size": 257842,
+   "date": "2026-12-13",
+   "thumb": "data/thumbs/ml/listki/ml/ml-06-texts.png"
+  },
+  {
    "path": "ml/listki/python/massivy.pdf",
    "folder": "ml/listki/python",
    "title": "massivy",
@@ -2205,6 +2215,16 @@
    "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/ml/ml-01-intro.png"
+  },
+  {
+   "title": "Тексты",
+   "tex": "ml-06-texts.tex",
+   "group": "ml/listki/ml",
+   "pdf": "ml/listki/ml/ml-06-texts.pdf",
+   "num": "",
+   "date": "2026-12-13",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/ml/ml-06-texts.png"
   },
   {
    "title": "Массивы в numpy",
