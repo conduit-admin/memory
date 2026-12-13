@@ -222,7 +222,7 @@
    "fm": {
     "type": "meta",
     "istochnik": "проверка kontest.py",
-    "vsego": 0,
+    "vsego": 13,
     "resheno": 0
    },
    "links": []
@@ -1488,8 +1488,8 @@
    "folder": "ml/listki/python",
    "title": "massivy",
    "kind": "pdf",
-   "pages": 14,
-   "size": 323473,
+   "pages": 22,
+   "size": 360644,
    "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
