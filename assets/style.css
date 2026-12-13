@@ -1734,20 +1734,39 @@ a.toc-pill { text-decoration: none; }
   .chev { transition: none; }
 }
 
+/* Оглавление «Проектов» целиком, без прокрутки. На узком экране
+   «Репетиторство» получает чуть больше половины строки. */
+@media (max-width: 660px) {
+  .toc:not(.trail-switch) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(max-content, 1fr));
+    gap: 6px;
+  }
+  .toc:not(.trail-switch) .toc-pill {
+    justify-content: center;
+    gap: 5px;
+    padding: 0 8px;
+    font-size: clamp(14px, 4.2vw, 16px);
+  }
+  .toc:not(.trail-switch) .toc-n {
+    min-width: 22px;
+    height: 22px;
+    padding: 0 5px;
+    font-size: 13px;
+  }
+}
+
 @media (max-width: 640px) {
   .wrap { padding: 0 12px 48px; }
-  /* Со значками пилюли оглавления на телефоне занимали три строки и съедали
-     экран до первого раздела. Одна строка с прокруткой вбок — как у ленты
-     фильтров: пилюля, уехавшая за край, здесь читается как «дальше ещё». */
-  .toc {
+  .trail-switch {
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
     margin-right: -12px;
     padding-right: 12px;
   }
-  .toc::-webkit-scrollbar { display: none; }
-  .toc-pill { flex: none; }
+  .trail-switch::-webkit-scrollbar { display: none; }
+  .trail-switch .toc-pill { flex: none; }
   /* Подписи вкладок в полосу шириной с телефон помещаются впритык. Полоса умеет
      прокручиваться, но вкладка, наполовину уехавшая за край, выглядит поломкой,
      а не подсказкой, что там есть ещё. */
@@ -1859,3 +1878,9 @@ a.toc-pill { text-decoration: none; }
    и этот слой трогать нельзя: спрячешь его кадры, и знак на полсекунды
    исчезнет со страницы. */
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* Круг уже открывает готовую тему. Одновременная смена цвета рамок
+   и кнопок заставляла браузер перекрашивать их и под кругом. */
+:root:active-view-transition :is(.search-input, .toc-pill, .group, .row, .copy, .dl, .card) {
+  transition: none;
+}
