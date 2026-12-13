@@ -1459,19 +1459,19 @@
    "title": "massivy",
    "kind": "pdf",
    "pages": 14,
-   "size": 332955,
+   "size": 323473,
    "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
   {
-   "path": "ml/listki/python/matricy-numpy.pdf",
+   "path": "ml/listki/python/numpy-matrices.pdf",
    "folder": "ml/listki/python",
-   "title": "matricy-numpy",
+   "title": "numpy-matrices",
    "kind": "pdf",
-   "pages": 13,
-   "size": 305579,
+   "pages": 12,
+   "size": 303078,
    "date": "2026-12-13",
-   "thumb": "data/thumbs/ml/listki/python/matricy-numpy.png"
+   "thumb": "data/thumbs/ml/listki/python/numpy-matrices.png"
   },
   {
    "path": "tex/documents/channel/broken-stick.pdf",
@@ -2218,13 +2218,13 @@
   },
   {
    "title": "Матрицы в numpy",
-   "tex": "matricy-numpy.tex",
+   "tex": "numpy-matrices.tex",
    "group": "ml/listki/python",
-   "pdf": "ml/listki/python/matricy-numpy.pdf",
+   "pdf": "ml/listki/python/numpy-matrices.pdf",
    "num": "",
    "date": "2026-12-13",
    "vid": "Урок",
-   "thumb": "data/thumbs/ml/listki/python/matricy-numpy.png"
+   "thumb": "data/thumbs/ml/listki/python/numpy-matrices.png"
   }
  ],
  "treyly": [
