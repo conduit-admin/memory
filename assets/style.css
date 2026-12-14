@@ -1856,6 +1856,20 @@ a.toc-pill { text-decoration: none; }
   --s8: #9A95A3;
 }
 
+/* «Дымка» — только серии физики. У 6 из 7 куб доли, округлённый
+   в progressBar, равен 0,630. До этой точки фиолетовый светлеет,
+   затем переходит в розовый у полностью решённой серии. */
+[data-theme="dark"] .card.has-tally:has(.mark.on) {
+  --to-violet: min(100%, calc(var(--p) * 100% / 0.63));
+  --to-rose: max(0%, calc((var(--p) - 0.63) * 100% / 0.37));
+  --prog: color-mix(in oklch, #B07C90 var(--to-rose),
+    color-mix(in oklch, #936FA4 var(--to-violet), #76568F));
+}
+[data-theme="dark"] .card.has-tally .mark.on {
+  --prog: color-mix(in oklch, #B68598 var(--to-rose),
+    color-mix(in oklch, #A17FB1 var(--to-violet), #87669B));
+}
+
 /* Полоса вкладок ночью — чёрная в той же рамке, что листы: без рамки
    её на чёрной странице не было бы вовсе. */
 [data-theme="dark"] .tabs { box-shadow: inset 0 0 0 2px #C9C4D1; }
