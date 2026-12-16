@@ -1662,6 +1662,26 @@
    "thumb": "data/thumbs/tex/documents/waves.png"
   },
   {
+   "path": "tutoring/listki/counting-extra-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "counting-extra-razbor",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 136813,
+   "date": "2026-12-16",
+   "thumb": "data/thumbs/tutoring/listki/counting-extra-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/counting-extra.pdf",
+   "folder": "tutoring/listki",
+   "title": "counting-extra",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 107020,
+   "date": "2026-12-16",
+   "thumb": "data/thumbs/tutoring/listki/counting-extra.png"
+  },
+  {
    "path": "tutoring/listki/counting-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "counting-razbor",
@@ -1973,6 +1993,26 @@
    "num": "",
    "date": "2026-12-16",
    "thumb": "data/thumbs/tutoring/listki/counting.png"
+  },
+  {
+   "title": "Комбинаторный подсчёт Сложные задачи",
+   "tex": "counting-extra.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/counting-extra.pdf",
+   "num": "",
+   "date": "2026-12-16",
+   "vid": "Комбинаторный подсчёт",
+   "thumb": "data/thumbs/tutoring/listki/counting-extra.png"
+  },
+  {
+   "title": "Комбинаторный подсчёт Сложные задачи",
+   "tex": "counting-extra-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/counting-extra-razbor.pdf",
+   "num": "",
+   "date": "2026-12-16",
+   "vid": "Разбор",
+   "thumb": "data/thumbs/tutoring/listki/counting-extra-razbor.png"
   },
   {
    "title": "Комбинаторный подсчёт",
