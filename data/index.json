@@ -51,8 +51,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "матцентр",
-    "vsego": 164,
-    "resheno": 110
+    "vsego": 184,
+    "resheno": 133
    },
    "links": []
   },
@@ -233,7 +233,7 @@
    "title": "ВсОШ по ИИ: этапы и формат",
    "fm": {
     "type": "plan",
-    "kratko": "ВсОШ по ИИ — все четыре этапа площадка, время, задачи, баллы, сколько нужно набрать",
+    "kratko": "ВсОШ по ИИ — все четыре этапа: площадка, время, задачи, баллы, сколько нужно набрать",
     "data": "2026-10-20"
    },
    "links": [
@@ -545,15 +545,6 @@
    "links": [
     "idei"
    ]
-  },
-  {
-   "path": "manim/media/golos/proba/isogonal_squares.md",
-   "folder": "manim/media/golos/proba",
-   "title": "Проба",
-   "fm": {
-    "type": "proba"
-   },
-   "links": []
   },
   {
    "path": "manim/projects/broken-stick-podgonka.md",
@@ -1442,6 +1433,33 @@
    "pages": 0,
    "size": 131629,
    "date": "2026-12-03"
+  },
+  {
+   "path": "math/problem-sets/seriya-21.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-21",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 136606,
+   "date": "2026-12-16"
+  },
+  {
+   "path": "math/problem-sets/seriya-22.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-22",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 107362,
+   "date": "2026-12-16"
+  },
+  {
+   "path": "math/problem-sets/seriya-23.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-23",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 107959,
+   "date": "2026-12-16"
   },
   {
    "path": "ml/listki/math/math-02-bayes.pdf",
