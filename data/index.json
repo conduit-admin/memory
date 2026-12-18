@@ -1689,6 +1689,26 @@
    "thumb": "data/thumbs/tex/documents/waves.png"
   },
   {
+   "path": "tutoring/listki/angle-chasing-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "angle-chasing-razbor",
+   "kind": "pdf",
+   "pages": 5,
+   "size": 159903,
+   "date": "2026-12-03",
+   "thumb": "data/thumbs/tutoring/listki/angle-chasing-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/angle-chasing.pdf",
+   "folder": "tutoring/listki",
+   "title": "angle-chasing",
+   "kind": "pdf",
+   "pages": 4,
+   "size": 137546,
+   "date": "2026-12-03",
+   "thumb": "data/thumbs/tutoring/listki/angle-chasing.png"
+  },
+  {
    "path": "tutoring/listki/counting-extra-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "counting-extra-razbor",
@@ -2031,6 +2051,24 @@
    "num": "",
    "date": "2026-10-29",
    "thumb": "data/thumbs/tex/documents/channel/squared-rectangle.png"
+  },
+  {
+   "title": "Счёт углов и вписанный угол",
+   "tex": "angle-chasing.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/angle-chasing.pdf",
+   "num": "",
+   "date": "2026-12-03",
+   "thumb": "data/thumbs/tutoring/listki/angle-chasing.png"
+  },
+  {
+   "title": "Счёт углов и вписанный угол",
+   "tex": "angle-chasing-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/angle-chasing-razbor.pdf",
+   "num": "",
+   "date": "2026-12-03",
+   "thumb": "data/thumbs/tutoring/listki/angle-chasing-razbor.png"
   },
   {
    "title": "Комбинаторный подсчёт",
