@@ -146,6 +146,8 @@ REPETITORSTVO = frozenset((
     "tutoring/listki/municipal-mix-dz-02.pdf",
     "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
     # уроки: листок урока и разбор урока — сразу, как собраны (владелец, 2026-12-06)
+    "tutoring/listki/pigeonhole.pdf",
+    "tutoring/listki/pigeonhole-razbor.pdf",
     "tutoring/listki/games.pdf",
     "tutoring/listki/games-razbor.pdf",
     "tutoring/listki/gcd.pdf",

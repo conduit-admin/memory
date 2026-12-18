@@ -1809,6 +1809,26 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
+   "path": "tutoring/listki/pigeonhole-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "pigeonhole-razbor",
+   "kind": "pdf",
+   "pages": 6,
+   "size": 119972,
+   "date": "2026-12-18",
+   "thumb": "data/thumbs/tutoring/listki/pigeonhole-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/pigeonhole.pdf",
+   "folder": "tutoring/listki",
+   "title": "pigeonhole",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 77423,
+   "date": "2026-12-18",
+   "thumb": "data/thumbs/tutoring/listki/pigeonhole.png"
+  },
+  {
    "path": "tutoring/listki/tangents-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "tangents-razbor",
@@ -2122,6 +2142,24 @@
    "num": "",
    "date": "2026-11-25",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
+  },
+  {
+   "title": "Принцип Дирихле",
+   "tex": "pigeonhole.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/pigeonhole.pdf",
+   "num": "",
+   "date": "2026-12-18",
+   "thumb": "data/thumbs/tutoring/listki/pigeonhole.png"
+  },
+  {
+   "title": "Принцип Дирихле",
+   "tex": "pigeonhole-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/pigeonhole-razbor.pdf",
+   "num": "",
+   "date": "2026-12-18",
+   "thumb": "data/thumbs/tutoring/listki/pigeonhole-razbor.png"
   },
   {
    "title": "Касательные",
