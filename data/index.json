@@ -51,8 +51,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "матцентр",
-    "vsego": 184,
-    "resheno": 133
+    "vsego": 191,
+    "resheno": 138
    },
    "links": []
   },
@@ -1471,6 +1471,15 @@
    "date": "2026-12-16"
   },
   {
+   "path": "math/problem-sets/seriya-24.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-24",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 97261,
+   "date": "2026-12-19"
+  },
+  {
    "path": "ml/listki/math/math-02-bayes.pdf",
    "folder": "ml/listki/math",
    "title": "math-02-bayes",
@@ -1529,6 +1538,16 @@
    "size": 303078,
    "date": "2026-12-13",
    "thumb": "data/thumbs/ml/listki/python/numpy-matrices.png"
+  },
+  {
+   "path": "ml/listki/python/pandas-tables.pdf",
+   "folder": "ml/listki/python",
+   "title": "pandas-tables",
+   "kind": "pdf",
+   "pages": 18,
+   "size": 274294,
+   "date": "2026-12-19",
+   "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   },
   {
    "path": "tex/documents/channel/broken-stick.pdf",
@@ -1907,16 +1926,6 @@
    "size": 233532,
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
-  },
-  {
-   "path": "ml/listki/python/pandas-tables.pdf",
-   "folder": "ml/listki/python",
-   "title": "pandas-tables",
-   "kind": "pdf",
-   "pages": 18,
-   "size": 274294,
-   "date": "2026-12-19",
-   "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   }
  ],
  "tex": [
