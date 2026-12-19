@@ -512,7 +512,7 @@ def tex_documents():
 
 KONTEST = "ml/kontest"
 KURS_CARD = "web/projects/vsosh-ii.md"
-PUNKTY = {"а": "a", "б": "b", "в": "c", "г": "d"}
+PUNKTY = {"а": "a", "б": "b", "в": "c", "г": "d", "д": "e"}
 
 # Какие задачники видны на вкладке «ИИ»; None — все. С 30.11 по 3.12.2026
 # был только «Туры» (интенсив к МЭ); с 3.12 — снова все, «Туры» четвёртым
@@ -631,7 +631,7 @@ def parse_usloviya(text, tid):
             tags = [t.strip() for t in rest.pop(0)[len("Метки:"):].split(",") if t.strip()]
         text_lines, parts, part, blank = [], [], None, True
         for line in rest:
-            mp = re.match(r"\*\*([абвг])\)\*\*\s*(.*)$", line)
+            mp = re.match(r"\*\*([абвгд])\)\*\*\s*(.*)$", line)
             if mp and blank:
                 part = {"bukva": mp.group(1), "lines": [mp.group(2)]}
                 parts.append(part)

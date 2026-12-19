@@ -1441,7 +1441,86 @@
      в начале viewMl. ML_LISTKI = false снова снимет блоки листков. */
   var ML_LISTKI = true;
 
+  function selectMl() {
+    if (VIEW === "ml") return;
+    VIEW = "ml";
+    document.querySelectorAll(".tab").forEach(function (b) {
+      b.setAttribute("aria-selected", String(b.dataset.view === "ml"));
+    });
+    moveThumb();
+  }
+
+  function mlDays(main) {
+    var host = el("div");
+    main.appendChild(host);
+    host.setAttribute("aria-busy", "true");
+    host.appendChild(el("div", "skel-head"));
+    var course = "/vsosh-ii/";
+    loadTrails().then(function (local) {
+      course = local.kurs || course;
+      return fetch(course + "data/index.json", {cache: "no-cache"})
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (index) {
+          if (!index.days || !index.days.length) throw Error("Нет учебных дней");
+          host.textContent = "";
+          var list = block(host, "Учебные дни", "ans", index.days.length);
+          index.days.forEach(function (day) {
+            var body = panel(list);
+            var title = "День " + day.number + " · " + day.title;
+            var head = el("div", "day-head");
+            if (day.thumb) {
+              var img = el("img", "thumb row-thumb");
+              img.src = course + day.thumb;
+              img.alt = "";
+              head.appendChild(img);
+            }
+            head.appendChild(el("h3", null, title));
+            body.appendChild(head);
+            var files = el("div", "day-files");
+            function download(label, url, ext) {
+              var a = el("a", "file-pill", label);
+              a.href = course + url;
+              a.download = day.file + "." + ext;
+              a.setAttribute("aria-label", "Скачать " + label + " · " + title);
+              files.appendChild(a);
+            }
+            download("Учебник PDF", day.pdf, "pdf");
+            download("Блокнот IPYNB", day.notebook, "ipynb");
+            body.appendChild(files);
+            day.tasks.forEach(function (task) {
+              var trail = local.treyly.find(function (t) {
+                return t.zadachi.some(function (z) { return z.id === task.id; });
+              });
+              var url = trail ? "#/t/" + trail.id + "/" + task.id : course + "treyl.html#" + task.id;
+              row(body, url, task.title, {aside: task.id, color: sectionColor("ml")});
+            });
+          });
+          var kit = panel(block(host, "Проверка решений", "slate"));
+          row(kit, course + index.kontest.href, index.kontest.title,
+              {sub: index.kontest.kind, color: sectionColor("ml")}).download = "kontest.zip";
+          kit.appendChild(el("p", "day-note", "Распакуй архив и положи оба файла дня рядом с kontest.py. Открой блокнот в Jupyter или PyCharm."));
+          metals(host);
+        });
+    }).catch(function () {
+      host.textContent = "";
+      row(panel(block(host, "Учебные дни", "ans")), course + "#days",
+          "Открыть на сайте курса", {sub: "Здесь список дней не загрузился."});
+      metals(host);
+    }).finally(function () { host.removeAttribute("aria-busy"); });
+  }
+
+  var mlPage = "days";
   function viewMl(main) {
+    var nav = el("nav", "toc trail-switch");
+    nav.setAttribute("aria-label", "Разделы курса");
+    [["days", "По дням"], ["course", "Весь курс"]].forEach(function (item) {
+      var a = el("a", "toc-pill", item[1]);
+      a.href = "#/ml/" + item[0];
+      if (item[0] === mlPage) a.setAttribute("aria-current", "page");
+      nav.appendChild(a);
+    });
+    main.appendChild(nav);
+    if (mlPage === "days") return mlDays(main);
     mlTrails(main);
     if (!ML_LISTKI) return;
     var docs = (DATA.tex || []).filter(isMl);
@@ -1648,13 +1727,7 @@
   function viewTrail(main, rest) {
     /* Задачник — часть вкладки «ИИ»: пришли по ссылке — подсвечена она,
        и «Назад» ведёт к ней, а не на первую вкладку. */
-    if (VIEW !== "ml") {
-      VIEW = "ml";
-      document.querySelectorAll(".tab").forEach(function (b) {
-        b.setAttribute("aria-selected", String(b.dataset.view === "ml"));
-      });
-      moveThumb();
-    }
+    selectMl();
     main.appendChild(backButton());
     var host = el("div");
     main.appendChild(host);
@@ -2145,6 +2218,11 @@
     var hash = decodeURI(location.hash.replace(/^#/, ""));
 
     if (QUERY) return viewSearch(main);
+    if (hash === "/ml/days" || hash === "/ml/course") {
+      selectMl();
+      mlPage = hash.slice(4);
+      return viewMl(main);
+    }
     if (hash.indexOf("/n/") === 0) return viewNote(main, hash.slice(3));
     if (hash.indexOf("/f/") === 0) return viewFile(main, hash.slice(3));
     if (hash.indexOf("/t/") === 0) return viewTrail(main, hash.slice(3));
@@ -2201,7 +2279,8 @@
       moveThumb();
       /* Смена вкладки из карточки возвращает в список: адрес меняется, и всё
          остальное доделает обработчик хеша. */
-      if (isDetail(location.hash)) { location.hash = "#/"; return; }
+      if (VIEW === "ml") { location.hash = "#/ml/" + mlPage; return; }
+      if (isDetail(location.hash) || location.hash.indexOf("#/ml/") === 0) { location.hash = "#/"; return; }
       swap("tab");
     });
   }

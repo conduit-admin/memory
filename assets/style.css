@@ -1667,6 +1667,14 @@ a.toc-pill { text-decoration: none; }
 .zad-files { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
 .zad-files-label { margin-right: 2px; color: var(--ink-muted); font-size: 15px; }
 
+.day-head, .day-files { display: flex; align-items: center; gap: 10px; padding: 6px 8px; }
+.day-head h3 { margin: 0; font-size: 19px; line-height: 1.3; }
+.day-files { flex-wrap: wrap; gap: 8px; }
+.day-note { margin: 4px 10px 10px; font-size: 15px; line-height: 1.5; }
+@media (max-width: 420px) {
+  .day-files .file-pill { padding: 0 9px; font-size: 14px; }
+}
+
 .file-pill {
   display: inline-flex;
   align-items: center;

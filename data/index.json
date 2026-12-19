@@ -1907,6 +1907,16 @@
    "size": 233532,
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
+  },
+  {
+   "path": "ml/listki/python/pandas-tables.pdf",
+   "folder": "ml/listki/python",
+   "title": "pandas-tables",
+   "kind": "pdf",
+   "pages": 18,
+   "size": 274294,
+   "date": "2026-12-19",
+   "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   }
  ],
  "tex": [
@@ -2467,6 +2477,16 @@
    "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/numpy-matrices.png"
+  },
+  {
+   "title": "Таблицы в pandas",
+   "tex": "pandas-tables.tex",
+   "group": "ml/listki/python",
+   "pdf": "ml/listki/python/pandas-tables.pdf",
+   "num": "",
+   "date": "2026-12-19",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   }
  ],
  "treyly": [
@@ -2492,8 +2512,8 @@
    "id": "data",
    "title": "Таблицы",
    "path": "ml/kontest/data/usloviya.md",
-   "date": "2026-12-12",
-   "n": 1,
+   "date": "2026-12-19",
+   "n": 4,
    "metki": [
     "группы",
     "даты",
