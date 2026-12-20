@@ -98,6 +98,18 @@ python kontest.py itog arrays
 `tables/rezultaty.json`. Задачи `data2`, `data3` и `data4` из блокнота
 оцениваются по 100 баллов каждая в задачнике «Таблицы».
 
+## День 3. Линейная регрессия
+
+Сохрани `day-03.pdf` и `day-03.ipynb` рядом с `kontest.py`.
+Для блокнота нужны NumPy, pandas, Matplotlib и scikit-learn.
+Установить их можно в ячейке блокнота командой
+`%pip install numpy pandas matplotlib scikit-learn`.
+
+В № 1–4 передавай в `submit` список чисел. Зачёты сохраняются в
+`regression/rezultaty.json`. Посмотри их командой `python kontest.py itog regression`.
+В № 5–6 сдавай CSV. Кнопка запуска всех ячеек не выполняет окончательную сдачу.
+Результаты `models3` и `models4` общие с задачником «Модели».
+
 ## Правила коротко
 
 - Пункты — латиницей: `a`, `b`, `c`. У задачи с одним ответом пункт
