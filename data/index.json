@@ -233,7 +233,7 @@
    "title": "ВсОШ по ИИ: этапы и формат",
    "fm": {
     "type": "plan",
-    "kratko": "ВсОШ по ИИ — все четыре этапа площадка, время, задачи, баллы, сколько нужно набрать",
+    "kratko": "ВсОШ по ИИ — все четыре этапа: площадка, время, задачи, баллы, сколько нужно набрать",
     "data": "2026-10-20"
    },
    "links": [
@@ -545,15 +545,6 @@
    "links": [
     "idei"
    ]
-  },
-  {
-   "path": "manim/media/golos/proba/isogonal_squares.md",
-   "folder": "manim/media/golos/proba",
-   "title": "Проба",
-   "fm": {
-    "type": "proba"
-   },
-   "links": []
   },
   {
    "path": "manim/projects/broken-stick-podgonka.md",
@@ -1524,9 +1515,9 @@
    "folder": "ml/listki/ml",
    "title": "ml-08-regression",
    "kind": "pdf",
-   "pages": 26,
-   "size": 373347,
-   "date": "2026-12-20",
+   "pages": 29,
+   "size": 395811,
+   "date": "2026-12-22",
    "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
   },
   {
@@ -1535,8 +1526,8 @@
    "title": "massivy",
    "kind": "pdf",
    "pages": 33,
-   "size": 414814,
-   "date": "2026-12-21",
+   "size": 415531,
+   "date": "2026-12-22",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
   {
@@ -1555,8 +1546,8 @@
    "title": "pandas-tables",
    "kind": "pdf",
    "pages": 44,
-   "size": 458435,
-   "date": "2026-12-21",
+   "size": 452589,
+   "date": "2026-12-22",
    "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   },
   {
@@ -2493,7 +2484,7 @@
    "group": "ml/listki/ml",
    "pdf": "ml/listki/ml/ml-08-regression.pdf",
    "num": "",
-   "date": "2026-12-20",
+   "date": "2026-12-22",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
   },
@@ -2503,7 +2494,7 @@
    "group": "ml/listki/python",
    "pdf": "ml/listki/python/massivy.pdf",
    "num": "",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
@@ -2523,7 +2514,7 @@
    "group": "ml/listki/python",
    "pdf": "ml/listki/python/pandas-tables.pdf",
    "num": "",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   },
