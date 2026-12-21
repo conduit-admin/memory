@@ -1560,6 +1560,16 @@
    "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   },
   {
+   "path": "ml/listki/python/regular-expressions.pdf",
+   "folder": "ml/listki/python",
+   "title": "regular-expressions",
+   "kind": "pdf",
+   "pages": 15,
+   "size": 333562,
+   "date": "2026-12-21",
+   "thumb": "data/thumbs/ml/listki/python/regular-expressions.png"
+  },
+  {
    "path": "tex/documents/channel/broken-stick.pdf",
    "folder": "tex/documents/channel",
    "title": "broken-stick",
@@ -2516,6 +2526,16 @@
    "date": "2026-12-20",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
+  },
+  {
+   "title": "Регулярные выражения",
+   "tex": "regular-expressions.tex",
+   "group": "ml/listki/python",
+   "pdf": "ml/listki/python/regular-expressions.pdf",
+   "num": "",
+   "date": "2026-12-21",
+   "vid": "Шпаргалка",
+   "thumb": "data/thumbs/ml/listki/python/regular-expressions.png"
   }
  ],
  "treyly": [
