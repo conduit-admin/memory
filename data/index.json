@@ -222,8 +222,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "проверка kontest.py",
-    "vsego": 13,
-    "resheno": 1
+    "vsego": 18,
+    "resheno": 2
    },
    "links": []
   },
@@ -1520,6 +1520,16 @@
    "thumb": "data/thumbs/ml/listki/ml/ml-07-trees.png"
   },
   {
+   "path": "ml/listki/ml/ml-08-regression.pdf",
+   "folder": "ml/listki/ml",
+   "title": "ml-08-regression",
+   "kind": "pdf",
+   "pages": 26,
+   "size": 373347,
+   "date": "2026-12-20",
+   "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
+  },
+  {
    "path": "ml/listki/python/massivy.pdf",
    "folder": "ml/listki/python",
    "title": "massivy",
@@ -1546,7 +1556,7 @@
    "kind": "pdf",
    "pages": 30,
    "size": 411412,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   },
   {
@@ -1926,16 +1936,6 @@
    "size": 233532,
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
-  },
-  {
-   "path": "ml/listki/ml/ml-08-regression.pdf",
-   "folder": "ml/listki/ml",
-   "title": "ml-08-regression",
-   "kind": "pdf",
-   "pages": 26,
-   "size": 373347,
-   "date": "2026-12-20",
-   "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
   }
  ],
  "tex": [
@@ -2478,6 +2478,16 @@
    "thumb": "data/thumbs/ml/listki/ml/ml-07-trees.png"
   },
   {
+   "title": "Линейная регрессия",
+   "tex": "ml-08-regression.tex",
+   "group": "ml/listki/ml",
+   "pdf": "ml/listki/ml/ml-08-regression.pdf",
+   "num": "",
+   "date": "2026-12-20",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
+  },
+  {
    "title": "Массивы в numpy",
    "tex": "massivy.tex",
    "group": "ml/listki/python",
@@ -2503,19 +2513,9 @@
    "group": "ml/listki/python",
    "pdf": "ml/listki/python/pandas-tables.pdf",
    "num": "",
-   "date": "2026-12-19",
-   "vid": "Урок",
-   "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
-  },
-  {
-   "title": "Линейная регрессия",
-   "tex": "ml-08-regression.tex",
-   "group": "ml/listki/ml",
-   "pdf": "ml/listki/ml/ml-08-regression.pdf",
-   "num": "",
    "date": "2026-12-20",
    "vid": "Урок",
-   "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
+   "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   }
  ],
  "treyly": [
