@@ -18,6 +18,15 @@
    python -m pip install pandas numpy
    ```
 
+## Примеры из учебников
+
+Скачай блокнот и запусти ячейки в Jupyter сверху вниз. Все данные уже внутри.
+Меняй по одному аргументу и сравнивай результат с исходным.
+
+- [День 1. Массивы в NumPy](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-01-examples.ipynb) · IPYNB
+- [День 2. Таблицы в pandas](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-02-examples.ipynb) · IPYNB
+- [День 3. Линейная регрессия](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-03-examples.ipynb) · IPYNB
+
 ## Как сдавать
 
 Открой терминал в папке с `kontest.py`:
