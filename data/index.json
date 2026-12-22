@@ -222,7 +222,7 @@
    "fm": {
     "type": "meta",
     "istochnik": "проверка kontest.py",
-    "vsego": 18,
+    "vsego": 19,
     "resheno": 2
    },
    "links": []
@@ -1525,7 +1525,7 @@
    "title": "ml-08-regression",
    "kind": "pdf",
    "pages": 29,
-   "size": 395811,
+   "size": 419100,
    "date": "2026-12-22",
    "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
   },
@@ -1535,7 +1535,7 @@
    "title": "massivy",
    "kind": "pdf",
    "pages": 33,
-   "size": 415531,
+   "size": 402830,
    "date": "2026-12-22",
    "thumb": "data/thumbs/ml/listki/python/massivy.png"
   },
@@ -1555,7 +1555,7 @@
    "title": "pandas-tables",
    "kind": "pdf",
    "pages": 44,
-   "size": 452589,
+   "size": 461383,
    "date": "2026-12-22",
    "thumb": "data/thumbs/ml/listki/python/pandas-tables.png"
   },
@@ -2573,8 +2573,8 @@
    "id": "models",
    "title": "Модели",
    "path": "ml/kontest/models/usloviya.md",
-   "date": "2026-12-20",
-   "n": 4,
+   "date": "2026-12-22",
+   "n": 5,
    "metki": [
     "регрессия",
     "MAPE",
