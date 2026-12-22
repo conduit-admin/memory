@@ -1659,6 +1659,15 @@
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
   },
   {
+   "path": "tex/documents/ege-spreadsheets.pdf",
+   "folder": "tex/documents",
+   "title": "ege-spreadsheets",
+   "kind": "pdf",
+   "pages": 16,
+   "size": 391923,
+   "date": "2026-12-22"
+  },
+  {
    "path": "tex/documents/elektromagnitnye-kolebaniya.pdf",
    "folder": "tex/documents",
    "title": "elektromagnitnye-kolebaniya",
@@ -1974,6 +1983,14 @@
    "num": "",
    "date": "2026-11-06",
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
+  },
+  {
+   "title": "Электронные таблицы в LibreOffice Calc. ЕГЭ по информатике",
+   "tex": "ege-spreadsheets.tex",
+   "group": "",
+   "pdf": "tex/documents/ege-spreadsheets.pdf",
+   "num": "",
+   "date": "2026-12-22"
   },
   {
    "title": "Электромагнитные колебания",
