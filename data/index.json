@@ -1659,15 +1659,6 @@
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
   },
   {
-   "path": "tex/documents/ege-spreadsheets.pdf",
-   "folder": "tex/documents",
-   "title": "ege-spreadsheets",
-   "kind": "pdf",
-   "pages": 28,
-   "size": 475670,
-   "date": "2026-12-22"
-  },
-  {
    "path": "tex/documents/elektromagnitnye-kolebaniya.pdf",
    "folder": "tex/documents",
    "title": "elektromagnitnye-kolebaniya",
@@ -1983,14 +1974,6 @@
    "num": "",
    "date": "2026-11-06",
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
-  },
-  {
-   "title": "Электронные таблицы в LibreOffice Calc. ЕГЭ по информатике",
-   "tex": "ege-spreadsheets.tex",
-   "group": "",
-   "pdf": "tex/documents/ege-spreadsheets.pdf",
-   "num": "",
-   "date": "2026-12-22"
   },
   {
    "title": "Электромагнитные колебания",
@@ -2533,6 +2516,15 @@
    "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/python/numpy-matrices.png"
+  },
+  {
+   "title": "pandas-read",
+   "tex": "pandas-read.tex",
+   "group": "ml/listki/python",
+   "pdf": "",
+   "num": "",
+   "date": "",
+   "vid": "Шпаргалка"
   },
   {
    "title": "Таблицы в pandas",
