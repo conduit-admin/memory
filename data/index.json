@@ -1550,6 +1550,15 @@
    "thumb": "data/thumbs/ml/listki/python/numpy-matrices.png"
   },
   {
+   "path": "ml/listki/python/pandas-read.pdf",
+   "folder": "ml/listki/python",
+   "title": "pandas-read",
+   "kind": "pdf",
+   "pages": 1,
+   "size": 131358,
+   "date": "2026-12-22"
+  },
+  {
    "path": "ml/listki/python/pandas-tables.pdf",
    "folder": "ml/listki/python",
    "title": "pandas-tables",
@@ -1657,6 +1666,15 @@
    "size": 245221,
    "date": "2026-11-06",
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
+  },
+  {
+   "path": "tex/documents/ege-spreadsheets.pdf",
+   "folder": "tex/documents",
+   "title": "ege-spreadsheets",
+   "kind": "pdf",
+   "pages": 13,
+   "size": 371728,
+   "date": "2026-12-22"
   },
   {
    "path": "tex/documents/elektromagnitnye-kolebaniya.pdf",
@@ -1974,6 +1992,15 @@
    "num": "",
    "date": "2026-11-06",
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
+  },
+  {
+   "title": "ЕГЭ по информатике Задания 3 и 9 в LibreOffice Calc",
+   "tex": "ege-spreadsheets.tex",
+   "group": "",
+   "pdf": "tex/documents/ege-spreadsheets.pdf",
+   "num": "",
+   "date": "2026-12-22",
+   "vid": "ЕГЭ по информатике"
   },
   {
    "title": "Электромагнитные колебания",
@@ -2521,9 +2548,9 @@
    "title": "pandas-read",
    "tex": "pandas-read.tex",
    "group": "ml/listki/python",
-   "pdf": "",
+   "pdf": "ml/listki/python/pandas-read.pdf",
    "num": "",
-   "date": "",
+   "date": "2026-12-22",
    "vid": "Шпаргалка"
   },
   {
