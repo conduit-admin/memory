@@ -1727,6 +1727,15 @@
    "date": "2026-09-10"
   },
   {
+   "path": "tex/documents/triangle-integral.pdf",
+   "folder": "tex/documents",
+   "title": "triangle-integral",
+   "kind": "pdf",
+   "pages": 1,
+   "size": 102006,
+   "date": "2026-12-23"
+  },
+  {
    "path": "tex/documents/waves.pdf",
    "folder": "tex/documents",
    "title": "waves",
@@ -2036,6 +2045,14 @@
    "pdf": "tex/documents/oscillations.pdf",
    "num": "",
    "date": "2026-09-10"
+  },
+  {
+   "title": "Интеграл как площадь",
+   "tex": "triangle-integral.tex",
+   "group": "",
+   "pdf": "tex/documents/triangle-integral.pdf",
+   "num": "",
+   "date": "2026-12-23"
   },
   {
    "title": "Волны",
