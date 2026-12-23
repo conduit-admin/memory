@@ -1688,6 +1688,15 @@
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
   },
   {
+   "path": "tex/documents/integral-two-proofs.pdf",
+   "folder": "tex/documents",
+   "title": "integral-two-proofs",
+   "kind": "pdf",
+   "pages": 2,
+   "size": 117187,
+   "date": "2026-12-23"
+  },
+  {
    "path": "tex/documents/integraly-kr.pdf",
    "folder": "tex/documents",
    "title": "integraly-kr",
@@ -2019,6 +2028,14 @@
    "num": "",
    "date": "2026-12-08",
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
+  },
+  {
+   "title": "Интеграл как площадь",
+   "tex": "integral-two-proofs.tex",
+   "group": "",
+   "pdf": "tex/documents/integral-two-proofs.pdf",
+   "num": "",
+   "date": "2026-12-23"
   },
   {
    "title": "Определённые интегралы",
