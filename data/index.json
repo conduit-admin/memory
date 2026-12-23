@@ -51,8 +51,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "матцентр",
-    "vsego": 191,
-    "resheno": 138
+    "vsego": 198,
+    "resheno": 143
    },
    "links": []
   },
@@ -1478,6 +1478,15 @@
    "pages": 0,
    "size": 97261,
    "date": "2026-12-19"
+  },
+  {
+   "path": "math/problem-sets/seriya-25.pdf",
+   "folder": "math/problem-sets",
+   "title": "seriya-25",
+   "kind": "pdf",
+   "pages": 0,
+   "size": 144992,
+   "date": "2026-12-23"
   },
   {
    "path": "ml/listki/math/math-02-bayes.pdf",
