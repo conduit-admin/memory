@@ -1698,6 +1698,15 @@
    "thumb": "data/thumbs/tex/documents/integraly-kr.png"
   },
   {
+   "path": "tex/documents/inversion-integral.pdf",
+   "folder": "tex/documents",
+   "title": "inversion-integral",
+   "kind": "pdf",
+   "pages": 1,
+   "size": 105991,
+   "date": "2026-12-23"
+  },
+  {
    "path": "tex/documents/kolebaniya-zachet.pdf",
    "folder": "tex/documents",
    "title": "kolebaniya-zachet",
@@ -2019,6 +2028,14 @@
    "num": "",
    "date": "2026-10-10",
    "thumb": "data/thumbs/tex/documents/integraly-kr.png"
+  },
+  {
+   "title": "Интеграл и инверсия",
+   "tex": "inversion-integral.tex",
+   "group": "",
+   "pdf": "tex/documents/inversion-integral.pdf",
+   "num": "",
+   "date": "2026-12-23"
   },
   {
    "title": "Колебания",
