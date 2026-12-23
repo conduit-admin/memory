@@ -1688,15 +1688,6 @@
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
   },
   {
-   "path": "tex/documents/integral-two-proofs.pdf",
-   "folder": "tex/documents",
-   "title": "integral-two-proofs",
-   "kind": "pdf",
-   "pages": 3,
-   "size": 151298,
-   "date": "2026-12-23"
-  },
-  {
    "path": "tex/documents/integraly-kr.pdf",
    "folder": "tex/documents",
    "title": "integraly-kr",
@@ -1712,7 +1703,7 @@
    "title": "inversion-integral",
    "kind": "pdf",
    "pages": 1,
-   "size": 105991,
+   "size": 117945,
    "date": "2026-12-23"
   },
   {
@@ -1743,15 +1734,6 @@
    "pages": 9,
    "size": 339969,
    "date": "2026-09-10"
-  },
-  {
-   "path": "tex/documents/triangle-integral.pdf",
-   "folder": "tex/documents",
-   "title": "triangle-integral",
-   "kind": "pdf",
-   "pages": 1,
-   "size": 102006,
-   "date": "2026-12-23"
   },
   {
    "path": "tex/documents/waves.pdf",
@@ -2030,15 +2012,6 @@
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
   },
   {
-   "title": "Интеграл и инверсия",
-   "tex": "integral-two-proofs.tex",
-   "group": "",
-   "pdf": "tex/documents/integral-two-proofs.pdf",
-   "num": "",
-   "date": "2026-12-23",
-   "vid": "Инверсия и интегралы"
-  },
-  {
    "title": "Определённые интегралы",
    "tex": "integraly-kr.tex",
    "group": "",
@@ -2080,14 +2053,6 @@
    "pdf": "tex/documents/oscillations.pdf",
    "num": "",
    "date": "2026-09-10"
-  },
-  {
-   "title": "Интеграл как площадь",
-   "tex": "triangle-integral.tex",
-   "group": "",
-   "pdf": "tex/documents/triangle-integral.pdf",
-   "num": "",
-   "date": "2026-12-23"
   },
   {
    "title": "Волны",
