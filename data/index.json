@@ -1692,8 +1692,8 @@
    "folder": "tex/documents",
    "title": "integral-two-proofs",
    "kind": "pdf",
-   "pages": 2,
-   "size": 137028,
+   "pages": 3,
+   "size": 151298,
    "date": "2026-12-23"
   },
   {
@@ -2030,12 +2030,13 @@
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
   },
   {
-   "title": "Интеграл как площадь",
+   "title": "Интеграл и инверсия",
    "tex": "integral-two-proofs.tex",
    "group": "",
    "pdf": "tex/documents/integral-two-proofs.pdf",
    "num": "",
-   "date": "2026-12-23"
+   "date": "2026-12-23",
+   "vid": "Инверсия и интегралы"
   },
   {
    "title": "Определённые интегралы",
