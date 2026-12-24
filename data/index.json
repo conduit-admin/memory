@@ -1789,8 +1789,8 @@
    "folder": "tutoring/listki",
    "title": "coloring-razbor",
    "kind": "pdf",
-   "pages": 5,
-   "size": 100367,
+   "pages": 6,
+   "size": 106769,
    "date": "2026-12-24",
    "thumb": "data/thumbs/tutoring/listki/coloring-razbor.png"
   },
@@ -1799,8 +1799,8 @@
    "folder": "tutoring/listki",
    "title": "coloring",
    "kind": "pdf",
-   "pages": 2,
-   "size": 72063,
+   "pages": 4,
+   "size": 113531,
    "date": "2026-12-24",
    "thumb": "data/thumbs/tutoring/listki/coloring.png"
   },
@@ -2184,7 +2184,7 @@
    "thumb": "data/thumbs/tutoring/listki/angle-chasing-razbor.png"
   },
   {
-   "title": "Раскраски",
+   "title": "Раскраски и принцип Дирихле",
    "tex": "coloring.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/coloring.pdf",
@@ -2193,7 +2193,7 @@
    "thumb": "data/thumbs/tutoring/listki/coloring.png"
   },
   {
-   "title": "Раскраски",
+   "title": "Раскраски и принцип Дирихле",
    "tex": "coloring-razbor.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/coloring-razbor.pdf",
