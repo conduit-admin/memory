@@ -1785,6 +1785,26 @@
    "thumb": "data/thumbs/tutoring/listki/angle-chasing.png"
   },
   {
+   "path": "tutoring/listki/coloring-extra-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "coloring-extra-razbor",
+   "kind": "pdf",
+   "pages": 7,
+   "size": 164468,
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/tutoring/listki/coloring-extra-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/coloring-extra.pdf",
+   "folder": "tutoring/listki",
+   "title": "coloring-extra",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 115545,
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/tutoring/listki/coloring-extra.png"
+  },
+  {
    "path": "tutoring/listki/coloring-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "coloring-razbor",
@@ -2191,6 +2211,25 @@
    "num": "",
    "date": "2026-12-24",
    "thumb": "data/thumbs/tutoring/listki/coloring.png"
+  },
+  {
+   "title": "Раскраски и принцип Дирихле Дополнительные задачи",
+   "tex": "coloring-extra.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/coloring-extra.pdf",
+   "num": "",
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/tutoring/listki/coloring-extra.png"
+  },
+  {
+   "title": "Раскраски и принцип Дирихле Дополнительные задачи",
+   "tex": "coloring-extra-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/coloring-extra-razbor.pdf",
+   "num": "",
+   "date": "2026-12-24",
+   "vid": "Разбор",
+   "thumb": "data/thumbs/tutoring/listki/coloring-extra-razbor.png"
   },
   {
    "title": "Раскраски и принцип Дирихле",
