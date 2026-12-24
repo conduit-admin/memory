@@ -1539,6 +1539,16 @@
    "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
   },
   {
+   "path": "ml/listki/ml/ml-09-classification.pdf",
+   "folder": "ml/listki/ml",
+   "title": "ml-09-classification",
+   "kind": "pdf",
+   "pages": 15,
+   "size": 291714,
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/ml/listki/ml/ml-09-classification.png"
+  },
+  {
    "path": "ml/listki/python/massivy.pdf",
    "folder": "ml/listki/python",
    "title": "massivy",
@@ -1973,6 +1983,15 @@
    "size": 233532,
    "date": "2026-11-30",
    "thumb": "data/thumbs/tutoring/listki/trial-olympiad-9-11.png"
+  },
+  {
+   "path": "assets/ml-examples/day-04-practice.pdf",
+   "folder": "assets/ml-examples",
+   "title": "day-04-practice",
+   "kind": "pdf",
+   "pages": 7,
+   "size": 710064,
+   "date": "2026-12-24"
   }
  ],
  "tex": [
@@ -2533,6 +2552,16 @@
    "thumb": "data/thumbs/ml/listki/ml/ml-08-regression.png"
   },
   {
+   "title": "Классификация",
+   "tex": "ml-09-classification.tex",
+   "group": "ml/listki/ml",
+   "pdf": "ml/listki/ml/ml-09-classification.pdf",
+   "num": "",
+   "date": "2026-12-24",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/ml/ml-09-classification.png"
+  },
+  {
    "title": "Массивы в NumPy",
    "tex": "massivy.tex",
    "group": "ml/listki/python",
@@ -2587,8 +2616,8 @@
    "id": "math",
    "title": "Математика",
    "path": "ml/kontest/math/usloviya.md",
-   "date": "2026-12-12",
-   "n": 10,
+   "date": "2026-12-24",
+   "n": 12,
    "metki": [
     "линейные модели",
     "метрики",
@@ -2598,7 +2627,8 @@
     "понижение размерности",
     "валидация",
     "нейросети",
-    "счёт"
+    "счёт",
+    "классификация"
    ]
   },
   {
@@ -2617,12 +2647,13 @@
    "id": "models",
    "title": "Модели",
    "path": "ml/kontest/models/usloviya.md",
-   "date": "2026-12-22",
-   "n": 5,
+   "date": "2026-12-24",
+   "n": 6,
    "metki": [
     "регрессия",
     "MAPE",
     "классификация",
+    "accuracy",
     "MAE",
     "RMSE"
    ]

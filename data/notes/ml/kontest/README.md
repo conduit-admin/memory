@@ -26,6 +26,7 @@
 - [День 1. Массивы в NumPy](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-01-examples.ipynb) · IPYNB
 - [День 2. Таблицы в pandas](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-02-examples.ipynb) · IPYNB
 - [День 3. Линейная регрессия](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-03-examples.ipynb) · IPYNB
+- [День 4. Классификация](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-04-examples.ipynb) · IPYNB
 
 ## Как сдавать
 
@@ -122,6 +123,24 @@ python kontest.py itog arrays
 Условия № 5–6 (`models3`, `models4`) находятся в задачнике «Модели».
 Данные лежат в `models/dannye/`. Сдавай прогнозы файлом CSV через `kontest.py`.
 
+## День 4. Классификация
+
+Сохрани `day-04.pdf` и `day-04.ipynb` рядом с `kontest.py`.
+Для работы в блокноте установи `%pip install numpy scikit-learn`.
+В № 1–8 передавай в `submit` список чисел. Дробные ответы округляй
+до трёх знаков после запятой. Зачёты покажет `python kontest.py itog classification`.
+
+[Условия D, E и H без решений](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-04-practice.pdf) · PDF
+
+- D (`models6`). Таблицы и шаблон ответа лежат в `models/dannye/models6/`.
+  В архиве дан только шаблон с нулями. Базовое решение из описания в PDF пропущено.
+  Проверь свой файл командой `python kontest.py models6 answer.csv`.
+  Окончательная сдача `python kontest.py final models6 answer.csv` доступна один раз.
+- E (`math11`). Рисунки лежат в `math/dannye/math11/`.
+  Сдай три числа через пробел с шестью знаками после точки командой `python kontest.py math11 <первое> <второе> <третье>`.
+- H (`math12`). Сдай программу командой `python kontest.py math12 solution.py`.
+  Для местной проверки подготовлены 50 тренировочных тестов.
+
 ## Правила коротко
 
 - Пункты — латиницей: `a`, `b`, `c`. У задачи с одним ответом пункт
@@ -140,7 +159,7 @@ python kontest.py itog arrays
   или «не подходит», не говоря, что не так. Засчитывается лучшая
   посылка.
 - Программа читает стандартный ввод и пишет в стандартный вывод.
-  Засчитывается лучшая посылка; примеры из условия идут первыми и баллов
+  Засчитывается лучшая посылка, у `math12` — последняя. Примеры из условия идут первыми и баллов
   не дают. Вердикты: `OK`, `WA` — неверный ответ, `TL` — дольше
   ограничения времени, `RE` — программа упала. Тесты строятся на месте
   при первой посылке задачи и лежат в папке `.cache`.
