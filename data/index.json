@@ -1785,6 +1785,26 @@
    "thumb": "data/thumbs/tutoring/listki/angle-chasing.png"
   },
   {
+   "path": "tutoring/listki/coloring-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "coloring-razbor",
+   "kind": "pdf",
+   "pages": 5,
+   "size": 100367,
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/tutoring/listki/coloring-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/coloring.pdf",
+   "folder": "tutoring/listki",
+   "title": "coloring",
+   "kind": "pdf",
+   "pages": 2,
+   "size": 72063,
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/tutoring/listki/coloring.png"
+  },
+  {
    "path": "tutoring/listki/counting-extra-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "counting-extra-razbor",
@@ -2162,6 +2182,25 @@
    "num": "",
    "date": "2026-12-03",
    "thumb": "data/thumbs/tutoring/listki/angle-chasing-razbor.png"
+  },
+  {
+   "title": "Раскраски",
+   "tex": "coloring.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/coloring.pdf",
+   "num": "",
+   "date": "2026-12-24",
+   "thumb": "data/thumbs/tutoring/listki/coloring.png"
+  },
+  {
+   "title": "Раскраски",
+   "tex": "coloring-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/coloring-razbor.pdf",
+   "num": "",
+   "date": "2026-12-24",
+   "vid": "Разбор",
+   "thumb": "data/thumbs/tutoring/listki/coloring-razbor.png"
   },
   {
    "title": "Комбинаторный подсчёт",
