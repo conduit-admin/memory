@@ -1945,6 +1945,26 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
+   "path": "tutoring/listki/parabola-symmetry-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "parabola-symmetry-razbor",
+   "kind": "pdf",
+   "pages": 7,
+   "size": 130367,
+   "date": "2026-12-26",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/parabola-symmetry.pdf",
+   "folder": "tutoring/listki",
+   "title": "parabola-symmetry",
+   "kind": "pdf",
+   "pages": 4,
+   "size": 136731,
+   "date": "2026-12-26",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry.png"
+  },
+  {
    "path": "tutoring/listki/pigeonhole-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "pigeonhole-razbor",
@@ -2351,6 +2371,25 @@
    "num": "",
    "date": "2026-11-25",
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
+  },
+  {
+   "title": "Симметрия параболы",
+   "tex": "parabola-symmetry.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/parabola-symmetry.pdf",
+   "num": "",
+   "date": "2026-12-26",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry.png"
+  },
+  {
+   "title": "Симметрия параболы",
+   "tex": "parabola-symmetry-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/parabola-symmetry-razbor.pdf",
+   "num": "",
+   "date": "2026-12-26",
+   "vid": "Разбор",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-razbor.png"
   },
   {
    "title": "Принцип Дирихле",
