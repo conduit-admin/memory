@@ -1945,6 +1945,26 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz.png"
   },
   {
+   "path": "tutoring/listki/parabola-symmetry-extra-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "parabola-symmetry-extra-razbor",
+   "kind": "pdf",
+   "pages": 7,
+   "size": 178677,
+   "date": "2026-12-26",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-extra-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/parabola-symmetry-extra.pdf",
+   "folder": "tutoring/listki",
+   "title": "parabola-symmetry-extra",
+   "kind": "pdf",
+   "pages": 3,
+   "size": 117181,
+   "date": "2026-12-26",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-extra.png"
+  },
+  {
    "path": "tutoring/listki/parabola-symmetry-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "parabola-symmetry-razbor",
@@ -2380,6 +2400,25 @@
    "num": "",
    "date": "2026-12-26",
    "thumb": "data/thumbs/tutoring/listki/parabola-symmetry.png"
+  },
+  {
+   "title": "Квадратный трёхчлен в олимпиадных задачах Дополнительные задачи",
+   "tex": "parabola-symmetry-extra.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/parabola-symmetry-extra.pdf",
+   "num": "",
+   "date": "2026-12-26",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-extra.png"
+  },
+  {
+   "title": "Квадратный трёхчлен в олимпиадных задачах Дополнительные задачи",
+   "tex": "parabola-symmetry-extra-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/parabola-symmetry-extra-razbor.pdf",
+   "num": "",
+   "date": "2026-12-26",
+   "vid": "Разбор",
+   "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-extra-razbor.png"
   },
   {
    "title": "Квадратный трёхчлен в олимпиадных задачах",

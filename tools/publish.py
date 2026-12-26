@@ -168,6 +168,8 @@ REPETITORSTVO = frozenset((
     "tutoring/listki/coloring-extra-razbor.pdf",
     "tutoring/listki/parabola-symmetry.pdf",
     "tutoring/listki/parabola-symmetry-razbor.pdf",
+    "tutoring/listki/parabola-symmetry-extra.pdf",
+    "tutoring/listki/parabola-symmetry-extra-razbor.pdf",
 ))
 
 # Служебное и черновое наружу не идёт вовсе — этого нет и в белом списке,
