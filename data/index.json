@@ -1949,8 +1949,8 @@
    "folder": "tutoring/listki",
    "title": "parabola-symmetry-razbor",
    "kind": "pdf",
-   "pages": 7,
-   "size": 130367,
+   "pages": 9,
+   "size": 147846,
    "date": "2026-12-26",
    "thumb": "data/thumbs/tutoring/listki/parabola-symmetry-razbor.png"
   },
@@ -1959,8 +1959,8 @@
    "folder": "tutoring/listki",
    "title": "parabola-symmetry",
    "kind": "pdf",
-   "pages": 4,
-   "size": 136731,
+   "pages": 5,
+   "size": 152825,
    "date": "2026-12-26",
    "thumb": "data/thumbs/tutoring/listki/parabola-symmetry.png"
   },
@@ -2373,7 +2373,7 @@
    "thumb": "data/thumbs/tutoring/listki/municipal-mix-dz-razbor.png"
   },
   {
-   "title": "Симметрия параболы",
+   "title": "Квадратный трёхчлен в олимпиадных задачах",
    "tex": "parabola-symmetry.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/parabola-symmetry.pdf",
@@ -2382,7 +2382,7 @@
    "thumb": "data/thumbs/tutoring/listki/parabola-symmetry.png"
   },
   {
-   "title": "Симметрия параболы",
+   "title": "Квадратный трёхчлен в олимпиадных задачах",
    "tex": "parabola-symmetry-razbor.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/parabola-symmetry-razbor.pdf",
