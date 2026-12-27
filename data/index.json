@@ -1914,6 +1914,26 @@
    "thumb": "data/thumbs/tutoring/listki/gcd.png"
   },
   {
+   "path": "tutoring/listki/mixed-practice-razbor.pdf",
+   "folder": "tutoring/listki",
+   "title": "mixed-practice-razbor",
+   "kind": "pdf",
+   "pages": 9,
+   "size": 165083,
+   "date": "2026-12-27",
+   "thumb": "data/thumbs/tutoring/listki/mixed-practice-razbor.png"
+  },
+  {
+   "path": "tutoring/listki/mixed-practice.pdf",
+   "folder": "tutoring/listki",
+   "title": "mixed-practice",
+   "kind": "pdf",
+   "pages": 4,
+   "size": 142245,
+   "date": "2026-12-27",
+   "thumb": "data/thumbs/tutoring/listki/mixed-practice.png"
+  },
+  {
    "path": "tutoring/listki/municipal-mix-dz-02-razbor.pdf",
    "folder": "tutoring/listki",
    "title": "municipal-mix-dz-02-razbor",
@@ -2381,6 +2401,25 @@
    "num": "",
    "date": "2026-12-08",
    "thumb": "data/thumbs/tutoring/listki/gcd-razbor.png"
+  },
+  {
+   "title": "Разнобой, серия 3",
+   "tex": "mixed-practice.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/mixed-practice.pdf",
+   "num": "",
+   "date": "2026-12-27",
+   "thumb": "data/thumbs/tutoring/listki/mixed-practice.png"
+  },
+  {
+   "title": "Разнобой, серия 3",
+   "tex": "mixed-practice-razbor.tex",
+   "group": "tutoring",
+   "pdf": "tutoring/listki/mixed-practice-razbor.pdf",
+   "num": "",
+   "date": "2026-12-27",
+   "vid": "Разбор",
+   "thumb": "data/thumbs/tutoring/listki/mixed-practice-razbor.png"
   },
   {
    "title": "Разнобой к муниципальному этапу",

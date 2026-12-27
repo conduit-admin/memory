@@ -154,6 +154,8 @@ REPETITORSTVO = frozenset((
     "tutoring/listki/gcd-razbor.pdf",
     "tutoring/listki/technique.pdf",
     "tutoring/listki/technique-razbor.pdf",
+    "tutoring/listki/mixed-practice.pdf",
+    "tutoring/listki/mixed-practice-razbor.pdf",
     "tutoring/listki/angle-chasing.pdf",
     "tutoring/listki/angle-chasing-razbor.pdf",
     "tutoring/listki/tangents.pdf",
