@@ -1919,7 +1919,7 @@
    "title": "mixed-practice-razbor",
    "kind": "pdf",
    "pages": 9,
-   "size": 165083,
+   "size": 135681,
    "date": "2026-12-27",
    "thumb": "data/thumbs/tutoring/listki/mixed-practice-razbor.png"
   },
@@ -1929,7 +1929,7 @@
    "title": "mixed-practice",
    "kind": "pdf",
    "pages": 4,
-   "size": 142245,
+   "size": 145572,
    "date": "2026-12-27",
    "thumb": "data/thumbs/tutoring/listki/mixed-practice.png"
   },
@@ -2403,16 +2403,17 @@
    "thumb": "data/thumbs/tutoring/listki/gcd-razbor.png"
   },
   {
-   "title": "Разнобой, серия 3",
+   "title": "Комбинаторика Разные идеи",
    "tex": "mixed-practice.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/mixed-practice.pdf",
    "num": "",
    "date": "2026-12-27",
+   "vid": "Комбинаторика",
    "thumb": "data/thumbs/tutoring/listki/mixed-practice.png"
   },
   {
-   "title": "Разнобой, серия 3",
+   "title": "Комбинаторика Разные идеи",
    "tex": "mixed-practice-razbor.tex",
    "group": "tutoring",
    "pdf": "tutoring/listki/mixed-practice-razbor.pdf",
