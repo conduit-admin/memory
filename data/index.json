@@ -222,8 +222,8 @@
    "fm": {
     "type": "meta",
     "istochnik": "проверка kontest.py",
-    "vsego": 19,
-    "resheno": 2
+    "vsego": 22,
+    "resheno": 4
    },
    "links": []
   },
@@ -233,7 +233,7 @@
    "title": "ВсОШ по ИИ: этапы и формат",
    "fm": {
     "type": "plan",
-    "kratko": "ВсОШ по ИИ — все четыре этапа площадка, время, задачи, баллы, сколько нужно набрать",
+    "kratko": "ВсОШ по ИИ — все четыре этапа: площадка, время, задачи, баллы, сколько нужно набрать",
     "data": "2026-10-20"
    },
    "links": [
@@ -545,15 +545,6 @@
    "links": [
     "idei"
    ]
-  },
-  {
-   "path": "manim/media/golos/proba/isogonal_squares.md",
-   "folder": "manim/media/golos/proba",
-   "title": "Проба",
-   "fm": {
-    "type": "proba"
-   },
-   "links": []
   },
   {
    "path": "manim/projects/broken-stick-podgonka.md",
@@ -1687,6 +1678,15 @@
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
   },
   {
+   "path": "tex/documents/ege-rhetoric.pdf",
+   "folder": "tex/documents",
+   "title": "ege-rhetoric",
+   "kind": "pdf",
+   "pages": 2,
+   "size": 134840,
+   "date": "2026-12-25"
+  },
+  {
    "path": "tex/documents/elektromagnitnye-kolebaniya.pdf",
    "folder": "tex/documents",
    "title": "elektromagnitnye-kolebaniya",
@@ -1705,6 +1705,15 @@
    "size": 221659,
    "date": "2026-12-08",
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
+  },
+  {
+   "path": "tex/documents/greek-roots.pdf",
+   "folder": "tex/documents",
+   "title": "greek-roots",
+   "kind": "pdf",
+   "pages": 1,
+   "size": 51809,
+   "date": "2026-12-25"
   },
   {
    "path": "tex/documents/integraly-kr.pdf",
@@ -2102,6 +2111,15 @@
    "thumb": "data/thumbs/tex/documents/dvoynye-predely.png"
   },
   {
+   "title": "Этимология 6pt to >'etumon истинный смысл [18pt] $+$ -log'ia учение [22pt] $ $ >",
+   "tex": "ege-rhetoric.tex",
+   "group": "",
+   "pdf": "tex/documents/ege-rhetoric.pdf",
+   "num": "",
+   "date": "2026-12-25",
+   "vid": "Этимология"
+  },
+  {
    "title": "Электромагнитные колебания",
    "tex": "elektromagnitnye-kolebaniya.tex",
    "group": "",
@@ -2118,6 +2136,14 @@
    "num": "",
    "date": "2026-12-08",
    "thumb": "data/thumbs/tex/documents/em-waves-problems.png"
+  },
+  {
+   "title": "greek-roots",
+   "tex": "greek-roots.tex",
+   "group": "",
+   "pdf": "tex/documents/greek-roots.pdf",
+   "num": "",
+   "date": "2026-12-25"
   },
   {
    "title": "Определённые интегралы",

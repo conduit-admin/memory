@@ -102,7 +102,7 @@
   --plat-side: #8B92A0;
   --plate-count: rgba(20, 17, 24, 0.62);
   --paper: #FFFFFF;
-  --page-rays: url("luchi.svg?v=dac848dc");
+  --page-rays: url("luchi.svg?v=3d267f30");
 
 
   /* Краски разделов прежнего набора сведены к строгому: разделы различаются
@@ -1859,7 +1859,7 @@ a.toc-pill { text-decoration: none; }
   --coal: #000000;
   --veil: rgba(0, 0, 0, 0.92);
   --skel: rgba(255, 255, 255, 0.08);
-  --page-rays: url("luchi-dark.svg?v=1d0338bc");
+  --page-rays: url("luchi-dark.svg?v=fceeaffc");
 
   --s8: #9A95A3;
 }
