@@ -27,6 +27,7 @@
 - [День 2. Таблицы в pandas](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-02-examples.ipynb) · IPYNB
 - [День 3. Линейная регрессия](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-03-examples.ipynb) · IPYNB
 - [День 4. Классификация](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-04-examples.ipynb) · IPYNB
+- [День 5. Вероятность и матрицы](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-05-examples.ipynb) · IPYNB
 
 ## Как сдавать
 
@@ -141,6 +142,13 @@ python kontest.py itog arrays
   Сдай три числа через пробел с шестью знаками после точки командой `python kontest.py math11 <первое> <второе> <третье>`.
 - H (`math12`). Сдай программу командой `python kontest.py math12 solution.py`.
   Для местной проверки подготовлены 50 тренировочных тестов.
+
+## День 5. Вероятность и матрицы
+
+Положи `day-05.pdf` и `day-05.ipynb` рядом с `kontest.py`.
+Для примеров нужен NumPy. В каждом из пяти упражнений замени `...`
+в вызове `submit` одним целым числом или точной дробью в кавычках.
+Проверить зачёты можно командой `python kontest.py itog transitions`.
 
 ## Правила коротко
 

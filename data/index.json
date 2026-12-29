@@ -1490,6 +1490,16 @@
    "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
   },
   {
+   "path": "ml/listki/math/math-03-transitions.pdf",
+   "folder": "ml/listki/math",
+   "title": "math-03-transitions",
+   "kind": "pdf",
+   "pages": 15,
+   "size": 321369,
+   "date": "2026-12-29",
+   "thumb": "data/thumbs/ml/listki/math/math-03-transitions.png"
+  },
+  {
    "path": "ml/listki/ml/ml-01-intro.pdf",
    "folder": "ml/listki/ml",
    "title": "ml-01-intro",
@@ -2732,6 +2742,16 @@
    "date": "2026-12-13",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
+  },
+  {
+   "title": "Вероятность и матрицы",
+   "tex": "math-03-transitions.tex",
+   "group": "ml/listki/math",
+   "pdf": "ml/listki/math/math-03-transitions.pdf",
+   "num": "",
+   "date": "2026-12-29",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/math/math-03-transitions.png"
   },
   {
    "title": "Как устроено машинное обучение",
