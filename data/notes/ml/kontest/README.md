@@ -27,7 +27,7 @@
 - [День 2. Таблицы в pandas](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-02-examples.ipynb) · IPYNB
 - [День 3. Линейная регрессия](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-03-examples.ipynb) · IPYNB
 - [День 4. Классификация](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-04-examples.ipynb) · IPYNB
-- [День 5. Вероятность и матрицы](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-05-examples.ipynb) · IPYNB
+- [День 5. Деревья и бустинг](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-05-examples.ipynb) · IPYNB
 
 ## Как сдавать
 
@@ -143,12 +143,18 @@ python kontest.py itog arrays
 - H (`math12`). Сдай программу командой `python kontest.py math12 solution.py`.
   Для местной проверки подготовлены 50 тренировочных тестов.
 
-## День 5. Вероятность и матрицы
+## День 5. Деревья и бустинг
 
 Положи `day-05.pdf` и `day-05.ipynb` рядом с `kontest.py`.
-Для примеров нужен NumPy. В каждом из пяти упражнений замени `...`
-в вызове `submit` одним целым числом или точной дробью в кавычках.
-Проверить зачёты можно командой `python kontest.py itog transitions`.
+В Jupyter установи `%pip install numpy pandas "scikit-learn>=1.4" catboost`.
+Примеры проверены на Python 3.12 с CatBoost 1.2.10. Внешние таблицы
+для примеров и восьми упражнений не нужны.
+
+Запусти первую ячейку и данные выбранного упражнения. В `submit`
+замени `...` списком чисел или именем переменной. Округляй дробные
+результаты до трёх знаков после запятой только в конце.
+Зачёты хранятся в `boosting/rezultaty.json`. Посмотри их командой
+`python kontest.py itog boosting`.
 
 ## Правила коротко
 

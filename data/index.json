@@ -1490,16 +1490,6 @@
    "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
   },
   {
-   "path": "ml/listki/math/math-03-transitions.pdf",
-   "folder": "ml/listki/math",
-   "title": "math-03-transitions",
-   "kind": "pdf",
-   "pages": 34,
-   "size": 448238,
-   "date": "2026-12-30",
-   "thumb": "data/thumbs/ml/listki/math/math-03-transitions.png"
-  },
-  {
    "path": "ml/listki/ml/ml-01-intro.pdf",
    "folder": "ml/listki/ml",
    "title": "ml-01-intro",
@@ -1548,6 +1538,16 @@
    "size": 291714,
    "date": "2026-12-24",
    "thumb": "data/thumbs/ml/listki/ml/ml-09-classification.png"
+  },
+  {
+   "path": "ml/listki/ml/ml-10-boosting.pdf",
+   "folder": "ml/listki/ml",
+   "title": "ml-10-boosting",
+   "kind": "pdf",
+   "pages": 37,
+   "size": 512411,
+   "date": "2026-12-30",
+   "thumb": "data/thumbs/ml/listki/ml/ml-10-boosting.png"
   },
   {
    "path": "ml/listki/python/massivy.pdf",
@@ -2744,16 +2744,6 @@
    "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
   },
   {
-   "title": "Вероятность и матрицы",
-   "tex": "math-03-transitions.tex",
-   "group": "ml/listki/math",
-   "pdf": "ml/listki/math/math-03-transitions.pdf",
-   "num": "",
-   "date": "2026-12-30",
-   "vid": "Урок",
-   "thumb": "data/thumbs/ml/listki/math/math-03-transitions.png"
-  },
-  {
    "title": "Как устроено машинное обучение",
    "tex": "ml-01-intro.tex",
    "group": "ml/listki/ml",
@@ -2802,6 +2792,16 @@
    "date": "2026-12-24",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/ml/ml-09-classification.png"
+  },
+  {
+   "title": "Деревья и бустинг",
+   "tex": "ml-10-boosting.tex",
+   "group": "ml/listki/ml",
+   "pdf": "ml/listki/ml/ml-10-boosting.pdf",
+   "num": "",
+   "date": "2026-12-30",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/ml/ml-10-boosting.png"
   },
   {
    "title": "Массивы в NumPy",
