@@ -28,6 +28,7 @@
 - [День 3. Линейная регрессия](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-03-examples.ipynb) · IPYNB
 - [День 4. Классификация](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-04-examples.ipynb) · IPYNB
 - [День 5. Деревья и бустинг](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-05-examples.ipynb) · IPYNB
+- [День 6. Кластеризация](https://conduit-admin.github.io/memory/data/notes/assets/ml-examples/day-06-examples.ipynb) · IPYNB
 
 ## Как сдавать
 
@@ -155,6 +156,15 @@ python kontest.py itog arrays
 результаты до трёх знаков после запятой только в конце.
 Зачёты хранятся в `boosting/rezultaty.json`. Посмотри их командой
 `python kontest.py itog boosting`.
+
+## День 6. Кластеризация
+
+Положи `day-06.pdf` и `day-06.ipynb` рядом с `kontest.py`.
+Понадобятся NumPy и scikit-learn. Все данные уже в блокноте.
+Запусти первую ячейку, затем данные выбранного упражнения.
+В `submit` замени многоточие списком чисел или именем переменной.
+Округляй до трёх знаков после запятой только в конце.
+Итоги восьми упражнений покажет `python kontest.py itog clustering`.
 
 ## Правила коротко
 

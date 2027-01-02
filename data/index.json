@@ -1364,6 +1364,16 @@
    "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
   },
   {
+   "path": "ml/listki/math/theory-round.pdf",
+   "folder": "ml/listki/math",
+   "title": "theory-round",
+   "kind": "pdf",
+   "pages": 16,
+   "size": 360882,
+   "date": "2027-01-02",
+   "thumb": "data/thumbs/ml/listki/math/theory-round.png"
+  },
+  {
    "path": "ml/listki/ml/ml-01-intro.pdf",
    "folder": "ml/listki/ml",
    "title": "ml-01-intro",
@@ -1422,6 +1432,16 @@
    "size": 504073,
    "date": "2026-12-30",
    "thumb": "data/thumbs/ml/listki/ml/ml-10-boosting.png"
+  },
+  {
+   "path": "ml/listki/ml/ml-11-clustering.pdf",
+   "folder": "ml/listki/ml",
+   "title": "ml-11-clustering",
+   "kind": "pdf",
+   "pages": 27,
+   "size": 463849,
+   "date": "2027-01-02",
+   "thumb": "data/thumbs/ml/listki/ml/ml-11-clustering.png"
   },
   {
    "path": "ml/listki/python/massivy.pdf",
@@ -2483,6 +2503,16 @@
    "thumb": "data/thumbs/ml/listki/math/math-02-bayes.png"
   },
   {
+   "title": "Математика тура по ИИ",
+   "tex": "theory-round.tex",
+   "group": "ml/listki/math",
+   "pdf": "ml/listki/math/theory-round.pdf",
+   "num": "",
+   "date": "2027-01-02",
+   "vid": "Теория",
+   "thumb": "data/thumbs/ml/listki/math/theory-round.png"
+  },
+  {
    "title": "Как устроено машинное обучение",
    "tex": "ml-01-intro.tex",
    "group": "ml/listki/ml",
@@ -2541,6 +2571,16 @@
    "date": "2026-12-30",
    "vid": "Урок",
    "thumb": "data/thumbs/ml/listki/ml/ml-10-boosting.png"
+  },
+  {
+   "title": "Кластеризация",
+   "tex": "ml-11-clustering.tex",
+   "group": "ml/listki/ml",
+   "pdf": "ml/listki/ml/ml-11-clustering.pdf",
+   "num": "",
+   "date": "2027-01-02",
+   "vid": "Урок",
+   "thumb": "data/thumbs/ml/listki/ml/ml-11-clustering.png"
   },
   {
    "title": "Массивы в NumPy",
